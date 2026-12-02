@@ -1,0 +1,95 @@
+{
+ "/images/hero": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1920
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ "/images/about": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1706
+  ],
+  "w": 1706,
+  "h": 1152
+ },
+ "/images/success-stories": {
+  "widths": [
+   480,
+   768
+  ],
+  "w": 768,
+  "h": 518
+ },
+ "/images/services/ai-ml": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1920
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ "/images/services/data-engineering": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1920
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ "/images/services/industry-4-0": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1920
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ "/images/services/lean-six-sigma": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1920
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ "/images/services/technology-consulting": {
+  "widths": [
+   480,
+   768,
+   1200,
+   1600,
+   1920
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ "/images/case-studies/healthcare": {
+  "widths": [
+   480,
+   768
+  ],
+  "w": 768,
+  "h": 518
+ }
+}

@@ -1,0 +1,1522 @@
+{
+ "iPhone SE": {
+  "viewport": {
+   "width": 375,
+   "height": 667
+  },
+  "browser": "webkit",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "iPhone 15 Pro Max": {
+  "viewport": {
+   "width": 430,
+   "height": 739
+  },
+  "browser": "webkit",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "iPhone 15 Pro Max landscape": {
+  "viewport": {
+   "width": 814,
+   "height": 380
+  },
+  "browser": "webkit",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "Galaxy S24": {
+  "viewport": {
+   "width": 360,
+   "height": 780
+  },
+  "browser": "chromium",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "Galaxy S24 landscape": {
+  "viewport": {
+   "width": 780,
+   "height": 360
+  },
+  "browser": "chromium",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "iPad (gen 11)": {
+  "viewport": {
+   "width": 656,
+   "height": 944
+  },
+  "browser": "webkit",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "iPad (gen 11) landscape": {
+  "viewport": {
+   "width": 944,
+   "height": 656
+  },
+  "browser": "webkit",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "iPad Pro 11": {
+  "viewport": {
+   "width": 834,
+   "height": 1194
+  },
+  "browser": "webkit",
+  "nav": [
+   "mobile"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "mobile",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "13-inch laptop 1280x800": {
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  },
+  "browser": "chromium",
+  "nav": [
+   "desktop"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ },
+ "27-inch monitor 2560x1440": {
+  "viewport": {
+   "width": 2560,
+   "height": 1440
+  },
+  "browser": "chromium",
+  "nav": [
+   "desktop"
+  ],
+  "issues": {
+   "/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/services/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/approach/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/engagement-models/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/industries/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/about/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/contact/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/privacy-policy/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/terms-of-service/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/ai-machine-learning/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/data-engineering/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/industry-4-0/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/lean-six-sigma/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/services/technology-consulting/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 1,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/healthcare-ai-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/smart-manufacturing-revolution/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/supply-chain-intelligence-platform/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/edtech-learning-transformation/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   },
+   "/case-studies/gaming-platform-optimization/": {
+    "over": 0,
+    "brokenImgs": [],
+    "navMode": "desktop",
+    "clipped": 2,
+    "fontsLoaded": "loaded"
+   }
+  }
+ }
+}

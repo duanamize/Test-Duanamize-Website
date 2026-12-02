@@ -1,0 +1,23 @@
+{
+  "ResponseHeadersPolicyConfig": {
+    "Name": "duanamize-security-headers",
+    "Comment": "Security headers for duanamize.org static site",
+    "SecurityHeadersConfig": {
+      "StrictTransportSecurity": { "Override": true, "AccessControlMaxAgeSec": 63072000, "IncludeSubdomains": true, "Preload": true },
+      "ContentTypeOptions": { "Override": true },
+      "FrameOptions": { "Override": true, "FrameOption": "DENY" },
+      "ReferrerPolicy": { "Override": true, "ReferrerPolicy": "strict-origin-when-cross-origin" },
+      "ContentSecurityPolicy": {
+        "Override": true,
+        "ContentSecurityPolicy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://embed.tawk.to https://*.tawk.to; style-src 'self' 'unsafe-inline' https://*.tawk.to https://fonts.googleapis.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://*.tawk.to https://*.jsdelivr.net; font-src 'self' data: https://*.tawk.to https://fonts.gstatic.com; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.tawk.to wss://*.tawk.to; frame-src https://*.tawk.to; media-src 'self' https://*.tawk.to; form-action 'self' https://api.web3forms.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+      }
+    },
+    "CustomHeadersConfig": {
+      "Quantity": 2,
+      "Items": [
+        { "Header": "Permissions-Policy", "Value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()", "Override": true },
+        { "Header": "Cross-Origin-Opener-Policy", "Value": "same-origin", "Override": true }
+      ]
+    }
+  }
+}
