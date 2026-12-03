@@ -62,20 +62,25 @@ export default function ContactForm({
       page: typeof window !== "undefined" ? window.location.pathname : "",
     };
     try {
-      if (!WEB3FORMS_KEY) throw new Error("Form key not configured");
-      const res = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: WEB3FORMS_KEY,
-          subject: `New project enquiry from ${payload.fullName}`,
-          from_name: "Duanamize website",
-          botcheck: false,
-          ...payload,
-        }),
-      });
+      if (!WEB3FORMS_KEY) throw new Error("NEXT_PUBLIC_WEB3FORMS_KEY is not set: add it to .env.production and rebuild");
+      // Plain multipart form post (no custom headers) = a CORS "simple request", no preflight needed
+      const body = new FormData();
+      body.append("access_key", WEB3FORMS_KEY);
+      body.append("subject", `New project enquiry from ${payload.fullName}`);
+      body.append("from_name", "Duanamize website");
+      body.append("replyto", payload.email);
+      body.append("name", payload.fullName);
+      body.append("email", payload.email);
+      body.append("message", payload.description);
+      body.append("Company", payload.company || "-");
+      body.append("Phone", payload.phone || "-");
+      body.append("Project type", payload.projectType);
+      body.append("Budget range", payload.budget || "-");
+      body.append("Timeline", payload.timeline || "-");
+      body.append("Page", payload.page);
+      const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === false) throw new Error(data.message || `HTTP ${res.status}`);
+      if (!res.ok || data.success === false) throw new Error(data.message || `Web3Forms HTTP ${res.status}`);
       if (CRM_WEBHOOK) {
         // Optional CRM hook (Zoho Flow / HubSpot workflow webhook). Failures never block the user.
         fetch(CRM_WEBHOOK, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ source: "duanamize.org", ...payload }), keepalive: true }).catch(() => {});
@@ -83,7 +88,9 @@ export default function ContactForm({
       track("generate_lead", { form: "project_enquiry", project_type: payload.projectType });
       setStatus("sent");
       form.reset();
-    } catch {
+    } catch (err) {
+      // Visible in the browser console (F12) to help diagnose delivery problems
+      console.error("Enquiry not sent:", err);
       setStatus("failed");
     }
     requestAnimationFrame(() => statusRef.current?.focus());
