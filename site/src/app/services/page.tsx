@@ -31,15 +31,14 @@ export default function ServicesPage() {
       </section>
       <section aria-labelledby="spec-title" className="section-y bg-surface-alt">
         <div className="container-site">
-          <SectionHeader id="spec-title" title={engagement.specializedTitle} body="Typical monthly investment and duration for our specialised programmes." />
+          <SectionHeader id="spec-title" title={engagement.specializedTitle} body="Scope and typical duration of our specialised programmes." />
           <div className="mt-8 overflow-x-auto">
-            <table className="w-full min-w-[36rem] border-collapse text-left">
+            <table className="w-full min-w-[30rem] border-collapse text-left">
               <caption className="sr-only">{engagement.specializedTitle}</caption>
               <thead>
                 <tr className="border-b-2 border-ink">
                   <th scope="col" className="py-3 pr-4 font-semibold text-ink">Programme</th>
                   <th scope="col" className="py-3 pr-4 font-semibold text-ink">Scope</th>
-                  <th scope="col" className="py-3 pr-4 text-right font-semibold text-ink">Investment</th>
                   <th scope="col" className="py-3 text-right font-semibold text-ink">Duration</th>
                 </tr>
               </thead>
@@ -48,7 +47,6 @@ export default function ServicesPage() {
                   <tr key={r.name} className="border-b border-line">
                     <th scope="row" className="py-4 pr-4 font-semibold text-ink">{r.name}</th>
                     <td className="py-4 pr-4">{r.description}</td>
-                    <td className="py-4 pr-4 text-right tabular-nums">{r.price}</td>
                     <td className="py-4 text-right tabular-nums">{r.duration}</td>
                   </tr>
                 ))}

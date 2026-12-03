@@ -9,6 +9,7 @@ import { CaseCard } from "@/components/cards";
 import { serviceIcon } from "@/components/icons";
 import Tabs from "@/components/Tabs";
 import Carousel from "@/components/Carousel";
+import SparkField from "@/components/SparkField";
 
 const { home, services, approach, caseStudies, engagement, about } = content;
 
@@ -18,13 +19,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: { images: OG, url: "/", title: "Duanamize Global Services | Technology & Management Consulting" },
 };
-
+  
 export default function Home() {
   return (
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-b from-blue-tint to-white">
-        <div className="container-site grid items-center gap-8 pb-12 pt-10 md:grid-cols-[1.15fr_1fr] md:pt-14 lg:gap-12 lg:grid-cols-[1.1fr_1fr] lg:pb-20">
+        <SparkField />
+        <div className="container-site relative z-10 grid items-center gap-8 pb-12 pt-10 md:grid-cols-[1.15fr_1fr] md:pt-14 lg:gap-12 lg:grid-cols-[1.1fr_1fr] lg:pb-20">
           <div className="min-w-0">
             <p className="eyebrow mb-4">{home.hero.eyebrow}</p>
             <h1 className="text-display">{home.hero.title}</h1>
@@ -82,7 +84,6 @@ export default function Home() {
                         <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-navy"><Icon aria-hidden className="h-6 w-6" strokeWidth={1.75} /></span>
                         <h3 className="text-h3 mt-5">{s.title}</h3>
                         <p className="mt-3">{s.short}</p>
-                        <p className="mt-4 text-sm font-semibold text-muted">{s.priceFrom}</p>
                         <ArrowLink href={`/services/${s.slug}/`} className="mt-4">Learn more about {s.navTitle}</ArrowLink>
                       </div>
                       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
@@ -164,7 +165,6 @@ export default function Home() {
                 <Link href={`/engagement-models/#${slugify(m.name)}`} className="card card-link group flex h-full flex-col p-6">
                   <h3 className="text-h3">{m.name}</h3>
                   <p className="mt-1 text-sm font-semibold text-navy">{m.subtitle}</p>
-                  <p className="mt-4 font-display text-2xl font-bold text-ink">{m.price} <span className="text-base font-medium text-muted">{m.priceUnit}</span></p>
                   <p className="mt-3 flex-1 text-sm">{m.summary}</p>
                   <span className="mt-5 inline-flex items-center gap-1.5 font-semibold text-action">Compare models <ArrowRight aria-hidden className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
                 </Link>

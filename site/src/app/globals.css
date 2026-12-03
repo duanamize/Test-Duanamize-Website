@@ -32,9 +32,10 @@
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
-    scroll-padding-top: 5.5rem;
+    scroll-padding-top: 7.75rem; /* two-row header below 1280px */
     font-size: 100%;
   }
+  @media (min-width: 1280px) { html { scroll-padding-top: 5.5rem; } }
   /* Large and ultra-wide screens: scale type and layout so pages fill the screen in proportion */
   @media (min-width: 1600px) { html { font-size: 106.25%; } }
   @media (min-width: 1920px) { html { font-size: 112.5%; } }

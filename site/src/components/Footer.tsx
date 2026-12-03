@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Building2, Mail, MapPin, Phone } from "lucide-react";
 import { content, isGap } from "@/lib/content";
 import { ContentNeeded } from "./ui";
 import CookieSettingsLink from "./CookieSettingsLink";
@@ -16,7 +16,6 @@ export default function Footer() {
             <span className="font-display font-bold leading-tight text-ink">Duanamize <span className="block text-xs font-semibold tracking-wide text-navy">Global Services</span></span>
           </Link>
           <p className="mt-4 max-w-xs text-sm">{site.description}</p>
-          <p className="mt-3 text-sm text-muted">{site.legalName}</p>
           {isGap(site.registeredOffice) ? <ContentNeeded text={site.registeredOffice} /> : <p className="mt-1 text-sm text-muted">{site.registeredOffice}</p>}
         </div>
         <nav aria-labelledby="f-services">

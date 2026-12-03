@@ -166,7 +166,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
       <CtaBand
         title={s.cta.title}
-        body={`${s.cta.body} Starting ${s.priceFrom.replace("From", "from")}.`}
+        body={s.cta.body}
         primary={{ label: "Start your project", href: "/contact/" }}
         secondary={{ label: "Compare engagement models", href: "/engagement-models/" }}
       />

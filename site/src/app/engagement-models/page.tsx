@@ -8,8 +8,8 @@ const { engagement, home } = content;
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
 export const metadata: Metadata = {
-  title: "Engagement Models and Pricing",
-  description: "Floating Team, Dedicated Team (Build-Operate-Transfer) and Technology Consulting engagement models, with transparent monthly pricing and a 3X ROI guarantee.",
+  title: "Engagement Models",
+  description: "Floating Team, Dedicated Team (Build-Operate-Transfer) and Technology Consulting engagement models, specialised programmes and a 3X ROI guarantee.",
   alternates: { canonical: "/engagement-models/" },
   openGraph: { images: OG, url: "/engagement-models/" },
 };
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function EngagementPage() {
   return (
     <>
-      <PageHero eyebrow="Transparent pricing" title={engagement.title} lead={engagement.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Engagement models" }]} />
+      <PageHero eyebrow="How we engage" title={engagement.title} lead={engagement.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Engagement models" }]} />
 
       <section aria-label="Engagement models" className="section-y">
         <div className="container-site">
@@ -26,8 +26,6 @@ export default function EngagementPage() {
               <li key={m.name} id={slugify(m.name)} className={`card flex flex-col p-6 md:p-8 ${i === 1 ? "ring-2 ring-action" : ""}`}>
                 <h2 className="text-h3">{m.name}</h2>
                 <p className="mt-1 font-semibold text-navy">{m.subtitle}</p>
-                <p className="mt-5 font-display text-3xl font-bold text-ink">{m.price}</p>
-                <p className="text-sm text-muted">{m.priceUnit}</p>
                 <p className="mt-4">{m.summary}</p>
                 <h3 className="eyebrow mb-3 mt-6 !text-ink">What&apos;s included</h3>
                 <IconList items={m.included} icon={CirclePlus} tone="teal" className="text-sm" />
@@ -45,13 +43,12 @@ export default function EngagementPage() {
         <div className="container-site">
           <SectionHeader id="spec-title" title={engagement.specializedTitle} />
           <div className="mt-8 overflow-x-auto">
-            <table className="w-full min-w-[36rem] border-collapse text-left">
+            <table className="w-full min-w-[30rem] border-collapse text-left">
               <caption className="sr-only">{engagement.specializedTitle}</caption>
               <thead>
                 <tr className="border-b-2 border-ink">
                   <th scope="col" className="py-3 pr-4 font-semibold text-ink">Programme</th>
                   <th scope="col" className="py-3 pr-4 font-semibold text-ink">Scope</th>
-                  <th scope="col" className="py-3 pr-4 text-right font-semibold text-ink">Investment</th>
                   <th scope="col" className="py-3 text-right font-semibold text-ink">Duration</th>
                 </tr>
               </thead>
@@ -60,7 +57,6 @@ export default function EngagementPage() {
                   <tr key={r.name} className="border-b border-line">
                     <th scope="row" className="py-4 pr-4 font-semibold text-ink">{r.name}</th>
                     <td className="py-4 pr-4">{r.description}</td>
-                    <td className="py-4 pr-4 text-right tabular-nums">{r.price}</td>
                     <td className="py-4 text-right tabular-nums">{r.duration}</td>
                   </tr>
                 ))}

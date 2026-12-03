@@ -87,7 +87,7 @@
    },
    {
     "label": "Floating Team",
-    "detail": "$10K-$20K/mo",
+    "detail": "MVP & Growth Stage",
     "href": "/engagement-models/#floating-team-model"
    },
    {
@@ -121,9 +121,9 @@
    "body": "Each project represents a unique challenge solved through our proven methodology combining technology excellence with strategic business transformation."
   },
   "engagementIntro": {
-   "eyebrow": "Transparent pricing",
+   "eyebrow": "How we engage",
    "title": "Flexible Engagement Models",
-   "body": "Choose the engagement model that best fits your project requirements and budget. All our pricing includes quality assurance, project management, and ongoing support."
+   "body": "Choose the engagement model that best fits your project requirements. Every engagement includes quality assurance, project management, and ongoing support."
   },
   "closing": {
    "title": "Ready to Transform Your Business?",
@@ -145,7 +145,6 @@
    "navTitle": "AI & Machine Learning",
    "short": "Complete AI lifecycle management from data curation to model deployment and scaling.",
    "lead": "Complete AI lifecycle management from data curation to model deployment and scaling",
-   "priceFrom": "From $15K/month",
    "image": "/images/services/ai-ml.jpg",
    "imageAlt": "AI & Machine Learning illustration",
    "keyCapabilities": [
@@ -281,7 +280,6 @@
    "navTitle": "Data Engineering & Analytics",
    "short": "Large-scale data management pipelines and advanced analytics for business intelligence.",
    "lead": "Large-scale data management pipelines and advanced analytics for business intelligence",
-   "priceFrom": "From $12K/month",
    "image": "/images/services/data-engineering.jpg",
    "imageAlt": "Data Engineering & Analytics illustration",
    "keyCapabilities": [
@@ -417,7 +415,6 @@
    "navTitle": "Industry 4.0 Solutions",
    "short": "IoT integration, digital twins, and smart manufacturing solutions for modern industries.",
    "lead": "IoT integration, digital twins, and smart manufacturing solutions for modern industries",
-   "priceFrom": "From $20K/month",
    "image": "/images/services/industry-4-0.jpg",
    "imageAlt": "Industry 4.0 Solutions illustration",
    "keyCapabilities": [
@@ -553,7 +550,6 @@
    "navTitle": "Lean Six Sigma",
    "short": "Process optimization and waste elimination strategies to streamline operations.",
    "lead": "Process optimization and waste elimination strategies to streamline operations",
-   "priceFrom": "From $8K/month",
    "image": "/images/services/lean-six-sigma.jpg",
    "imageAlt": "Lean Six Sigma illustration",
    "keyCapabilities": [
@@ -689,7 +685,6 @@
    "navTitle": "Technology Consulting",
    "short": "Strategic technology roadmaps and scalable architectures for millions of users.",
    "lead": "Strategic technology roadmaps and scalable architectures for millions of users",
-   "priceFrom": "From $10K/month",
    "image": "/images/services/technology-consulting.jpg",
    "imageAlt": "Technology Consulting illustration",
    "keyCapabilities": [
@@ -919,13 +914,11 @@
  },
  "engagement": {
   "title": "Flexible Engagement Models",
-  "lead": "Choose the engagement model that best fits your project requirements and budget. All our pricing includes quality assurance, project management, and ongoing support.",
+  "lead": "Choose the engagement model that best fits your project requirements. Every engagement includes quality assurance, project management, and ongoing support.",
   "models": [
    {
     "name": "Floating Team Model",
     "subtitle": "Perfect for MVP & Growth Stage",
-    "price": "$10K - $20K",
-    "priceUnit": "per month",
     "summary": "Fixed monthly cost with scalable team for evolving product needs",
     "included": [
      "High-quality Dev + QA + DevOps team",
@@ -948,8 +941,6 @@
    {
     "name": "Dedicated Team Model",
     "subtitle": "Build-Operate-Transfer",
-    "price": "Custom",
-    "priceUnit": "1-3 years",
     "summary": "Complete team building and product development with eventual transfer",
     "included": [
      "Custom team size & composition",
@@ -972,8 +963,6 @@
    {
     "name": "Technology Consulting",
     "subtitle": "Strategic Guidance & Architecture",
-    "price": "$5K - $15K",
-    "priceUnit": "per month",
     "summary": "Strategic technology planning and architectural guidance",
     "included": [
      "Technology roadmap development",
@@ -994,23 +983,20 @@
     "idealFor": "Technology planning, architecture review, strategic guidance"
    }
   ],
-  "specializedTitle": "Specialized Service Pricing",
+  "specializedTitle": "Specialized Service Programmes",
   "specialized": [
    {
     "name": "Lean Six Sigma Optimization",
-    "price": "$8K - $12K/month",
     "description": "Process optimization and waste elimination",
     "duration": "3-6 months"
    },
    {
     "name": "AI/ML Implementation",
-    "price": "$15K - $25K/month",
     "description": "Complete AI solution development and deployment",
     "duration": "6-12 months"
    },
    {
     "name": "Industry 4.0 Integration",
-    "price": "$20K - $35K/month",
     "description": "IoT, digital twins, and smart manufacturing",
     "duration": "6-18 months"
    }

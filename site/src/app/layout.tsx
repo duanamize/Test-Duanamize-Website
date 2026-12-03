@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ConsentManager from "@/components/ConsentManager";
+import ScrollButtons from "@/components/ScrollButtons";
 import { JsonLd } from "@/components/ui";
 import { content, SITE_URL } from "@/lib/content";
 
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header services={navServices} logo={{ src: site.logo.src, alt: site.logo.alt }} cta={site.primaryCta} />
         <main id="main" tabIndex={-1} className="flex-1 outline-none">{children}</main>
         <Footer />
+        <ScrollButtons />
         <ConsentManager />
       </body>
     </html>

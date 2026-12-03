@@ -12,7 +12,6 @@ export function ServiceCard({ s, headingLevel = "h3" }: { s: Service; headingLev
       <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-tint text-navy"><Icon aria-hidden className="h-6 w-6" strokeWidth={1.75} /></span>
       <H className="text-h3 mt-5">{s.navTitle}</H>
       <p className="mt-2 flex-1">{s.short}</p>
-      <p className="mt-4 text-sm font-semibold text-muted">{s.priceFrom}</p>
       <span className="mt-4 inline-flex items-center gap-1.5 font-semibold text-action">
         Explore <span className="sr-only">{s.navTitle}</span>
         <ArrowRight aria-hidden className="h-4 w-4 transition-transform group-hover:translate-x-1" />
