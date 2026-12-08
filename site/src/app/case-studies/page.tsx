@@ -28,7 +28,7 @@ export default function CaseStudiesPage() {
           </div>
         </div>
       </section>
-      <CtaBand title={caseStudies.closing.title} body={caseStudies.closing.body} primary={{ label: "Schedule a free consultation", href: "/contact/" }} />
+      <CtaBand title={caseStudies.closing.title} body={caseStudies.closing.body} primary={{ label: "Book a free consultation", href: "/contact/" }} />
     </>
   );
 }

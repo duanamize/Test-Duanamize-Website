@@ -64,8 +64,9 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
   const { slug } = await params;
   const c = getCaseStudy(slug);
   if (!c) notFound();
+  const hasRoi = /%$/.test(c.quickFacts.roi);
   const facts = [
-    { label: "ROI achieved", value: c.quickFacts.roi },
+    { label: hasRoi ? "ROI achieved" : "Status", value: c.quickFacts.roi },
     { label: "Project duration", value: c.quickFacts.timeline },
     { label: "Team size", value: c.quickFacts.teamSize },
     { label: "Investment", value: c.quickFacts.investment },
@@ -143,7 +144,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
               );
             })}
           </div>
-          <h4 className="text-h3 mt-12">Transformation framework: the 4Ps</h4>
+          <h4 className="text-h3 mt-12">Transformation framework</h4>
           <div className="mt-6 grid gap-5 sm:grid-cols-2">
             {c.solution.framework.map((f, i) => {
               const st = FRAMEWORK[i % FRAMEWORK.length];
@@ -248,11 +249,13 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
               <IconList items={c.results.longTerm} icon={Gem} tone="teal" className="text-[0.95rem]" />
             </div>
           </div>
-          <figure className="mt-10 rounded-[var(--radius-card)] bg-ink p-8 text-white md:p-10">
-            <MessageSquareQuote aria-hidden className="h-9 w-9 text-green" />
-            <blockquote className="mt-4 text-lead text-white">&ldquo;{c.results.testimonial.quote}&rdquo;</blockquote>
-            <figcaption className="mt-5"><span className="font-semibold text-white">{c.results.testimonial.name}</span><span className="block text-sm text-white/75">{c.results.testimonial.role}, {c.clientProfile.Organization}</span></figcaption>
-          </figure>
+          {"testimonial" in c.results && c.results.testimonial && (
+            <figure className="mt-10 rounded-[var(--radius-card)] bg-ink p-8 text-white md:p-10">
+              <MessageSquareQuote aria-hidden className="h-9 w-9 text-green" />
+              <blockquote className="mt-4 text-lead text-white">&ldquo;{c.results.testimonial.quote}&rdquo;</blockquote>
+              <figcaption className="mt-5"><span className="font-semibold text-white">{c.results.testimonial.name}</span><span className="block text-sm text-white/75">{c.results.testimonial.role}, {c.clientProfile.Organization}</span></figcaption>
+            </figure>
+          )}
         </div>
       ),
     },
@@ -262,7 +265,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
         <div>
           <div className="max-w-3xl">
             <p className="eyebrow">Lessons from this engagement</p>
-            <h3 className="text-h3 mt-2">What we learned delivering {c.quickFacts.roi} ROI in {c.quickFacts.timeline}</h3>
+            <h3 className="text-h3 mt-2">{hasRoi ? `What we learned delivering ${c.quickFacts.roi} ROI in ${c.quickFacts.timeline}` : "What we learned from this engagement"}</h3>
           </div>
           <div className="mt-8 grid gap-5 lg:grid-cols-3">
             <div className="rounded-[var(--radius-card)] border-t-4 border-t-[#1e7b34] bg-[#eef7ec] p-6">
@@ -290,8 +293,8 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           <aside aria-labelledby={`quote-${c.slug}`} className="mt-12 grid items-center gap-8 overflow-hidden rounded-[var(--radius-card)] bg-gradient-to-br from-navy to-ink p-8 text-white md:grid-cols-[1.4fr_1fr] md:p-10">
             <div>
               <p className="eyebrow !text-green">Facing a similar challenge?</p>
-              <h3 id={`quote-${c.slug}`} className="text-h2 mt-2 !text-white">Get a tailored proposal and quote within 24 hours</h3>
-              <p className="mt-3 text-white/85">Tell us about your {c.industry ? c.industry.toLowerCase() : ""} challenge. We respond within 2 hours during business hours and send a detailed project proposal within 24 hours.</p>
+              <h3 id={`quote-${c.slug}`} className="text-h2 mt-2 !text-white">Get a tailored proposal</h3>
+              <p className="mt-3 text-white/85">Tell us about your {c.industry ? c.industry.toLowerCase() : ""} challenge. We respond within 2 hours, 24/7, and propose a next step within 2 business days.</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <ButtonLink href="/contact/#enquiry" variant="light" track="cta_quote_case">Get a quote</ButtonLink>
                 <ButtonLink href="/contact/" variant="onDark" track="cta_consult_case">Book a free consultation</ButtonLink>
@@ -319,7 +322,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
         title={c.detailTitle}
         lead={c.executiveSummary}
         image={c.image}
-        imageAlt="Modern healthcare technology equipment in a clinic"
+        imageAlt={"imageAlt" in c && typeof c.imageAlt === "string" ? c.imageAlt : ""}
         crumbs={[{ label: "Home", href: "/" }, { label: "Success stories", href: "/case-studies/" }, { label: c.title }]}
       />
       <section aria-label="Quick facts" className="border-b border-line">
@@ -347,7 +350,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           </div>
         </div>
       </section>
-      <CtaBand title={content.caseStudies.closing.title} body={content.caseStudies.closing.body} primary={{ label: "Schedule a consultation", href: "/contact/" }} secondary={{ label: "More success stories", href: "/case-studies/" }} />
+      <CtaBand title={content.caseStudies.closing.title} body={content.caseStudies.closing.body} primary={{ label: "Book a free consultation", href: "/contact/" }} secondary={{ label: "More success stories", href: "/case-studies/" }} />
     </>
   );
 }

@@ -7,7 +7,7 @@
   "name": "Duanamize Global Services",
   "legalName": "Duanamize Global Services Private Limited",
   "url": "https://duanamize.org",
-  "description": "Leading technology and management consulting firm specializing in AI, Industry 4.0, and Lean Six Sigma solutions for global enterprises.",
+  "description": "Technology and management consulting firm specializing in AI, Industry 4.0 and Lean Six Sigma for healthcare, fintech, supply chain and manufacturing.",
   "logo": {
    "src": "/images/logo.png",
    "width": 143,
@@ -25,10 +25,10 @@
     "address": "Sembakkam, Chennai 600073",
     "timezone": "IST (UTC+5:30)"
    },
-   "responseNote": "We'll respond within 2 hours during business hours."
+   "responseNote": "We respond within 2 hours, 24/7."
   },
   "primaryCta": {
-   "label": "Book a consultation",
+   "label": "Book a free consultation",
    "href": "/contact/"
   },
   "booking": {
@@ -41,7 +41,7 @@
    "note": "Set enabled to true once +91 99447 19972 is confirmed as a WhatsApp Business number"
   },
   "social": [],
-  "registeredOffice": "[CONTENT NEEDED: registered office address and CIN]",
+  "registeredOffice": "Sembakkam, Chennai 600073, Tamil Nadu, India",
   "copyright": "Duanamize Global Services Private Limited. All rights reserved."
  },
  "home": {
@@ -62,8 +62,7 @@
   "badges": [
    "Fortune 500 Trusted",
    "Transparent Pricing",
-   "24/7 Global Support",
-   "99.9% Uptime SLA"
+   "24/7 Global Support"
   ],
   "stats": [
    {
@@ -75,7 +74,7 @@
     "label": "Success rate"
    },
    {
-    "value": "112%",
+    "value": "159%",
     "label": "ROI average"
    }
   ],
@@ -123,7 +122,7 @@
   "engagementIntro": {
    "eyebrow": "How we engage",
    "title": "Flexible Engagement Models",
-   "body": "Choose the engagement model that best fits your project requirements. Every engagement includes quality assurance, project management, and ongoing support."
+   "body": "Choose the engagement model that best fits your project requirements. Every engagement includes quality assurance, project management and ongoing support, as defined in your service agreement."
   },
   "closing": {
    "title": "Ready to Transform Your Business?",
@@ -160,16 +159,16 @@
     "AWS SageMaker"
    ],
    "overview": {
-    "title": "Transform your business with proven solutions",
+    "title": "Put AI to work on decisions that matter",
     "body": "Transform your business with cutting-edge AI and machine learning solutions. We provide end-to-end AI services from data preparation to production deployment, ensuring scalable and reliable AI systems that deliver measurable business value.",
     "benefits": [
-     "Reduce operational costs by 30-60% through intelligent automation",
+     "Cut manual effort and operating cost through intelligent automation",
      "Improve decision-making with predictive analytics and insights",
      "Scale AI solutions to handle millions of transactions seamlessly",
-     "Achieve faster time-to-market with pre-built ML pipelines"
+     "Reach production faster with proven ML delivery patterns"
     ]
    },
-   "capabilitiesIntro": "Comprehensive technical solutions designed for enterprise-scale requirements",
+   "capabilitiesIntro": "From data preparation to models in production, with the governance to keep them trusted",
    "capabilities": [
     {
      "title": "Data Engineering & Preparation",
@@ -212,7 +211,7 @@
      ]
     }
    ],
-   "industriesIntro": "Real-world implementations across diverse industries delivering measurable results",
+   "industriesIntro": "Where our AI work is used today",
    "industries": [
     {
      "name": "Healthcare",
@@ -222,7 +221,7 @@
       "Patient outcome prediction and personalized treatment plans",
       "Clinical trial optimization and patient matching"
      ],
-     "results": "95% diagnostic accuracy, 40% reduction in clinical trial costs"
+     "results": "Faster, more consistent clinical decisions and lower trial administration costs"
     },
     {
      "name": "FinTech",
@@ -232,7 +231,7 @@
       "Credit risk assessment and automated underwriting",
       "Customer lifetime value prediction and churn prevention"
      ],
-     "results": "99.7% fraud detection rate, 60% faster loan processing"
+     "results": "Higher fraud catch rates and faster loan decisions"
     },
     {
      "name": "Supply Chain",
@@ -240,9 +239,9 @@
       "Demand forecasting and inventory optimization",
       "Route optimization for logistics and delivery",
       "Quality control through computer vision inspection",
-      "Predictive maintenance for manufacturing equipment"
+      "Predictive maintenance for fleet and warehouse equipment"
      ],
-     "results": "25% inventory reduction, 30% delivery efficiency improvement"
+     "results": "Up to 71% lower inventory holding costs, as in our Supply Chain story"
     }
    ],
    "bestPractices": [
@@ -295,16 +294,16 @@
     "Power BI"
    ],
    "overview": {
-    "title": "Transform your business with proven solutions",
+    "title": "Turn scattered data into one trusted source",
     "body": "Build robust data infrastructure that scales with your business. Our data engineering solutions provide real-time processing, comprehensive analytics, and actionable insights that drive strategic decision-making across your organization.",
     "benefits": [
-     "Process terabytes of data in real-time with 99.9% uptime",
-     "Reduce data processing costs by 50% through optimized architectures",
+     "Process high-volume data in real time on reliable pipelines",
+     "Lower data processing costs through optimized architectures",
      "Enable self-service analytics for business teams",
      "Achieve single source of truth across all data systems"
     ]
    },
-   "capabilitiesIntro": "Comprehensive technical solutions designed for enterprise-scale requirements",
+   "capabilitiesIntro": "Pipelines, platforms and analytics built for reliability and reuse",
    "capabilities": [
     {
      "title": "Data Pipeline Architecture",
@@ -347,7 +346,7 @@
      ]
     }
    ],
-   "industriesIntro": "Real-world implementations across diverse industries delivering measurable results",
+   "industriesIntro": "How data engineering pays off by industry",
    "industries": [
     {
      "name": "Healthcare",
@@ -367,7 +366,7 @@
       "Customer behavior analysis and personalization engines",
       "Market data aggregation and algorithmic trading support"
      ],
-     "results": "100M+ transactions/day processing, real-time risk assessment"
+     "results": "High-volume transaction processing with real-time risk assessment"
     },
     {
      "name": "Supply Chain",
@@ -430,16 +429,16 @@
     "MQTT"
    ],
    "overview": {
-    "title": "Transform your business with proven solutions",
+    "title": "Make plants predictable, connected and efficient",
     "body": "Transform your manufacturing and industrial operations with Industry 4.0 technologies. We integrate IoT, AI, and digital twins to create smart factories that optimize efficiency, reduce downtime, and enable predictive maintenance.",
     "benefits": [
-     "Reduce unplanned downtime by 70% through predictive maintenance",
-     "Improve overall equipment effectiveness (OEE) by 25%",
+     "Reduce unplanned downtime through predictive maintenance (89% in our Smart Manufacturing work)",
+     "Improve overall equipment effectiveness (OEE) through real-time monitoring",
      "Enable real-time production optimization and quality control",
      "Create digital twins for simulation and process optimization"
     ]
    },
-   "capabilitiesIntro": "Comprehensive technical solutions designed for enterprise-scale requirements",
+   "capabilitiesIntro": "Sensors, digital twins and analytics that fit the equipment you already run",
    "capabilities": [
     {
      "title": "IoT Device Integration",
@@ -456,8 +455,8 @@
      "body": "Real-time digital replicas of physical assets and processes",
      "tags": [
       "ANSYS Twin Builder",
-      "Siemens MindSphere",
-      "GE Predix",
+      "Siemens Insights Hub",
+      "PTC ThingWorx",
       "Unity"
      ]
     },
@@ -465,7 +464,7 @@
      "title": "Predictive Maintenance",
      "body": "AI-powered maintenance scheduling and failure prediction",
      "tags": [
-      "Python ML",
+      "Python",
       "TensorFlow",
       "Apache Kafka",
       "InfluxDB"
@@ -475,14 +474,14 @@
      "title": "Smart Factory Automation",
      "body": "Integrated automation systems with real-time monitoring",
      "tags": [
-      "Schneider Electric",
-      "Rockwell Automation",
+      "Schneider EcoStruxure",
+      "Rockwell FactoryTalk",
       "Siemens SCADA",
       "OPC-UA"
      ]
     }
    ],
-   "industriesIntro": "Real-world implementations across diverse industries delivering measurable results",
+   "industriesIntro": "Industry 4.0 in practice",
    "industries": [
     {
      "name": "Manufacturing",
@@ -492,7 +491,7 @@
       "Production line optimization and bottleneck elimination",
       "Energy consumption monitoring and optimization"
      ],
-     "results": "70% reduction in downtime, 30% energy savings"
+     "results": "Up to 89% less unplanned downtime, as in our Smart Manufacturing story"
     },
     {
      "name": "Automotive",
@@ -502,17 +501,17 @@
       "Supply chain optimization through IoT tracking",
       "Quality assurance through digital inspection systems"
      ],
-     "results": "99.9% quality compliance, 25% faster production cycles"
+     "results": "Higher first-pass quality and shorter production cycles"
     },
     {
-     "name": "Oil & Gas",
+     "name": "Supply Chain & Logistics",
      "useCases": [
-      "Pipeline monitoring and leak detection systems",
-      "Predictive maintenance for drilling equipment",
-      "Environmental monitoring and compliance tracking",
-      "Remote asset monitoring in hazardous environments"
+      "IoT shipment and container tracking",
+      "Warehouse automation and robotics",
+      "Predictive maintenance for fleet and handling equipment",
+      "Real-time network visibility dashboards"
      ],
-     "results": "Zero safety incidents, 40% maintenance cost reduction"
+     "results": "Real-time visibility across partner networks and fewer delays"
     }
    ],
    "bestPractices": [
@@ -565,16 +564,16 @@
     "RPA"
    ],
    "overview": {
-    "title": "Transform your business with proven solutions",
-    "body": "Eliminate waste, reduce variability, and optimize processes with proven Lean Six Sigma methodologies. Our certified Black Belts help organizations achieve operational excellence through data-driven process improvements.",
+    "title": "Remove waste and variation for good",
+    "body": "Eliminate waste, reduce variability, and optimize processes with proven Lean Six Sigma methodologies. Our Master Black Belt-led teams help organizations achieve operational excellence through data-driven process improvements.",
     "benefits": [
      "Reduce process cycle time by 50% through waste elimination",
-     "Achieve 99.99% quality levels with Six Sigma methodology",
+     "Move toward Six Sigma quality (3.4 defects per million opportunities)",
      "Lower operational costs by 20-30% through process optimization",
      "Improve customer satisfaction through consistent quality delivery"
     ]
    },
-   "capabilitiesIntro": "Comprehensive technical solutions designed for enterprise-scale requirements",
+   "capabilitiesIntro": "Proven Lean and Six Sigma tools, led by a Master Black Belt",
    "capabilities": [
     {
      "title": "Process Mapping & Analysis",
@@ -601,9 +600,9 @@
      "body": "Data-driven process discovery and optimization using digital tools",
      "tags": [
       "Celonis",
-      "ProcessGold",
+      "UiPath Process Mining",
       "Disco",
-      "myInvenio"
+      "IBM Process Mining"
      ]
     },
     {
@@ -617,7 +616,7 @@
      ]
     }
    ],
-   "industriesIntro": "Real-world implementations across diverse industries delivering measurable results",
+   "industriesIntro": "Where Lean Six Sigma delivers",
    "industries": [
     {
      "name": "Healthcare",
@@ -627,7 +626,7 @@
       "Emergency department wait time reduction",
       "Laboratory process improvement and turnaround time reduction"
      ],
-     "results": "50% reduction in patient wait times, 90% error reduction"
+     "results": "Shorter patient wait times and fewer process errors"
     },
     {
      "name": "Financial Services",
@@ -637,7 +636,7 @@
       "Risk assessment workflow improvements",
       "Compliance process standardization and automation"
      ],
-     "results": "70% faster loan processing, 95% compliance accuracy"
+     "results": "Faster loan processing and fewer compliance exceptions"
     },
     {
      "name": "Manufacturing",
@@ -647,7 +646,7 @@
       "Quality control process optimization",
       "Supplier delivery performance improvement"
      ],
-     "results": "25% productivity increase, 60% inventory reduction"
+     "results": "Higher line productivity and less work-in-progress inventory"
     }
    ],
    "bestPractices": [
@@ -683,8 +682,8 @@
    "slug": "technology-consulting",
    "title": "Technology Consulting",
    "navTitle": "Technology Consulting",
-   "short": "Strategic technology roadmaps and scalable architectures for millions of users.",
-   "lead": "Strategic technology roadmaps and scalable architectures for millions of users",
+   "short": "Strategic technology roadmaps and architectures built to scale.",
+   "lead": "Strategic technology roadmaps and architectures built to scale",
    "image": "/images/services/technology-consulting.jpg",
    "imageAlt": "Technology Consulting illustration",
    "keyCapabilities": [
@@ -700,16 +699,16 @@
     "Security"
    ],
    "overview": {
-    "title": "Transform your business with proven solutions",
+    "title": "Make technology choices you won't regret",
     "body": "Navigate complex technology decisions with confidence. Our technology consultants provide strategic guidance, architecture design, and implementation roadmaps that align technology investments with business objectives and scale for future growth.",
     "benefits": [
-     "Scale applications to handle 10M+ concurrent users",
+     "Scale applications confidently as demand grows",
      "Reduce infrastructure costs by 40% through optimization",
      "Accelerate time-to-market with proven architecture patterns",
-     "Future-proof technology stack with modern best practices"
+     "Technology choices that stay maintainable as you grow"
     ]
    },
-   "capabilitiesIntro": "Comprehensive technical solutions designed for enterprise-scale requirements",
+   "capabilitiesIntro": "Strategy, architecture and vendor selection grounded in your business goals",
    "capabilities": [
     {
      "title": "Solution Architecture Design",
@@ -752,7 +751,7 @@
      ]
     }
    ],
-   "industriesIntro": "Real-world implementations across diverse industries delivering measurable results",
+   "industriesIntro": "Technology consulting by industry",
    "industries": [
     {
      "name": "FinTech",
@@ -762,27 +761,27 @@
       "Scalable mobile banking application infrastructure",
       "Real-time risk management and fraud detection systems"
      ],
-     "results": "99.99% uptime, sub-millisecond latency for trading"
+     "results": "High-availability, low-latency trading platforms"
     },
     {
-     "name": "E-commerce",
+     "name": "Healthcare",
      "useCases": [
-      "Global e-commerce platform scaling for peak traffic",
-      "Personalization engine architecture for millions of users",
-      "Inventory management system optimization",
-      "Mobile-first architecture for global markets"
+      "Revenue cycle data and platform architecture",
+      "FHIR-based integration strategy",
+      "AI governance and model operations",
+      "Cloud migration for clinical and billing systems"
      ],
-     "results": "10M+ concurrent users, 2x conversion rate improvement"
+     "results": "A governed path from AI pilot to scale, as in our Claims Intelligence Console"
     },
     {
-     "name": "SaaS Platforms",
+     "name": "Supply Chain & Logistics",
      "useCases": [
-      "Multi-tenant SaaS architecture design",
-      "API-first platform development strategy",
-      "Data analytics and reporting infrastructure",
-      "Global CDN and performance optimization"
+      "Partner and carrier integration architecture",
+      "Real-time tracking platform design",
+      "Cloud cost and scalability planning",
+      "Technology and vendor selection"
      ],
-     "results": "1000+ enterprise customers, 50ms global response time"
+     "results": "Real-time visibility across 25 partner systems, as in our Supply Chain story"
     }
    ],
    "bestPractices": [
@@ -849,7 +848,7 @@
     "step": 3,
     "title": "Development & Implementation",
     "duration": "8-16 weeks",
-    "description": "Agile development with weekly sprints, continuous testing, and regular stakeholder updates.",
+    "description": "Agile development in 2-week sprints, continuous testing, and regular stakeholder updates.",
     "deliverables": [
      "MVP development",
      "Testing & QA",
@@ -904,17 +903,21 @@
   ],
   "backbone": {
    "title": "Proven Methodology",
-   "body": "From Value Stream Mapping to DMAIC - driven by Lean Six Sigma and human-centered design."
+   "body": "From Value Stream Mapping to DMAIC - driven by Lean Six Sigma and human-centered design.",
+   "points": [
+    "Value Stream Mapping to find where time and money are lost",
+    "DMAIC to fix root causes and hold the gains",
+    "Human-centered design so people adopt the change"
+   ]
   },
   "badges": [
    "95% Project Success Rate",
-   "99.9% Uptime SLA",
    "24/7 Support"
   ]
  },
  "engagement": {
   "title": "Flexible Engagement Models",
-  "lead": "Choose the engagement model that best fits your project requirements. Every engagement includes quality assurance, project management, and ongoing support.",
+  "lead": "Choose the engagement model that best fits your project requirements. Every engagement includes quality assurance, project management and ongoing support, as defined in your service agreement.",
   "models": [
    {
     "name": "Floating Team Model",
@@ -950,7 +953,7 @@
      "Technology transfer included",
      "Team training & knowledge transfer",
      "Reduced product launch time",
-     "Quality guarantee"
+     "Quality guarantee as defined in your service agreement"
     ],
     "benefits": [
      "Reduced risk",
@@ -983,7 +986,7 @@
     "idealFor": "Technology planning, architecture review, strategic guidance"
    }
   ],
-  "specializedTitle": "Specialized Service Programmes",
+  "specializedTitle": "Specialized Service Programs",
   "specialized": [
    {
     "name": "Lean Six Sigma Optimization",
@@ -999,11 +1002,21 @@
     "name": "Industry 4.0 Integration",
     "description": "IoT, digital twins, and smart manufacturing",
     "duration": "6-18 months"
+   },
+   {
+    "name": "Data Platform Modernization",
+    "description": "Data pipelines, warehousing and analytics foundations",
+    "duration": "3-9 months"
+   },
+   {
+    "name": "Technology Strategy & Architecture",
+    "description": "Technology roadmap, target architecture and vendor selection",
+    "duration": "1-3 months"
    }
   ],
   "guarantee": {
    "title": "ROI Guarantee",
-   "body": "We're so confident in our solutions that we guarantee a minimum 3X ROI within 12 months, or we'll work additional months at no extra cost until you achieve it.",
+   "body": "We stand behind our work: we agree measurable ROI targets with you up front, and if they are not met we keep working at no extra cost until they are.",
    "primaryCta": {
     "label": "Schedule ROI assessment",
     "href": "/contact/"
@@ -1024,12 +1037,12 @@
     "label": "Total projects delivered"
    },
    {
-    "value": "112%",
+    "value": "159%",
     "label": "Average ROI delivered"
    },
    {
-    "value": "98.7%",
-    "label": "Client satisfaction rate"
+    "value": "95%",
+    "label": "Project success rate"
    },
    {
     "value": "5+",
@@ -1046,7 +1059,7 @@
     "industry": "Healthcare",
     "roi": "35%",
     "duration": "8 months",
-    "summaryChallenge": "Fragmented patient data across 50+ facilities causing treatment delays and increased costs",
+    "summaryChallenge": "Fragmented patient data across 12 hospitals causing treatment delays and increased costs",
     "summarySolution": "Implemented AI-driven patient data unification with real-time analytics and predictive care models",
     "keyResults": [
      "70% reduction in patient readmission rates",
@@ -1066,11 +1079,11 @@
      "lean-six-sigma"
     ],
     "image": "/images/case-studies/healthcare.jpg",
-    "executiveSummary": "Transformed a fragmented healthcare network into an AI-powered, unified patient care ecosystem serving 50+ facilities across multiple continents.",
+    "executiveSummary": "Transformed a fragmented healthcare network into an AI-powered, unified patient care ecosystem serving a 12-hospital regional network.",
     "clientProfile": {
-     "Organization": "International Hospital Chain",
+     "Organization": "Regional Hospital Network",
      "Industry": "Healthcare",
-     "Project Scope": "Global Transformation"
+     "Project Scope": "Multi-site"
     },
     "keyTechnologies": [
      "AI/ML",
@@ -1094,12 +1107,12 @@
     },
     "challenge": {
      "title": "Fragmented Care Delivery Ecosystem",
-     "body": "A global hospital network with 50+ facilities faced critical operational inefficiencies due to disconnected systems, inconsistent patient data, and reactive care models that were increasing costs while compromising patient outcomes.",
+     "body": "A regional hospital network with 12 facilities faced critical operational inefficiencies due to disconnected systems, inconsistent patient data, and reactive care models that were increasing costs while compromising patient outcomes.",
      "groups": [
       {
        "title": "Business Impact",
        "items": [
-        "23% patient readmission rate above industry standard",
+        "23% readmission rate, well above industry benchmarks",
         "$1.8M annual losses due to treatment delays",
         "47% staff turnover in critical care units",
         "Poor patient satisfaction scores (3.2/5.0 average)"
@@ -1142,9 +1155,9 @@
       {
        "title": "Key Innovations",
        "items": [
-        "Real-time patient risk stratification using 200+ clinical variables",
-        "Predictive care pathway optimization with 94% accuracy",
-        "AI-powered resource allocation reducing wait times by 67%",
+        "Real-time patient risk stratification validated against clinician review",
+        "Predictive care pathway optimization",
+        "AI-powered resource allocation reducing average treatment time by 38%",
         "Federated learning model ensuring privacy while sharing insights"
        ]
       },
@@ -1161,8 +1174,8 @@
       {
        "title": "Competitive Differentiators",
        "items": [
-        "Clinical-first approach with board-certified physicians on the team",
-        "Regulatory-compliant by design (HIPAA, GDPR, FDA)",
+        "Clinical-first approach with clinical advisors on the team",
+        "Designed to HIPAA and GDPR requirements",
         "Zero-downtime migration strategy",
         "Federated learning for multi-site insights without data sharing"
        ]
@@ -1172,7 +1185,7 @@
       {
        "title": "Workforce Transformation",
        "items": [
-        "Established AI Center of Excellence with 24 clinical informaticists",
+        "Set up a 4-person clinical informatics cell",
         "Created new roles: Clinical Data Scientists, AI Ethics Officers",
         "Implemented cross-functional care teams with embedded data analysts"
        ]
@@ -1180,9 +1193,9 @@
       {
        "title": "Clinical Process Reengineering",
        "items": [
-        "Standardized care protocols across all 50+ facilities",
+        "Standardized care protocols across all 12 hospitals",
         "Real-time clinical decision support integrated into workflows",
-        "Predictive scheduling reducing patient wait times by 67%"
+        "Predictive scheduling to smooth patient flow"
        ]
       },
       {
@@ -1196,8 +1209,8 @@
       {
        "title": "Ecosystem Optimization",
        "items": [
-        "Strategic partnerships with leading AI research institutions",
-        "Vendor consolidation from 15 to 5 core technology partners",
+        "Consolidated EMR integrations onto one FHIR layer",
+        "Fewer, better-managed technology vendors",
         "Joint development agreements with medical device manufacturers"
        ]
       }
@@ -1207,11 +1220,11 @@
      "phases": [
       {
        "title": "Discovery & Assessment",
-       "duration": "6 weeks",
+       "duration": "5 weeks",
        "activities": [
         "Clinical workflow analysis across all facilities",
         "Technical architecture assessment",
-        "Stakeholder interviews with 150+ clinical staff",
+        "Stakeholder interviews with 60+ clinical staff",
         "Regulatory compliance gap analysis"
        ],
        "deliverables": [
@@ -1223,7 +1236,7 @@
       },
       {
        "title": "Foundation & Pilot",
-       "duration": "12 weeks",
+       "duration": "10 weeks",
        "activities": [
         "Data infrastructure modernization",
         "AI model development and validation",
@@ -1241,7 +1254,7 @@
        "title": "Scale & Optimize",
        "duration": "20 weeks",
        "activities": [
-        "Phased rollout to remaining 47 facilities",
+        "Phased rollout to remaining 9 facilities",
         "Continuous model improvement based on real-world data",
         "Advanced analytics implementation",
         "Performance monitoring and optimization"
@@ -1300,7 +1313,7 @@
       },
       {
        "challenge": "Maintaining system uptime during critical care operations",
-       "solution": "Built redundant systems with 99.99% uptime guarantee"
+       "solution": "Ran old and new systems in parallel during cut-over, with no unplanned clinical downtime"
       }
      ]
     },
@@ -1339,15 +1352,14 @@
      ],
      "qualitative": [
       "Transformed organizational culture to embrace data-driven decision making",
-      "Established the client as a leader in AI-powered healthcare delivery",
-      "Created replicable model now being adopted by healthcare networks globally",
+      "Built clinical confidence in AI-assisted decisions",
+      "Created a repeatable playbook for further sites",
       "Improved physician job satisfaction through reduced administrative burden"
      ],
      "longTerm": [
-      "Position as market leader in AI-powered healthcare",
-      "New revenue streams through AI consulting services to other hospitals",
-      "Reduced insurance premiums due to improved patient outcomes",
-      "Enhanced reputation attracting top medical talent"
+      "A repeatable playbook for adding further hospitals",
+      "Enhanced reputation attracting top medical talent",
+      "Lower readmission penalties"
      ],
      "testimonial": {
       "quote": "This transformation has fundamentally changed how we deliver care. Our physicians now have unprecedented insights into patient needs, and our outcomes have never been better. The team's deep understanding of both technology and healthcare made all the difference.",
@@ -1374,11 +1386,11 @@
       "Establish data governance frameworks before beginning technical implementation"
      ],
      "leadership": [
-      "This transformation demonstrates the critical importance of approaching technology initiatives as comprehensive business transformations rather than isolated technical projects. The success metrics achieved were possible because we addressed the fundamental interconnections between people, processes, products, and partnerships.",
-      "For C-level executives considering similar initiatives, the key takeaway is that sustainable transformation requires equal investment in organizational change management and technical capabilities. The highest ROI comes from solutions that enhance human decision-making rather than replacing it.",
-      "Our methodology has proven successful across multiple industry verticals because it focuses on creating adaptive organizational capabilities rather than implementing rigid technological solutions."
+      "Clinical AI earns adoption when clinicians help design it and can see why each recommendation is made.",
+      "In healthcare, modest budgets can deliver strong outcomes when the work starts with the few processes that drive readmissions and length of stay."
      ]
-    }
+    },
+    "imageAlt": "Clinical technology equipment in a modern hospital"
    },
    {
     "slug": "smart-manufacturing-revolution",
@@ -1406,11 +1418,11 @@
      "lean-six-sigma"
     ],
     "image": null,
-    "executiveSummary": "Transformed traditional manufacturing operations into a smart, predictive Industry 4.0 ecosystem, eliminating waste and maximizing equipment effectiveness across 12 manufacturing facilities.",
+    "executiveSummary": "Transformed traditional manufacturing operations into a smart, predictive Industry 4.0 ecosystem, eliminating waste and maximizing equipment effectiveness across 4 manufacturing plants.",
     "clientProfile": {
-     "Organization": "Global Auto Manufacturer",
+     "Organization": "Automotive Manufacturer",
      "Industry": "Automotive",
-     "Project Scope": "Global Transformation"
+     "Project Scope": "Multi-site"
     },
     "keyTechnologies": [
      "Industry 4.0",
@@ -1434,14 +1446,14 @@
     },
     "challenge": {
      "title": "Inefficient Traditional Manufacturing Operations",
-     "body": "A global automotive manufacturer struggled with outdated production processes, resulting in massive material waste, unpredictable equipment failures, and inability to meet increasing market demands for customization and speed.",
+     "body": "An automotive manufacturer struggled with outdated production processes, resulting in high material waste, unpredictable equipment failures, and inability to meet increasing market demands for customization and speed.",
      "groups": [
       {
        "title": "Business Impact",
        "items": [
         "23% material waste rate costing $6.7M annually",
         "Unplanned downtime averaging 180 hours per month per facility",
-        "47% below-industry-standard equipment effectiveness",
+        "Overall equipment effectiveness of just 47%, well below the 85% world-class benchmark",
         "6-month lead time for custom vehicle configurations"
        ]
       },
@@ -1466,7 +1478,7 @@
       {
        "title": "Market Pressures",
        "items": [
-        "Tesla and new EV manufacturers disrupting traditional timelines",
+        "New EV entrants disrupting traditional timelines",
         "Customer demand for mass customization capabilities",
         "Regulatory pressure for sustainable manufacturing practices",
         "Supply chain disruptions requiring agile production models"
@@ -1476,15 +1488,15 @@
     },
     "solution": {
      "title": "Our Strategic Solution",
-     "body": "We implemented a comprehensive Industry 4.0 transformation using our Smart Manufacturing Platform (SMP), integrating IoT sensors, digital twins, and AI-powered predictive analytics to create autonomous, self-optimizing production lines.",
+     "body": "We implemented a comprehensive Industry 4.0 transformation using our Smart Manufacturing Platform (SMP), integrating IoT sensors, digital twins, and AI-powered predictive analytics to create predictive, data-driven production lines.",
      "methodology": "Lean Six Sigma combined with Agile Industry 4.0 implementation methodology",
      "groups": [
       {
        "title": "Key Innovations",
        "items": [
         "Digital twin technology providing real-time production optimization",
-        "AI-powered predictive maintenance with 96% accuracy in failure prediction",
-        "Autonomous quality control using computer vision and ML",
+        "AI-powered predictive maintenance",
+        "Automated quality inspection using computer vision and ML",
         "Dynamic production scheduling adapting to real-time demand changes"
        ]
       },
@@ -1501,7 +1513,7 @@
       {
        "title": "Competitive Differentiators",
        "items": [
-        "Manufacturing-first approach with 25+ years of automotive industry experience",
+        "Manufacturing-first approach with deep automotive industry experience",
         "Zero-disruption implementation strategy maintaining production quotas",
         "Proprietary AI models trained on automotive-specific failure patterns",
         "Integrated approach combining Lean Six Sigma with cutting-edge technology"
@@ -1512,7 +1524,7 @@
       {
        "title": "Workforce Evolution",
        "items": [
-        "Retrained 2,400+ floor workers for digital manufacturing operations",
+        "Trained 300+ operators and supervisors through a train-the-trainer model",
         "Created new roles: Digital Manufacturing Engineers, Data Analysts",
         "Established cross-functional continuous improvement teams"
        ]
@@ -1520,7 +1532,7 @@
       {
        "title": "Production Process Reengineering",
        "items": [
-        "Standardized production processes across all 12 facilities",
+        "Standardized production processes across all 4 plants",
         "Real-time production monitoring with automated adjustments",
         "Predictive maintenance reducing unplanned downtime by 89%"
        ]
@@ -1528,7 +1540,7 @@
       {
        "title": "Manufacturing Capability Enhancement",
        "items": [
-        "Mass customization capabilities with 48-hour lead times",
+        "Mass customization with 3-week lead times",
         "Real-time production visibility dashboards for stakeholders",
         "Predictive quality systems preventing defects before occurrence"
        ]
@@ -1536,7 +1548,7 @@
       {
        "title": "Supply Chain Ecosystem Transformation",
        "items": [
-        "Real-time integration with 150+ suppliers for dynamic planning",
+        "Shared schedules with 20 key tier-1 suppliers",
         "Strategic partnerships with technology providers for ongoing innovation",
         "Collaborative quality management with tier-1 suppliers"
        ]
@@ -1581,7 +1593,7 @@
        "title": "Scale & Optimize",
        "duration": "24 weeks",
        "activities": [
-        "Phased rollout to remaining 11 manufacturing facilities",
+        "Phased rollout to remaining 3 plants",
         "Advanced analytics implementation across all lines",
         "Continuous optimization based on real-world performance",
         "Integration with enterprise systems and supply chain partners"
@@ -1666,8 +1678,8 @@
       {
        "name": "Custom Configuration Lead Time",
        "before": "6 months",
-       "after": "48 hours",
-       "improvement": "99.7% reduction"
+       "after": "3 weeks",
+       "improvement": "88% reduction"
       },
       {
        "name": "Annual Operational Savings",
@@ -1678,13 +1690,12 @@
      ],
      "qualitative": [
       "Transformed organizational culture to embrace continuous improvement",
-      "Established client as industry leader in smart manufacturing",
-      "Created replicable model being adopted across automotive industry",
+      "Built shop-floor confidence in data-driven decisions",
+      "Created a repeatable playbook for further plants",
       "Improved employee satisfaction through technology-assisted work"
      ],
      "longTerm": [
-      "Market leadership position in Industry 4.0 manufacturing",
-      "New revenue opportunities through manufacturing-as-a-service offerings",
+      "A repeatable playbook for further plants",
       "Enhanced brand reputation for innovation and sustainability",
       "Competitive advantage in mass customization capabilities"
      ],
@@ -1713,11 +1724,11 @@
       "Create innovation showcase areas to demonstrate value to skeptical stakeholders"
      ],
      "leadership": [
-      "This transformation demonstrates the critical importance of approaching technology initiatives as comprehensive business transformations rather than isolated technical projects. The success metrics achieved were possible because we addressed the fundamental interconnections between people, processes, products, and partnerships.",
-      "For C-level executives considering similar initiatives, the key takeaway is that sustainable transformation requires equal investment in organizational change management and technical capabilities. The highest ROI comes from solutions that enhance human decision-making rather than replacing it.",
-      "Our methodology has proven successful across multiple industry verticals because it focuses on creating adaptive organizational capabilities rather than implementing rigid technological solutions."
+      "Predictive maintenance pays back fastest when it starts on the lines where downtime costs most.",
+      "Shop-floor adoption depends on training supervisors to coach their own teams, not on the technology alone."
      ]
-    }
+    },
+    "imageAlt": ""
    },
    {
     "slug": "supply-chain-intelligence-platform",
@@ -1729,10 +1740,10 @@
     "summaryChallenge": "Poor visibility across multi-modal logistics network causing delays and inventory inefficiencies",
     "summarySolution": "Built real-time supply chain visibility platform with predictive analytics and automated optimization algorithms",
     "keyResults": [
-     "92% improvement in on-time deliveries",
+     "On-time deliveries up from 58% to 92%",
      "71% reduction in inventory holding costs",
-     "$2.8M savings in logistics optimization",
-     "Real-time tracking across 150+ countries"
+     "$2.8M net annual savings after platform and run costs",
+     "Real-time tracking across 18 countries"
     ],
     "technologies": [
      "Data Engineering",
@@ -1743,14 +1754,15 @@
     "relatedServices": [
      "data-engineering",
      "ai-machine-learning",
-     "industry-4-0"
+     "industry-4-0",
+     "technology-consulting"
     ],
     "image": null,
-    "executiveSummary": "Built a comprehensive supply chain visibility and optimization platform providing real-time tracking and predictive analytics across a global network spanning 150+ countries and multiple transportation modes.",
+    "executiveSummary": "Built a comprehensive supply chain visibility and optimization platform providing real-time tracking and predictive analytics across a network spanning 18 countries and multiple transportation modes.",
     "clientProfile": {
-     "Organization": "Global Shipping Conglomerate",
+     "Organization": "Multinational Logistics Group",
      "Industry": "Logistics & Supply Chain",
-     "Project Scope": "Global Transformation"
+     "Project Scope": "Multi-country"
     },
     "keyTechnologies": [
      "Data Engineering",
@@ -1774,13 +1786,13 @@
     },
     "challenge": {
      "title": "Global Supply Chain Visibility Crisis",
-     "body": "A massive shipping conglomerate operating across 150+ countries faced critical visibility gaps in their multi-modal logistics network, resulting in massive delays, inventory inefficiencies, and customer dissatisfaction in an increasingly competitive market.",
+     "body": "A multinational logistics group operating across 18 countries faced critical visibility gaps in their multi-modal logistics network, causing frequent delays, inventory inefficiencies, and customer dissatisfaction in an increasingly competitive market.",
      "groups": [
       {
        "title": "Business Impact",
        "items": [
         "42% of shipments arriving outside promised delivery windows",
-        "$8.5M annual losses due to inventory holding costs and obsolescence",
+        "$8.5M annual losses due to inventory holding costs and obsolescence (including write-offs)",
         "Customer satisfaction scores dropping to 2.8/5.0",
         "67% increase in expedited shipping costs due to poor planning"
        ]
@@ -1791,7 +1803,7 @@
         "Fragmented tracking systems across ocean, air, rail, and ground transportation",
         "25+ different partner systems with no standardized data formats",
         "Real-time visibility gaps causing 48-72 hour information delays",
-        "Legacy infrastructure unable to handle 50M+ shipment tracking requests daily"
+        "Legacy infrastructure unable to handle 2M+ daily tracking events"
        ]
       },
       {
@@ -1806,7 +1818,7 @@
       {
        "title": "Market Pressures",
        "items": [
-        "Amazon and other e-commerce giants setting new delivery expectations",
+        "E-commerce leaders setting new delivery expectations",
         "Increasing customer demands for real-time shipment visibility",
         "Competitive pressure from tech-enabled logistics startups",
         "Sustainability requirements demanding optimized routing and consolidation"
@@ -1822,7 +1834,7 @@
       {
        "title": "Key Innovations",
        "items": [
-        "Universal tracking API integrating 25+ partner systems in real-time",
+        "Universal tracking API integrating 25 partner systems in real time",
         "AI-powered route optimization considering weather, traffic, and capacity constraints",
         "Predictive analytics identifying potential delays 72+ hours in advance",
         "Automated load consolidation and modal selection optimization"
@@ -1841,7 +1853,7 @@
       {
        "title": "Competitive Differentiators",
        "items": [
-        "Logistics-first approach with 30+ years of supply chain expertise",
+        "Logistics-first approach with deep supply chain expertise",
         "Partner-friendly integration strategy minimizing disruption",
         "Industry-specific AI models trained on global logistics patterns",
         "Multi-modal optimization considering all transportation options"
@@ -1852,7 +1864,7 @@
       {
        "title": "Organizational Capability Building",
        "items": [
-        "Established Supply Chain Analytics Center with 45 data scientists",
+        "Set up a 5-person supply chain analytics team",
         "Created new roles: Supply Chain Data Engineers, Predictive Analytics Specialists",
         "Implemented cross-functional logistics optimization teams"
        ]
@@ -1862,21 +1874,21 @@
        "items": [
         "Standardized tracking and reporting across all transportation modes",
         "Real-time exception management with automated escalation",
-        "Predictive planning reducing reactive expedited shipping by 78%"
+        "Predictive planning reducing expedited shipping costs by 36%"
        ]
       },
       {
        "title": "Service Capability Enhancement",
        "items": [
         "Real-time shipment tracking with accurate ETAs for all customers",
-        "Predictive delivery windows with 95% accuracy",
+        "Predictive delivery windows for customers",
         "Mobile apps providing complete shipment visibility"
        ]
       },
       {
        "title": "Ecosystem Integration and Optimization",
        "items": [
-        "Real-time integration with 150+ logistics partners globally",
+        "Real-time integration with 25 carrier and partner systems",
         "Shared visibility platform improving partner collaboration",
         "Joint optimization initiatives reducing overall network costs"
        ]
@@ -1903,7 +1915,7 @@
       },
       {
        "title": "Core Platform Development",
-       "duration": "16 weeks",
+       "duration": "14 weeks",
        "activities": [
         "Cloud platform development and deployment",
         "Partner API integrations and data standardization",
@@ -1912,16 +1924,16 @@
        ],
        "deliverables": [
         "Core platform with real-time tracking capabilities",
-        "Integrated data feeds from 10+ major partners",
+        "Integrated data feeds from 6 pilot partners",
         "Validated predictive models for delay prediction",
         "Pilot route implementation with demonstrated improvements"
        ]
       },
       {
        "title": "Global Rollout & Optimization",
-       "duration": "24 weeks",
+       "duration": "23 weeks",
        "activities": [
-        "Phased integration of remaining 140+ partners",
+        "Phased integration of the remaining 19 partner systems",
         "Advanced analytics and optimization feature deployment",
         "Global monitoring and performance optimization",
         "Customer-facing application development and launch"
@@ -1966,7 +1978,7 @@
      ],
      "challenges": [
       {
-       "challenge": "Inconsistent data quality and formats across 25+ partner systems",
+       "challenge": "Inconsistent data quality and formats across 25 partner systems",
        "solution": "Developed universal data transformation engine handling multiple formats"
       },
       {
@@ -1974,11 +1986,11 @@
        "solution": "Created win-win partner value propositions with shared benefits"
       },
       {
-       "challenge": "Massive scale requirements handling 50M+ daily tracking requests",
+       "challenge": "Scale requirements of 2M+ daily tracking events",
        "solution": "Implemented globally distributed cloud architecture with edge computing"
       },
       {
-       "challenge": "Regulatory compliance across 150+ countries with varying requirements",
+       "challenge": "Regulatory compliance across 18 countries with varying requirements",
        "solution": "Established regulatory compliance framework with local expertise partners"
       }
      ]
@@ -2018,12 +2030,12 @@
      ],
      "qualitative": [
       "Transformed from reactive to predictive supply chain management",
-      "Established industry leadership in supply chain transparency",
+      "Built customer trust through shared, real-time visibility",
       "Created competitive differentiation through superior customer experience",
       "Improved partner relationships through shared visibility and collaboration"
      ],
      "longTerm": [
-      "Market leadership position in transparent logistics services",
+      "Stronger position in transparent logistics services",
       "New revenue opportunities through supply chain consulting services",
       "Enhanced customer retention through superior visibility and reliability",
       "Competitive advantage in sustainability through optimized routing"
@@ -2053,11 +2065,1817 @@
       "Create dedicated customer success teams to maximize adoption and value realization"
      ],
      "leadership": [
-      "This transformation demonstrates the critical importance of approaching technology initiatives as comprehensive business transformations rather than isolated technical projects. The success metrics achieved were possible because we addressed the fundamental interconnections between people, processes, products, and partnerships.",
-      "For C-level executives considering similar initiatives, the key takeaway is that sustainable transformation requires equal investment in organizational change management and technical capabilities. The highest ROI comes from solutions that enhance human decision-making rather than replacing it.",
-      "Our methodology has proven successful across multiple industry verticals because it focuses on creating adaptive organizational capabilities rather than implementing rigid technological solutions."
+      "Supply chain visibility starts with agreeing one data standard with partners before building dashboards.",
+      "Savings should be reported net of platform and run costs, so leaders see the real return."
      ]
-    }
+    },
+    "imageAlt": ""
+   },
+   {
+    "slug": "rcm-ai-process-excellence",
+    "title": "AI-Enabled Revenue Cycle Excellence",
+    "detailTitle": "AI-Enabled Revenue Cycle Process Excellence Program",
+    "industry": "Healthcare Revenue Cycle",
+    "roi": "300%",
+    "duration": "15 months",
+    "summaryChallenge": "AR and coding teams across many accounts and sites improving in different ways while denials and payer complexity rose",
+    "summarySolution": "Built one process excellence system and embedded AI models in how claims are allocated and monitored",
+    "keyResults": [
+     "About $1.2M savings in 15 months from Lean and AI models",
+     "11 AR and productivity toolkits in daily use",
+     "14 DMAIC reference sets across AR and coding",
+     "4 Green Belt cohorts mentored through full DMAIC cycles"
+    ],
+    "technologies": [
+     "AI/ML",
+     "Lean Six Sigma",
+     "Data Analytics",
+     "Process Excellence"
+    ],
+    "relatedServices": [
+     "ai-machine-learning",
+     "lean-six-sigma",
+     "data-engineering"
+    ],
+    "image": null,
+    "executiveSummary": "Gave a US healthcare revenue cycle services company one data-driven improvement system across its India and Philippines delivery centers, with AI embedded in claims allocation and monitoring, delivering about $1.2M in savings over 15 months.",
+    "clientProfile": {
+     "Organization": "US-focused Healthcare Revenue Cycle Services Company",
+     "Industry": "Healthcare Revenue Cycle Management",
+     "Project Scope": "APAC Process Excellence Program"
+    },
+    "keyTechnologies": [
+     "AI/ML",
+     "Lean Six Sigma",
+     "Data Analytics",
+     "Process Excellence",
+     "Predictive Modeling"
+    ],
+    "verticalsIntro": "The same approach is applicable to:",
+    "verticals": [
+     "Hospitals",
+     "Physician Groups",
+     "Imaging Centers",
+     "Dialysis Providers"
+    ],
+    "quickFacts": {
+     "roi": "300%",
+     "timeline": "15 months",
+     "teamSize": "6 specialists",
+     "investment": "$300K"
+    },
+    "challenge": {
+     "title": "Fragmented Improvement Across Sites and Accounts",
+     "body": "Accounts receivable and medical coding teams worked across many client accounts and several sites, each with its own way of improving. Leadership wanted one method, faster improvement cycles and decisions grounded in data rather than supervisor judgment.",
+     "groups": [
+      {
+       "title": "Business Impact",
+       "items": [
+        "Rising claim denials and payer complexity",
+        "Improvement gains not repeatable across accounts",
+        "Savings hard to measure and attribute"
+       ]
+      },
+      {
+       "title": "Technical Challenges",
+       "items": [
+        "Claims allocated to agents by static rules",
+        "No shared data model for claims and defects",
+        "Improvement projects started from a blank page"
+       ]
+      },
+      {
+       "title": "Organizational Challenges",
+       "items": [
+        "Improvement depended on a few experts",
+        "No common way to assess accounts or measure culture",
+        "Different methods at each delivery center"
+       ]
+      },
+      {
+       "title": "Market Pressures",
+       "items": [
+        "US providers expecting faster cash and fewer denials",
+        "Clients asking for evidence of continuous improvement"
+       ]
+      }
+     ]
+    },
+    "solution": {
+     "title": "A House of Process Excellence with AI at Its Core",
+     "body": "We designed a process excellence system anchored on the Shingo Model and HFMA MAP Keys, built the toolkits and mentor bench to run it, then added AI where judgment was slowing work.",
+     "methodology": "Lean Six Sigma DMAIC with data-driven project selection and AI-assisted work allocation",
+     "groups": [
+      {
+       "title": "Key Innovations",
+       "items": [
+        "Machine learning models predicting claim-level defects and ranking work",
+        "Unsupervised clustering to find natural claim groupings for standard handling",
+        "Complaint and termination analytics with early-warning triggers",
+        "Productivity benefit simulator to model gains before rollout"
+       ]
+      },
+      {
+       "title": "Technology Stack",
+       "items": [
+        "Python",
+        "XGBoost",
+        "Random Survival Forest",
+        "K-Modes",
+        "Simulation"
+       ]
+      },
+      {
+       "title": "Competitive Differentiators",
+       "items": [
+        "Master Black Belt mentoring with RCM domain depth",
+        "Toolkits anchored to HFMA, AHIMA, AAPC and CMS references",
+        "Mentor bench built from the client's own Black Belts"
+       ]
+      }
+     ],
+     "framework": [
+      {
+       "title": "People and Capability",
+       "items": [
+        "Mentored 4 Green Belt cohorts through full DMAIC cycles",
+        "Built an internal mentor bench from the client's Black Belts",
+        "Ran a Big Y funnelling workshop for a delivery center certifying its whole team"
+       ]
+      },
+      {
+       "title": "Process and Method",
+       "items": [
+        "Yellow Belt DMAIC reference sets for 8 AR and 6 coding themes",
+        "10 AR Excellence Toolkits plus a productivity toolkit",
+        "Discovery surveys for account transition and steady state"
+       ]
+      },
+      {
+       "title": "AI and Analytics",
+       "items": [
+        "Claim defect prediction and work allocation console",
+        "Patient contact failure analytics and early warning",
+        "Value stream analytics for the largest account"
+       ]
+      },
+      {
+       "title": "Governance and Culture",
+       "items": [
+        "FY27 APAC program portfolio with named owners and sponsors",
+        "House of Process Excellence with a maturity journey",
+        "Culture measurement framework common to all departments"
+       ]
+      }
+     ]
+    },
+    "process": {
+     "phases": [
+      {
+       "title": "System Design",
+       "duration": "8 weeks",
+       "activities": [
+        "Process excellence maturity assessment",
+        "Program portfolio design with owners and sponsors",
+        "House of Process Excellence and operating architecture"
+       ],
+       "deliverables": [
+        "Program portfolio",
+        "Operating architecture",
+        "Maturity journey"
+       ]
+      },
+      {
+       "title": "Toolkit and Capability Build",
+       "duration": "20 weeks",
+       "activities": [
+        "DMAIC reference sets for AR and coding themes",
+        "AR Excellence Toolkits with diagnostics and Gemba checklists",
+        "Green Belt cohort mentoring"
+       ],
+       "deliverables": [
+        "14 reference sets",
+        "11 toolkits",
+        "Trained belt cohorts"
+       ]
+      },
+      {
+       "title": "AI Embedding and Scale",
+       "duration": "Ongoing (measured over 15 months)",
+       "activities": [
+        "Claims defect prediction and allocation console",
+        "Contact failure analytics and value stream work",
+        "Benefit tracking and savings validation"
+       ],
+       "deliverables": [
+        "AI models in allocation",
+        "Early-warning system",
+        "About $1.2M validated savings"
+       ]
+      }
+     ],
+     "engagement": [
+      {
+       "title": "Research Methods",
+       "items": [
+        "Gemba walks at delivery centers",
+        "Diagnostic questionnaires by account",
+        "Leadership and team workshops",
+        "Big Y funnelling"
+       ]
+      },
+      {
+       "title": "Data Sources",
+       "items": [
+        "Claims and AR inventory extracts",
+        "Denial and payment data",
+        "Complaint and termination trackers",
+        "Productivity reports"
+       ]
+      },
+      {
+       "title": "Key Stakeholders",
+       "items": [
+        "APAC process excellence leadership",
+        "Operations and quality leaders",
+        "Automation team",
+        "Client Black Belts and Green Belts"
+       ]
+      }
+     ],
+     "challenges": [
+      {
+       "challenge": "Different improvement methods at each site",
+       "solution": "One House of Process Excellence with shared reference projects"
+      },
+      {
+       "challenge": "Dependence on a few internal experts",
+       "solution": "Mentor bench drawn from the client's own Black Belts"
+      },
+      {
+       "challenge": "Low trust in model-driven allocation",
+       "solution": "Console separating measured from illustrative data, with human sign-off"
+      },
+      {
+       "challenge": "Savings hard to attribute",
+       "solution": "Benefit simulator and baseline plan agreed before rollout"
+      }
+     ]
+    },
+    "results": {
+     "metrics": [
+      {
+       "name": "Savings from Lean and AI Models",
+       "before": "Baseline",
+       "after": "About $1.2M",
+       "improvement": "About $1.2M savings"
+      },
+      {
+       "name": "DMAIC Reference Sets",
+       "before": "0",
+       "after": "14",
+       "improvement": "14 themes covered"
+      },
+      {
+       "name": "AR and Productivity Toolkits",
+       "before": "0",
+       "after": "11",
+       "improvement": "11 toolkits in use"
+      }
+     ],
+     "qualitative": [
+      "One improvement language across sites and accounts",
+      "Decisions on work allocation grounded in data",
+      "Leadership confidence in measured, attributable savings"
+     ],
+     "longTerm": [
+      "Internal mentor bench that sustains improvement without outside help",
+      "AI models that improve as more accounts are onboarded",
+      "A repeatable offer to win and retain US provider clients"
+     ]
+    },
+    "insights": {
+     "worked": [
+      "Starting every project from a proven reference set",
+      "Mentors drawn from the client's own Black Belts",
+      "One leader metric for AI-assisted allocation"
+     ],
+     "challenges": [
+      "Aligning several delivery centers on one method",
+      "Building a clean data model before modeling",
+      "Separating measured results from projections"
+     ],
+     "recommendations": [
+      "Put the data model in place before the AI models",
+      "Agree the savings baseline before rollout",
+      "Grow internal mentors early"
+     ],
+     "leadership": [
+      "Process excellence and AI work best as one program: the method decides where AI is worth applying, and the data shows whether it worked.",
+      "Savings become credible when they are measured against a baseline the business agreed before the work began."
+     ]
+    },
+    "imageAlt": ""
+   },
+   {
+    "slug": "claims-intelligence-console",
+    "title": "Claims Intelligence Console",
+    "detailTitle": "Intelligent Defect Management and Claims Work Allocation Console",
+    "industry": "Healthcare Revenue Cycle",
+    "roi": "Pilot",
+    "duration": "6 months",
+    "summaryChallenge": "AR claims allocated by static rules, with much inventory unworked until close to the payer's timely filing limit",
+    "summarySolution": "AI defect prediction and pattern-based work allocation in one governed, interactive console",
+    "keyResults": [
+     "14 production AI models and 3 analytical techniques",
+     "Trained on 19,248 real claim records",
+     "Single-agent ownership model designed to replace 3-agent hand-offs",
+     "Pilot on 5 accounts, scaling to 30+ of 43"
+    ],
+    "technologies": [
+     "AI/ML",
+     "Data Engineering",
+     "Predictive Analytics",
+     "Optimization"
+    ],
+    "relatedServices": [
+     "ai-machine-learning",
+     "data-engineering",
+     "technology-consulting"
+    ],
+    "image": null,
+    "executiveSummary": "Built an AI console that predicts claim defects, groups claims into patterns and matches each claim to the right agent or to automation, piloted on 5 of a 43-account portfolio with a plan to scale to 30+ accounts.",
+    "clientProfile": {
+     "Organization": "US-focused Healthcare Revenue Cycle Services Company",
+     "Industry": "Healthcare Revenue Cycle Management",
+     "Project Scope": "AR Claims Allocation Across 43 Accounts"
+    },
+    "keyTechnologies": [
+     "XGBoost",
+     "Survival Analysis",
+     "Clustering",
+     "Optimization",
+     "Active Learning"
+    ],
+    "verticalsIntro": "The same approach is applicable to:",
+    "verticals": [
+     "Revenue Cycle Management",
+     "Health Insurance Claims",
+     "Medical Billing",
+     "Shared Services"
+    ],
+    "quickFacts": {
+     "roi": "Pilot",
+     "timeline": "6 months",
+     "teamSize": "5 specialists",
+     "investment": "Part of program"
+    },
+    "challenge": {
+     "title": "Static Allocation in a High-Risk Claims Inventory",
+     "body": "Claims were allocated through static rules and supervisor judgment. Complex claims did not always reach experienced people, simple claims took agent time that automation could handle, and much inventory went unworked until close to the payer's timely filing limit.",
+     "groups": [
+      {
+       "title": "Business Impact",
+       "items": [
+        "Revenue at risk from claims crossing timely filing limits",
+        "Agent time spent on claims automation could handle",
+        "No clear measure of agent productivity"
+       ]
+      },
+      {
+       "title": "Technical Challenges",
+       "items": [
+        "No unified claim data model",
+        "Aging tracked in static buckets",
+        "Payer and denial patterns hidden in raw data"
+       ]
+      },
+      {
+       "title": "Organizational Challenges",
+       "items": [
+        "Three-agent hand-off sequence with no single owner",
+        "Allocation dependent on supervisor judgment",
+        "No governed path from pattern to live rule"
+       ]
+      },
+      {
+       "title": "Market Pressures",
+       "items": [
+        "Growing payer complexity and denial volumes",
+        "Clients expecting faster cash collection",
+        "Pressure to scale without adding headcount"
+       ]
+      }
+     ]
+    },
+    "solution": {
+     "title": "Pattern-Based Allocation Driven by Prediction",
+     "body": "We ran allocation workshops with operations, quality and automation leaders, wrote the business requirements, and built a defect prediction suite and console that answers one question: how many more claims can each agent resolve per day?",
+     "methodology": "Design workshops, a 5-account pilot and governed scale-up, with claims resolved per agent per day as the single leader metric",
+     "groups": [
+      {
+       "title": "Key Innovations",
+       "items": [
+        "Three-level pattern hierarchy: complexity-rated, standard and direct-to-action patterns",
+        "Time-to-event risk curves replacing static aging buckets",
+        "Optimal claim-to-agent assignment with a learning allocation policy",
+        "Quality reviews turned into training data through active learning"
+       ]
+      },
+      {
+       "title": "Technology Stack",
+       "items": [
+        "Python",
+        "XGBoost",
+        "Random Survival Forest",
+        "K-Modes",
+        "Hungarian Algorithm",
+        "Thompson Sampling",
+        "Monte Carlo"
+       ]
+      },
+      {
+       "title": "Competitive Differentiators",
+       "items": [
+        "Models trained on the client's own claims, not generic data",
+        "Console labels measured and illustrative data separately",
+        "Human quality gate and director sign-off before any pattern goes live"
+       ]
+      }
+     ],
+     "framework": [
+      {
+       "title": "Operating Model",
+       "items": [
+        "Single-agent total ownership replacing a three-agent sequence",
+        "Claims routed by agent skill and tenure",
+        "24 to 48 hour quality review gate"
+       ]
+      },
+      {
+       "title": "Data Foundation",
+       "items": [
+        "Master data model of 21 files",
+        "63-field enriched claim file",
+        "Reference masters and source streams joined"
+       ]
+      },
+      {
+       "title": "AI Models",
+       "items": [
+        "Timely filing, never-touched, denial and payment-likelihood scores",
+        "Clustering and association rules for pattern discovery",
+        "Markov chain analysis of claim state transitions"
+       ]
+      },
+      {
+       "title": "Scale and Governance",
+       "items": [
+        "Pilot reviewed with the CEO",
+        "Roadmap from 5 to 30+ accounts",
+        "Models retrained on larger data at each phase"
+       ]
+      }
+     ]
+    },
+    "process": {
+     "phases": [
+      {
+       "title": "Requirements and Design",
+       "duration": "6 weeks",
+       "activities": [
+        "Work allocation workshops",
+        "Decision rules and governance",
+        "Pattern hierarchy design"
+       ],
+       "deliverables": [
+        "Business requirements document",
+        "Pattern hierarchy",
+        "Governance model"
+       ]
+      },
+      {
+       "title": "Data and Model Build",
+       "duration": "10 weeks",
+       "activities": [
+        "21-file master data model",
+        "Training on 19,248 claim records",
+        "Defect prediction suite"
+       ],
+       "deliverables": [
+        "14 production models",
+        "Enriched claim file",
+        "Model documentation"
+       ]
+      },
+      {
+       "title": "Console and Pilot",
+       "duration": "10 weeks",
+       "activities": [
+        "Interactive console with drill-down",
+        "Productivity benefit simulator",
+        "Pilot on 5 accounts and CEO review"
+       ],
+       "deliverables": [
+        "Pilot console",
+        "Benefit simulator",
+        "Phase 2 scale-up plan"
+       ]
+      }
+     ],
+     "engagement": [
+      {
+       "title": "Research Methods",
+       "items": [
+        "Allocation workshops",
+        "Claim-level data profiling",
+        "Pilot reviews"
+       ]
+      },
+      {
+       "title": "Data Sources",
+       "items": [
+        "AR inventory and claim history",
+        "Denial data",
+        "Payer reference masters",
+        "Quality review records"
+       ]
+      },
+      {
+       "title": "Key Stakeholders",
+       "items": [
+        "CEO and operations directors",
+        "Quality team",
+        "Automation team",
+        "AR agents and team leads"
+       ]
+      }
+     ],
+     "challenges": [
+      {
+       "challenge": "Limited data from 5 pilot accounts",
+       "solution": "Active learning turns each quality review into new training data"
+      },
+      {
+       "challenge": "Trust in model output",
+       "solution": "Console separates measured from illustrative data; humans approve every pattern"
+      },
+      {
+       "challenge": "Moving to single-agent ownership",
+       "solution": "Quality gate and phased rollout by account"
+      },
+      {
+       "challenge": "Many data sources with different formats",
+       "solution": "21-file master data model with one enriched claim file"
+      }
+     ]
+    },
+    "results": {
+     "metrics": [
+      {
+       "name": "Production AI Models",
+       "before": "0",
+       "after": "14",
+       "improvement": "14 models built"
+      },
+      {
+       "name": "Agents Handling Each Claim",
+       "before": "3",
+       "after": "1 (designed)",
+       "improvement": "Single-agent ownership"
+      },
+      {
+       "name": "Quality Review Gate",
+       "before": "None",
+       "after": "24-48 hours",
+       "improvement": "Governed gate"
+      },
+      {
+       "name": "Accounts on AI Allocation",
+       "before": "0",
+       "after": "5 (pilot)",
+       "improvement": "Scaling to 30+"
+      }
+     ],
+     "qualitative": [
+      "Allocation decisions explained claim by claim",
+      "Clear ownership of every claim",
+      "A shared, data-driven view of inventory risk"
+     ],
+     "longTerm": [
+      "Models that improve as more accounts join",
+      "Automation of simple, direct-to-action patterns",
+      "A scalable AI product for the full portfolio"
+     ]
+    },
+    "insights": {
+     "worked": [
+      "Answering one leadership question with one leader metric",
+      "Pilot on a small set of accounts before scaling",
+      "Human sign-off built into the workflow"
+     ],
+     "challenges": [
+      "Building a clean data model across many sources",
+      "Balancing model accuracy with explainability",
+      "Changing a long-standing hand-off model"
+     ],
+     "recommendations": [
+      "Start with the decision, then choose the model",
+      "Label measured and projected results separately",
+      "Retrain models at every scale-up step"
+     ],
+     "leadership": [
+      "AI allocation earns trust when agents and supervisors can see why each claim was routed the way it was.",
+      "The value of prediction comes from changing the operating model, not from the model score alone."
+     ]
+    },
+    "imageAlt": ""
+   },
+   {
+    "slug": "patient-contact-early-warning",
+    "title": "Patient Contact Early-Warning System",
+    "detailTitle": "Patient Contact Failure Analytics and Early-Warning System",
+    "industry": "Healthcare Revenue Cycle",
+    "roi": "Delivered",
+    "duration": "4 months",
+    "summaryChallenge": "Recurring client complaints and task terminations in the patient contact service, with no shared view of why",
+    "summarySolution": "Complaint analytics, a 36-mode failure register and scored instruments that raise early-warning triggers",
+    "keyResults": [
+     "36 failure modes traced to source records",
+     "12 automated early-warning triggers",
+     "2 scored instruments for transition and steady state",
+     "Deployed through the client's learning platform"
+    ],
+    "technologies": [
+     "AI Analytics",
+     "Lean Six Sigma",
+     "Process Excellence"
+    ],
+    "relatedServices": [
+     "ai-machine-learning",
+     "lean-six-sigma"
+    ],
+    "image": null,
+    "executiveSummary": "Turned complaint and termination records into an evidence-based failure register and two scored instruments, so leadership sees account risk in the patient contact service earlier, before an account is at risk.",
+    "clientProfile": {
+     "Organization": "US-focused Healthcare Revenue Cycle Services Company",
+     "Industry": "Healthcare Revenue Cycle Management",
+     "Project Scope": "Patient Contact Service, Philippines Delivery Center"
+    },
+    "keyTechnologies": [
+     "Complaint Analytics",
+     "Scoring Models",
+     "Failure Mode Register",
+     "Root Cause Analysis"
+    ],
+    "verticalsIntro": "The same approach is applicable to:",
+    "verticals": [
+     "Patient Access",
+     "Contact Centers",
+     "Healthcare BPO",
+     "Customer Service"
+    ],
+    "quickFacts": {
+     "roi": "Delivered",
+     "timeline": "4 months",
+     "teamSize": "4 specialists",
+     "investment": "Part of program"
+    },
+    "challenge": {
+     "title": "Recurring Failures with No Early Signal",
+     "body": "The patient contact (calling) service had recurring client complaints and some task terminations, but no shared view of why failures happened or how to see them coming.",
+     "groups": [
+      {
+       "title": "Business Impact",
+       "items": [
+        "Revenue at risk when tasks are terminated",
+        "Repeat client complaints",
+        "Effort spent firefighting instead of preventing"
+       ]
+      },
+      {
+       "title": "Technical Challenges",
+       "items": [
+        "Complaint, termination and data collection records held separately",
+        "No scoring of account health",
+        "No link between failures and their causes"
+       ]
+      },
+      {
+       "title": "Organizational Challenges",
+       "items": [
+        "Account health judged differently by each manager",
+        "No standard check at account transition",
+        "Lessons not shared across accounts"
+       ]
+      },
+      {
+       "title": "Market Pressures",
+       "items": [
+        "US clients expecting consistent patient experience",
+        "Contract risk on critical accounts",
+        "Rising expectations for proactive reporting"
+       ]
+      }
+     ]
+    },
+    "solution": {
+     "title": "Failure Analytics and Scored Early Warning",
+     "body": "We analyzed the full complaint tracker, termination log and data collection plan, ran root cause analysis on three critical accounts, and turned the findings into scored instruments that flag risk early.",
+     "methodology": "Root cause analysis and failure mode registers, followed by instrument and scoring model design",
+     "groups": [
+      {
+       "title": "Key Innovations",
+       "items": [
+        "Failure modes ranked by cost and frequency from complaint and termination data",
+        "Scoring model that flags gate-critical answers automatically",
+        "12 early-warning triggers raised before an account is at risk",
+        "Interactive value studio for leadership"
+       ]
+      },
+      {
+       "title": "Technology Stack",
+       "items": [
+        "Complaint Analytics",
+        "Scoring Models",
+        "Learning Platform Question Banks"
+       ]
+      },
+      {
+       "title": "Competitive Differentiators",
+       "items": [
+        "Every failure mode traced to a source record",
+        "Separate instruments for transition and steady state",
+        "Delivered through the client's own learning platform"
+       ]
+      }
+     ],
+     "framework": [
+      {
+       "title": "Evidence",
+       "items": [
+        "Full complaint and termination analysis",
+        "Root cause analysis on 3 critical accounts",
+        "36-mode failure register"
+       ]
+      },
+      {
+       "title": "Instruments",
+       "items": [
+        "Account transition instrument",
+        "Steady-state instrument",
+        "Scoring model for each"
+       ]
+      },
+      {
+       "title": "Early Warning",
+       "items": [
+        "12 trigger set",
+        "Gate-critical answer flags",
+        "Leadership value studio"
+       ]
+      },
+      {
+       "title": "Deployment",
+       "items": [
+        "Question banks on the learning platform",
+        "Manager guidance for each instrument",
+        "Review cadence for triggered accounts"
+       ]
+      }
+     ]
+    },
+    "process": {
+     "phases": [
+      {
+       "title": "Diagnose",
+       "duration": "6 weeks",
+       "activities": [
+        "Complaint and termination analysis",
+        "Root cause analysis on 3 accounts",
+        "Data collection plan review"
+       ],
+       "deliverables": [
+        "36-mode failure register",
+        "Root cause reports"
+       ]
+      },
+      {
+       "title": "Design",
+       "duration": "6 weeks",
+       "activities": [
+        "Instrument design",
+        "Scoring models",
+        "Trigger thresholds"
+       ],
+       "deliverables": [
+        "2 instruments",
+        "12 early-warning triggers"
+       ]
+      },
+      {
+       "title": "Deploy",
+       "duration": "5 weeks",
+       "activities": [
+        "Question banks on the learning platform",
+        "Leadership value studio"
+       ],
+       "deliverables": [
+        "Deployed instruments",
+        "Value studio"
+       ]
+      }
+     ],
+     "engagement": [
+      {
+       "title": "Research Methods",
+       "items": [
+        "Root cause analysis",
+        "Failure mode analysis",
+        "Call workflow review",
+        "Manager interviews"
+       ]
+      },
+      {
+       "title": "Data Sources",
+       "items": [
+        "Complaint tracker",
+        "Termination log",
+        "Data collection plan"
+       ]
+      },
+      {
+       "title": "Key Stakeholders",
+       "items": [
+        "Delivery center leadership",
+        "Account managers",
+        "Quality team",
+        "Process excellence team"
+       ]
+      }
+     ],
+     "challenges": [
+      {
+       "challenge": "Failure causes disputed between teams",
+       "solution": "Each failure mode traced to its source record"
+      },
+      {
+       "challenge": "Different risks at transition and in steady state",
+       "solution": "Two instruments with their own scoring models"
+      },
+      {
+       "challenge": "Managers lacking time for long assessments",
+       "solution": "Question banks deployed on the existing learning platform"
+      },
+      {
+       "challenge": "Leadership needing a quick view",
+       "solution": "Interactive value studio with trigger status"
+      }
+     ]
+    },
+    "results": {
+     "metrics": [
+      {
+       "name": "Documented Failure Modes",
+       "before": "0",
+       "after": "36",
+       "improvement": "36 modes registered"
+      },
+      {
+       "name": "Early-Warning Triggers",
+       "before": "0",
+       "after": "12",
+       "improvement": "12 triggers live"
+      },
+      {
+       "name": "Standard Account Instruments",
+       "before": "0",
+       "after": "2",
+       "improvement": "Transition and steady state"
+      }
+     ],
+     "qualitative": [
+      "One shared view of why failures happen",
+      "Earlier, evidence-based conversations with clients",
+      "Managers assess accounts the same way"
+     ],
+     "longTerm": [
+      "Fewer terminations through earlier intervention",
+      "Lessons carried from one account to the next",
+      "A standard check for every new account"
+     ]
+    },
+    "insights": {
+     "worked": [
+      "Tracing every failure mode to a source record",
+      "Using the client's own learning platform",
+      "Separate instruments for different account stages"
+     ],
+     "challenges": [
+      "Joining records kept in different trackers",
+      "Agreeing trigger thresholds",
+      "Keeping instruments short enough to use"
+     ],
+     "recommendations": [
+      "Measure complaints and terminations for two quarters after rollout",
+      "Review triggers monthly with account managers",
+      "Extend instruments to every new account"
+     ],
+     "leadership": [
+      "Early warning works when the signals come from evidence the teams already trust.",
+      "Standard instruments turn individual judgment into shared, comparable insight."
+     ]
+    },
+    "imageAlt": ""
+   },
+   {
+    "slug": "dialysis-value-stream-reengineering",
+    "title": "Dialysis Account Value Stream Re-engineering",
+    "detailTitle": "End-to-End Value Stream Re-engineering for a Large Dialysis Provider Account",
+    "industry": "Healthcare Revenue Cycle",
+    "roi": "Delivered",
+    "duration": "3 months",
+    "summaryChallenge": "The largest account had grown through added worklists and hand-offs across two delivery centers",
+    "summarySolution": "End-to-end Lean value stream maps, complaint analytics and a CEO-endorsed 90-day roadmap",
+    "keyResults": [
+     "23 processes mapped from front end to cash",
+     "31 cross-site hand-offs documented",
+     "90-day roadmap presented to the CEO Council",
+     "Account health radar from complaint analytics"
+    ],
+    "technologies": [
+     "Lean Six Sigma",
+     "Value Stream Mapping",
+     "AI Analytics"
+    ],
+    "relatedServices": [
+     "lean-six-sigma"
+    ],
+    "image": null,
+    "executiveSummary": "Built a single Lean value stream map of a large dialysis provider account's revenue cycle, covering 23 processes and 31 cross-site hand-offs, and gave the CEO Council a 90-day roadmap with three clear decisions.",
+    "clientProfile": {
+     "Organization": "US-focused Healthcare Revenue Cycle Services Company",
+     "Industry": "Healthcare Revenue Cycle Management",
+     "Project Scope": "Large Dialysis Provider Account"
+    },
+    "keyTechnologies": [
+     "Value Stream Mapping",
+     "Rolled Throughput Yield",
+     "Complaint Analytics",
+     "Lean"
+    ],
+    "verticalsIntro": "The same approach is applicable to:",
+    "verticals": [
+     "Dialysis Providers",
+     "Hospitals",
+     "Specialty Clinics",
+     "Healthcare BPO"
+    ],
+    "quickFacts": {
+     "roi": "Delivered",
+     "timeline": "3 months",
+     "teamSize": "4 specialists",
+     "investment": "Part of program"
+    },
+    "challenge": {
+     "title": "Scope Creep and Unbalanced Load",
+     "body": "The largest account had grown through added worklists and hand-offs across two delivery centers. Scope had crept beyond what was billed, load was unbalanced between sites, and a system decommissioning had gone ahead without an impact analysis.",
+     "groups": [
+      {
+       "title": "Business Impact",
+       "items": [
+        "Scope and billing alignment",
+        "A system decommissioned without an impact analysis",
+        "Unbalanced load between two sites"
+       ]
+      },
+      {
+       "title": "Technical Challenges",
+       "items": [
+        "No single view from front end to cash",
+        "Worklists added without process design",
+        "Cycle times not measured step by step"
+       ]
+      },
+      {
+       "title": "Organizational Challenges",
+       "items": [
+        "31 hand-offs between sites",
+        "Unclear ownership across front end, coding and billing",
+        "Decisions made without impact analysis"
+       ]
+      },
+      {
+       "title": "Market Pressures",
+       "items": [
+        "High-value account demanding consistent turnaround",
+        "Client scrutiny of cost and quality",
+        "Long-term client relationship to protect"
+       ]
+      }
+     ]
+    },
+    "solution": {
+     "title": "One Map, Six Lenses, Three Decisions",
+     "body": "We mapped the front end, coding and billing processes end to end, diagnosed the account through six lenses, and turned the findings into a 90-day roadmap with three decisions for the CEO: endorse, charter and ratify.",
+     "methodology": "Lean value stream mapping with rolled throughput yield and future-state design",
+     "groups": [
+      {
+       "title": "Key Innovations",
+       "items": [
+        "One value stream map for each of 23 processes",
+        "Rolled throughput yield across the full revenue cycle",
+        "Account health radar from complaint analytics",
+        "Six-lens diagnosis feeding one roadmap"
+       ]
+      },
+      {
+       "title": "Technology Stack",
+       "items": [
+        "Value Stream Mapping",
+        "Rolled Throughput Yield",
+        "Complaint Analytics"
+       ]
+      },
+      {
+       "title": "Competitive Differentiators",
+       "items": [
+        "Front-end-to-cash view across two delivery centers",
+        "Decision-ready roadmap rather than a list of findings",
+        "Presented by the client's own process excellence team"
+       ]
+      }
+     ],
+     "framework": [
+      {
+       "title": "Map",
+       "items": [
+        "Front end, coding and billing walk-throughs",
+        "23 process maps",
+        "31 hand-offs documented"
+       ]
+      },
+      {
+       "title": "Diagnose",
+       "items": [
+        "Six-lens diagnosis",
+        "Rolled throughput yield",
+        "Account health radar"
+       ]
+      },
+      {
+       "title": "Design",
+       "items": [
+        "Future-state value stream",
+        "Prioritised interventions",
+        "Load balancing between sites"
+       ]
+      },
+      {
+       "title": "Decide",
+       "items": [
+        "90-day roadmap",
+        "CEO Council decisions: endorse, charter, ratify",
+        "Measurement plan for each step"
+       ]
+      }
+     ]
+    },
+    "process": {
+     "phases": [
+      {
+       "title": "Map",
+       "duration": "4 weeks",
+       "activities": [
+        "Process walk-throughs at both sites",
+        "Hand-off documentation",
+        "Value stream maps"
+       ],
+       "deliverables": [
+        "23 value stream maps",
+        "Hand-off register"
+       ]
+      },
+      {
+       "title": "Diagnose",
+       "duration": "4 weeks",
+       "activities": [
+        "Six-lens diagnosis",
+        "Complaint analytics",
+        "Rolled throughput yield"
+       ],
+       "deliverables": [
+        "Account health radar",
+        "Diagnosis report"
+       ]
+      },
+      {
+       "title": "Decide",
+       "duration": "4 weeks",
+       "activities": [
+        "Future-state design",
+        "Roadmap build",
+        "CEO Council presentation"
+       ],
+       "deliverables": [
+        "90-day roadmap",
+        "Endorsed interventions"
+       ]
+      }
+     ],
+     "engagement": [
+      {
+       "title": "Research Methods",
+       "items": [
+        "Process owner interviews",
+        "Value stream mapping workshops",
+        "Complaint analysis"
+       ]
+      },
+      {
+       "title": "Data Sources",
+       "items": [
+        "Worklists and volumes",
+        "Complaint tracker",
+        "Scope and volume records",
+        "System change records"
+       ]
+      },
+      {
+       "title": "Key Stakeholders",
+       "items": [
+        "CEO Council",
+        "Account leadership",
+        "Front end, coding and billing teams",
+        "Process excellence team"
+       ]
+      }
+     ],
+     "challenges": [
+      {
+       "challenge": "Two sites with different views of the work",
+       "solution": "One end-to-end map agreed by both sites"
+      },
+      {
+       "challenge": "Cycle times not measured",
+       "solution": "Maps marked directional until each step is measured"
+      },
+      {
+       "challenge": "Too many possible fixes",
+       "solution": "Six-lens diagnosis ranking interventions by impact"
+      },
+      {
+       "challenge": "Leadership time limited",
+       "solution": "Three clear decisions instead of a long list of findings"
+      }
+     ]
+    },
+    "results": {
+     "metrics": [
+      {
+       "name": "Processes Mapped End to End",
+       "before": "0",
+       "after": "23",
+       "improvement": "Full revenue cycle covered"
+      },
+      {
+       "name": "Cross-Site Hand-offs Documented",
+       "before": "Unknown",
+       "after": "31",
+       "improvement": "All hand-offs visible"
+      },
+      {
+       "name": "Roadmap",
+       "before": "None",
+       "after": "90 days",
+       "improvement": "Endorsed by the CEO Council"
+      }
+     ],
+     "qualitative": [
+      "A single picture of the account from front end to cash",
+      "Shared ownership across both sites",
+      "Leadership decisions based on evidence"
+     ],
+     "longTerm": [
+      "Scope aligned with what is billed",
+      "Balanced load between delivery centers",
+      "A template for re-engineering other large accounts"
+     ]
+    },
+    "insights": {
+     "worked": [
+      "Presenting three decisions rather than many findings",
+      "Mapping every process on one page",
+      "Letting the client's team present the work"
+     ],
+     "challenges": [
+      "Getting both sites to agree one current state",
+      "Working without measured cycle times",
+      "Untangling worklists added over years"
+     ],
+     "recommendations": [
+      "Run an impact analysis before any system decommissioning",
+      "Measure each step before publishing cycle-time gains",
+      "Review scope against billing every quarter"
+     ],
+     "leadership": [
+      "Large accounts drift through small additions; an end-to-end map makes the drift visible.",
+      "Leaders act faster on three clear decisions than on a long diagnostic report."
+     ]
+    },
+    "imageAlt": ""
+   },
+   {
+    "slug": "hr-transformation-health-insurer",
+    "title": "Complete HR Transformation",
+    "detailTitle": "Complete HR Transformation for a Large Health Insurer",
+    "industry": "Health Insurance",
+    "roi": "Prototype",
+    "duration": "9 months",
+    "summaryChallenge": "Inconsistent job descriptions and no objective way to find high performers, high potentials and successors",
+    "summarySolution": "Standard roles, a competency dictionary and an automatically scored multi-rater assessment on the company's own talent matrix",
+    "keyResults": [
+     "18 designations standardized across 8 job bands",
+     "Manager, self and skip-level inputs scored automatically",
+     "Enterprise skill matrix with 5-level proficiency scale",
+     "Presented to the MD and CEO by the Deputy CHRO"
+    ],
+    "technologies": [
+     "AI Products",
+     "Lean Six Sigma",
+     "People Analytics"
+    ],
+    "relatedServices": [
+     "lean-six-sigma",
+     "ai-machine-learning"
+    ],
+    "image": null,
+    "executiveSummary": "Gave a large Indian health insurer one role and competency architecture for its sales-enabler cadre and an automatically scored assessment that places each employee on the company's own performance and potential matrix.",
+    "clientProfile": {
+     "Organization": "Large Indian Health Insurer",
+     "Industry": "Health Insurance",
+     "Project Scope": "Sales Enablers and Administrative Departments"
+    },
+    "keyTechnologies": [
+     "People Analytics",
+     "Scoring Models",
+     "DMADV",
+     "Competency Modeling"
+    ],
+    "verticalsIntro": "The same approach is applicable to:",
+    "verticals": [
+     "Health Insurance",
+     "Life Insurance",
+     "Banking",
+     "Financial Services"
+    ],
+    "quickFacts": {
+     "roi": "Prototype",
+     "timeline": "9 months",
+     "teamSize": "5 specialists",
+     "investment": "On request"
+    },
+    "challenge": {
+     "title": "Talent Decisions Based on Individual Judgement",
+     "body": "The sales-enabler cadre had grown across many designations and bands with inconsistent job descriptions, no common view of skills and no objective way to identify high performers, high potentials and successors.",
+     "groups": [
+      {
+       "title": "Business Impact",
+       "items": [
+        "Talent retention dependent on individual managers",
+        "No objective succession view for branch and zonal roles"
+       ]
+      },
+      {
+       "title": "Technical Challenges",
+       "items": [
+        "No competency data across bands",
+        "Inconsistent job descriptions",
+        "No structured multi-rater input"
+       ]
+      },
+      {
+       "title": "Organizational Challenges",
+       "items": [
+        "Many designations with overlapping roles",
+        "No objective view of high potentials",
+        "Talent reviews based on single-manager opinion"
+       ]
+      },
+      {
+       "title": "Market Pressures",
+       "items": [
+        "Competition for experienced sales talent",
+        "Rising expectations for fair, transparent career paths"
+       ]
+      }
+     ]
+    },
+    "solution": {
+     "title": "Role Architecture Plus Automatically Scored Assessment",
+     "body": "We standardized roles and competencies, then built an interactive assessment prototype that scores manager, self and skip-level inputs together and places each person on the company's own performance and potential matrix.",
+     "methodology": "Lean Six Sigma Yellow Belt using DMADV (Design for Six Sigma) for talent retention, succession planning and leadership identification",
+     "groups": [
+      {
+       "title": "Key Innovations",
+       "items": [
+        "Standard job descriptions with a structural band code",
+        "Skip-level framework with three questionnaires per cadre",
+        "Automated placement on the performance and potential matrix",
+        "Data-driven competency gap analysis by band and role"
+       ]
+      },
+      {
+       "title": "Technology Stack",
+       "items": [
+        "Interactive Prototype",
+        "Scoring Models",
+        "People Analytics"
+       ]
+      },
+      {
+       "title": "Competitive Differentiators",
+       "items": [
+        "Built on the company's own talent matrix",
+        "Multi-rater scoring instead of single-manager judgment",
+        "Design for Six Sigma rigour applied to HR"
+       ]
+      }
+     ],
+     "framework": [
+      {
+       "title": "Roles",
+       "items": [
+        "18 designations across 8 bands",
+        "Branch to zonal leadership",
+        "Structural band codes"
+       ]
+      },
+      {
+       "title": "Competencies",
+       "items": [
+        "Competency dictionary",
+        "Skill matrix and baseline assessment",
+        "8 competencies per department, 6 role levels"
+       ]
+      },
+      {
+       "title": "Assessment",
+       "items": [
+        "Manager, self and skip-level questionnaires",
+        "automatically scored placement on the talent matrix",
+        "Gap analysis by band and role"
+       ]
+      },
+      {
+       "title": "Capability",
+       "items": [
+        "Yellow Belt DMADV program",
+        "Green Belt project coaching",
+        "Executive-ready project reviews"
+       ]
+      }
+     ]
+    },
+    "process": {
+     "phases": [
+      {
+       "title": "Define Roles",
+       "duration": "10 weeks",
+       "activities": [
+        "Job description standardization",
+        "Band code design",
+        "Leadership alignment"
+       ],
+       "deliverables": [
+        "18 standard job descriptions",
+        "Band structure"
+       ]
+      },
+      {
+       "title": "Build Competencies",
+       "duration": "12 weeks",
+       "activities": [
+        "Competency dictionary",
+        "Skill matrix",
+        "Skip-level framework and questionnaires"
+       ],
+       "deliverables": [
+        "Competency dictionary",
+        "3 questionnaires per cadre"
+       ]
+      },
+      {
+       "title": "Assess and Extend",
+       "duration": "17 weeks",
+       "activities": [
+        "Assessment prototype",
+        "Enterprise skill matrix",
+        "MD and CEO presentation"
+       ],
+       "deliverables": [
+        "Assessment prototype",
+        "Executive summary and framework note"
+       ]
+      }
+     ],
+     "engagement": [
+      {
+       "title": "Research Methods",
+       "items": [
+        "HR leadership workshops",
+        "Role analysis",
+        "Questionnaire design and testing",
+        "DMADV project reviews"
+       ]
+      },
+      {
+       "title": "Data Sources",
+       "items": [
+        "Job descriptions and designations",
+        "Band structures",
+        "Questionnaire responses"
+       ]
+      },
+      {
+       "title": "Key Stakeholders",
+       "items": [
+        "MD and CEO",
+        "Deputy CHRO and Corporate HR",
+        "Sales leadership",
+        "Department heads"
+       ]
+      }
+     ],
+     "challenges": [
+      {
+       "challenge": "Many overlapping designations",
+       "solution": "One role architecture with structural band codes"
+      },
+      {
+       "challenge": "Concern about subjective ratings",
+       "solution": "Three inputs scored together for every employee"
+      },
+      {
+       "challenge": "Leadership familiarity with existing tools",
+       "solution": "Assessment built on the company's own talent matrix"
+      },
+      {
+       "challenge": "Extending beyond the sales cadre",
+       "solution": "Enterprise skill matrix for administrative departments"
+      }
+     ]
+    },
+    "results": {
+     "metrics": [
+      {
+       "name": "Designations with Standard Job Descriptions",
+       "before": "0",
+       "after": "18",
+       "improvement": "Full cadre covered"
+      },
+      {
+       "name": "Job Bands with Structural Codes",
+       "before": "0",
+       "after": "8",
+       "improvement": "Branch to zonal"
+      },
+      {
+       "name": "Inputs per Employee Assessment",
+       "before": "1",
+       "after": "3",
+       "improvement": "Manager, self and skip-level"
+      }
+     ],
+     "qualitative": [
+      "Objective, comparable talent decisions",
+      "Clear career paths for the sales cadre",
+      "HR and business leaders using one language for skills"
+     ],
+     "longTerm": [
+      "A succession pipeline for branch and zonal roles",
+      "Training investment targeted at real skill gaps",
+      "A framework ready to extend across departments"
+     ]
+    },
+    "insights": {
+     "worked": [
+      "Using the company's own performance and potential matrix",
+      "Applying Design for Six Sigma to an HR design problem",
+      "Senior HR sponsorship from the start"
+     ],
+     "challenges": [
+      "Rationalising many designations",
+      "Building trust in multi-rater scores",
+      "Balancing depth with questionnaire length"
+     ],
+     "recommendations": [
+      "Run the assessment for a full review cycle before publishing outcomes",
+      "Refresh the competency dictionary yearly",
+      "Extend the skill matrix one department at a time"
+     ],
+     "leadership": [
+      "Talent decisions become fairer and faster when every rating combines several perspectives.",
+      "A clear role architecture is the foundation that makes people analytics meaningful."
+     ]
+    },
+    "imageAlt": ""
+   },
+   {
+    "slug": "hr-defect-prevention-workflow",
+    "title": "HR Defect Prevention Workflow",
+    "detailTitle": "HR Defect Identification and Prevention Workflow",
+    "industry": "Health Insurance",
+    "roi": "Prototype",
+    "duration": "4 months",
+    "summaryChallenge": "Recurring hiring and onboarding defects fixed one at a time, with no catalog, severity scoring or closed loop",
+    "summarySolution": "A severity-weighted defect catalog with pattern analytics and a path to automated escalation",
+    "keyResults": [
+     "One defect catalog across 4 onboarding stages",
+     "Severity credit points: critical 3, major 2, minor 1",
+     "Reporting by stage and team",
+     "20-slide deck presented to the MD and CEO"
+    ],
+    "technologies": [
+     "Process Excellence",
+     "Analytics"
+    ],
+    "relatedServices": [
+     "lean-six-sigma",
+     "ai-machine-learning"
+    ],
+    "image": null,
+    "executiveSummary": "Built a corrective and preventive action workflow for a large health insurer's Corporate HR team, so every hiring and onboarding defect is weighed by severity, analyzed for patterns and moved toward automated escalation.",
+    "clientProfile": {
+     "Organization": "Large Indian Health Insurer",
+     "Industry": "Health Insurance",
+     "Project Scope": "Corporate HR Hiring and Onboarding"
+    },
+    "keyTechnologies": [
+     "Pattern Analytics",
+     "CAPA",
+     "PDCA",
+     "Planned: Automated Escalation"
+    ],
+    "verticalsIntro": "The same approach is applicable to:",
+    "verticals": [
+     "Health Insurance",
+     "Banking",
+     "Shared Services",
+     "Large Employers"
+    ],
+    "quickFacts": {
+     "roi": "Prototype",
+     "timeline": "4 months",
+     "teamSize": "3 specialists",
+     "investment": "On request"
+    },
+    "challenge": {
+     "title": "Defects Fixed One at a Time",
+     "body": "Corporate HR fixed recurring defects in hiring and onboarding one at a time. There was no shared catalog of errors, no severity scoring and no closed loop from detection to prevention.",
+     "groups": [
+      {
+       "title": "Business Impact",
+       "items": [
+        "Repeat errors in offers and joining",
+        "HR effort spent on rework"
+       ]
+      },
+      {
+       "title": "Technical Challenges",
+       "items": [
+        "Defects tracked informally",
+        "No stage or owner data",
+        "No severity weighting"
+       ]
+      },
+      {
+       "title": "Organizational Challenges",
+       "items": [
+        "No single owner for prevention",
+        "Fixes not shared across HR teams",
+        "No escalation path"
+       ]
+      },
+      {
+       "title": "Market Pressures",
+       "items": [
+        "High-volume hiring for a large branch network",
+        "Competition for talent",
+        "Expectation of a smooth joining experience"
+       ]
+      }
+     ]
+    },
+    "solution": {
+     "title": "A Closed Loop from Detection to Prevention",
+     "body": "We designed a corrective and preventive action workflow for HR as an interactive tool and a formula-driven workbook, organized by onboarding stage and mapped to the actual HR team structure.",
+     "methodology": "Corrective and preventive action (CAPA) with a plan-do-check-act loop",
+     "groups": [
+      {
+       "title": "Key Innovations",
+       "items": [
+        "Error catalog by stage: pre-offer, offer, pre-joining, joining",
+        "Severity credit points so critical defects outweigh minor ones",
+        "Pattern analytics by stage and team",
+        "Automated routing and email escalation in the next version"
+       ]
+      },
+      {
+       "title": "Technology Stack",
+       "items": [
+        "Interactive Tool",
+        "Formula-driven Workbook",
+        "Pattern Analytics",
+        "Planned: Email Escalation"
+       ]
+      },
+      {
+       "title": "Competitive Differentiators",
+       "items": [
+        "Mapped to the real HR team structure",
+        "Defects weighed, not just counted",
+        "Designed with HR input at every revision"
+       ]
+      }
+     ],
+     "framework": [
+      {
+       "title": "Catalogue",
+       "items": [
+        "Errors by onboarding stage",
+        "Owners mapped to HR teams",
+        "Standard defect definitions"
+       ]
+      },
+      {
+       "title": "Score",
+       "items": [
+        "Critical 3, major 2, minor 1",
+        "Severity-weighted reporting",
+        "Trends by stage and team"
+       ]
+      },
+      {
+       "title": "Prevent",
+       "items": [
+        "Corrective and preventive actions",
+        "Pattern analytics",
+        "Review cadence"
+       ]
+      },
+      {
+       "title": "Automate (planned)",
+       "items": [
+        "Routing to owners",
+        "Email escalation",
+        "Closed PDCA loop"
+       ]
+      }
+     ]
+    },
+    "process": {
+     "phases": [
+      {
+       "title": "Catalogue",
+       "duration": "5 weeks",
+       "activities": [
+        "Map errors to onboarding stages",
+        "Map owners to HR teams",
+        "Agree severity rules"
+       ],
+       "deliverables": [
+        "Defect catalog",
+        "Severity scheme"
+       ]
+      },
+      {
+       "title": "Build",
+       "duration": "6 weeks",
+       "activities": [
+        "Interactive tool",
+        "Formula-driven workbook",
+        "Revisions with HR input"
+       ],
+       "deliverables": [
+        "Working prototype"
+       ]
+      },
+      {
+       "title": "Present and Automate",
+       "duration": "6 weeks",
+       "activities": [
+        "Leadership deck",
+        "Escalation design",
+        "Rollout plan"
+       ],
+       "deliverables": [
+        "20-slide leadership deck",
+        "Automation design"
+       ]
+      }
+     ],
+     "engagement": [
+      {
+       "title": "Research Methods",
+       "items": [
+        "HR process walk-throughs",
+        "Defect log analysis",
+        "Team workshops",
+        "Prototype reviews"
+       ]
+      },
+      {
+       "title": "Data Sources",
+       "items": [
+        "Hiring and onboarding records",
+        "Defect logs",
+        "HR team structure"
+       ]
+      },
+      {
+       "title": "Key Stakeholders",
+       "items": [
+        "MD and CEO",
+        "Deputy CHRO",
+        "Talent acquisition team",
+        "Onboarding team"
+       ]
+      }
+     ],
+     "challenges": [
+      {
+       "challenge": "Defects counted but not weighed",
+       "solution": "Severity credit points for every defect"
+      },
+      {
+       "challenge": "Unclear ownership",
+       "solution": "Catalogue mapped to the actual HR team structure"
+      },
+      {
+       "challenge": "Manual chasing of fixes",
+       "solution": "Routing and email escalation designed for the next version"
+      },
+      {
+       "challenge": "Adoption by busy HR teams",
+       "solution": "Simple tool and workbook revised with HR input"
+      }
+     ]
+    },
+    "results": {
+     "metrics": [
+      {
+       "name": "Onboarding Stages Covered",
+       "before": "0",
+       "after": "4",
+       "improvement": "Full lifecycle"
+      },
+      {
+       "name": "Severity Levels",
+       "before": "None",
+       "after": "3",
+       "improvement": "Critical 3, major 2, minor 1"
+      },
+      {
+       "name": "Automated Escalation",
+       "before": "Manual",
+       "after": "Planned",
+       "improvement": "Next version"
+      }
+     ],
+     "qualitative": [
+      "One shared view of HR defects",
+      "Clear ownership by stage and team",
+      "Leadership visibility of the most severe errors"
+     ],
+     "longTerm": [
+      "Fewer repeat errors through prevention",
+      "A better joining experience for new hires",
+      "Automated escalation without manual chasing"
+     ]
+    },
+    "insights": {
+     "worked": [
+      "Mapping defects to the real team structure",
+      "Weighing defects by severity",
+      "Revising the prototype with HR input"
+     ],
+     "challenges": [
+      "Agreeing severity definitions",
+      "Collecting consistent defect data",
+      "Balancing simplicity with completeness"
+     ],
+     "recommendations": [
+      "Collect a quarter of weighted defect data before reporting gains",
+      "Automate escalation once ownership is clear",
+      "Review the catalog every six months"
+     ],
+     "leadership": [
+      "Quality methods from operations translate directly to HR when defects are defined and weighed.",
+      "Prevention starts when every defect has a stage, an owner and a severity."
+     ]
+    },
+    "imageAlt": ""
    }
   ],
   "closing": {
@@ -2067,7 +3885,7 @@
  },
  "industries": {
   "title": "Industries we serve",
-  "lead": "We serve clients across Healthcare, FinTech, Supply Chain, Logistics and Automotive industries. From innovative startups to CMM Level-5 enterprises, our customers consistently find our services exceed their expectations with custom solutions tailored to meet their unique business needs.",
+  "lead": "We serve clients across Healthcare, Health Insurance, FinTech and Financial Services, Supply Chain and Logistics, and Automotive and Manufacturing. From innovative startups to CMMI Level 5 enterprises, we build solutions tailored to each client's business needs.",
   "items": [
    {
     "slug": "healthcare",
@@ -2082,7 +3900,7 @@
        "Patient outcome prediction and personalized treatment plans",
        "Clinical trial optimization and patient matching"
       ],
-      "results": "95% diagnostic accuracy, 40% reduction in clinical trial costs"
+      "results": "Faster, more consistent clinical decisions and lower trial administration costs"
      },
      {
       "service": "data-engineering",
@@ -2104,11 +3922,47 @@
        "Emergency department wait time reduction",
        "Laboratory process improvement and turnaround time reduction"
       ],
-      "results": "50% reduction in patient wait times, 90% error reduction"
+      "results": "Shorter patient wait times and fewer process errors"
      }
     ],
     "caseStudies": [
-     "healthcare-ai-transformation"
+     "healthcare-ai-transformation",
+     "rcm-ai-process-excellence",
+     "claims-intelligence-console",
+     "patient-contact-early-warning",
+     "dialysis-value-stream-reengineering"
+    ]
+   },
+   {
+    "slug": "health-insurance",
+    "name": "Health Insurance",
+    "applications": [
+     {
+      "service": "lean-six-sigma",
+      "serviceTitle": "Lean Six Sigma",
+      "useCases": [
+       "Role and competency architecture for sales cadres",
+       "Defect prevention in hiring and onboarding",
+       "Design for Six Sigma (DMADV) for HR processes",
+       "Green Belt project coaching"
+      ],
+      "results": "One role architecture for 18 designations and a severity-weighted HR defect catalog"
+     },
+     {
+      "service": "ai-machine-learning",
+      "serviceTitle": "AI & Machine Learning",
+      "useCases": [
+       "Automated multi-rater talent assessment",
+       "Pattern analytics on process defects",
+       "Risk scoring for underwriting and claims",
+       "Workflow routing and escalation"
+      ],
+      "results": "Automated placement on the performance and potential matrix"
+     }
+    ],
+    "caseStudies": [
+     "hr-transformation-health-insurer",
+     "hr-defect-prevention-workflow"
     ]
    },
    {
@@ -2124,7 +3978,7 @@
        "Credit risk assessment and automated underwriting",
        "Customer lifetime value prediction and churn prevention"
       ],
-      "results": "99.7% fraud detection rate, 60% faster loan processing"
+      "results": "Higher fraud catch rates and faster loan decisions"
      },
      {
       "service": "data-engineering",
@@ -2135,7 +3989,7 @@
        "Customer behavior analysis and personalization engines",
        "Market data aggregation and algorithmic trading support"
       ],
-      "results": "100M+ transactions/day processing, real-time risk assessment"
+      "results": "High-volume transaction processing with real-time risk assessment"
      },
      {
       "service": "lean-six-sigma",
@@ -2146,7 +4000,7 @@
        "Risk assessment workflow improvements",
        "Compliance process standardization and automation"
       ],
-      "results": "70% faster loan processing, 95% compliance accuracy"
+      "results": "Faster loan processing and fewer compliance exceptions"
      },
      {
       "service": "technology-consulting",
@@ -2157,7 +4011,7 @@
        "Scalable mobile banking application infrastructure",
        "Real-time risk management and fraud detection systems"
       ],
-      "results": "99.99% uptime, sub-millisecond latency for trading"
+      "results": "High-availability, low-latency trading platforms"
      }
     ],
     "caseStudies": []
@@ -2173,9 +4027,9 @@
        "Demand forecasting and inventory optimization",
        "Route optimization for logistics and delivery",
        "Quality control through computer vision inspection",
-       "Predictive maintenance for manufacturing equipment"
+       "Predictive maintenance for fleet and warehouse equipment"
       ],
-      "results": "25% inventory reduction, 30% delivery efficiency improvement"
+      "results": "Up to 71% lower inventory holding costs, as in our Supply Chain story"
      },
      {
       "service": "data-engineering",
@@ -2199,25 +4053,25 @@
     "applications": [
      {
       "service": "industry-4-0",
-      "serviceTitle": "Industry 4.0 Solutions",
+      "serviceTitle": "Industry 4.0 Solutions (Manufacturing)",
       "useCases": [
        "Predictive maintenance for critical production equipment",
        "Quality control through computer vision inspection",
        "Production line optimization and bottleneck elimination",
        "Energy consumption monitoring and optimization"
       ],
-      "results": "70% reduction in downtime, 30% energy savings"
+      "results": "Up to 89% less unplanned downtime, as in our Smart Manufacturing story"
      },
      {
       "service": "industry-4-0",
-      "serviceTitle": "Industry 4.0 Solutions",
+      "serviceTitle": "Industry 4.0 Solutions (Automotive)",
       "useCases": [
        "Connected vehicle data analytics and insights",
        "Assembly line robotics and automation",
        "Supply chain optimization through IoT tracking",
        "Quality assurance through digital inspection systems"
       ],
-      "results": "99.9% quality compliance, 25% faster production cycles"
+      "results": "Higher first-pass quality and shorter production cycles"
      },
      {
       "service": "lean-six-sigma",
@@ -2228,7 +4082,7 @@
        "Quality control process optimization",
        "Supplier delivery performance improvement"
       ],
-      "results": "25% productivity increase, 60% inventory reduction"
+      "results": "Higher line productivity and less work-in-progress inventory"
      }
     ],
     "caseStudies": [
@@ -2242,12 +4096,12 @@
   "title": "About Duanamize",
   "lead": "Transforming businesses through holistic solutions that combine technology with strategic management excellence",
   "image": "/images/about.jpg",
-  "storyTitle": "Leaders in Digital Transformation",
-  "story": "We are pioneers in the Digital Transformation space, serving clients across Healthcare, FinTech, Supply Chain, Logistics and Automotive industries. From innovative startups to CMM Level-5 enterprises, our customers consistently find our services exceed their expectations with custom solutions tailored to meet their unique business needs.",
+  "storyTitle": "Technology and Management, Together",
+  "story": "We help organizations combine technology and management practice, serving clients across Healthcare, FinTech, Supply Chain, Logistics and Automotive industries. From innovative startups to CMMI Level 5 enterprises, we build solutions tailored to each client's business needs.",
   "pillars": [
    {
     "title": "Global Reach",
-    "body": "Serving clients across all geographies with local expertise"
+    "body": "Serving clients across India, North America, Europe, the Middle East and Africa"
    },
    {
     "title": "Holistic Solutions",
@@ -2288,7 +4142,7 @@
    }
   ],
   "teamTitle": "Our Leadership Team",
-  "teamIntro": "Meet the visionary leaders who drive innovation, transformation, and excellence across every aspect of our business operations",
+  "teamIntro": "The people who lead every engagement",
   "leaders": [
    {
     "name": "Dr. Selvan C",
@@ -2300,7 +4154,7 @@
      "Master Black Belt",
      "Global Leader"
     ],
-    "bio": "Dr. Selvan is a globally recognized transformation leader with over 26 years of experience guiding Fortune 100 organizations across Africa, Middle East, Europe, North America, and India. He brings a unique blend of expertise in Lean Six Sigma, Data Science, Analytics, Business Transformation, and Operational Excellence.",
+    "bio": "Dr. Selvan is a globally recognized transformation leader with over 26 years of experience guiding Fortune 500 organizations across Africa, Middle East, Europe, North America, and India. He brings a unique blend of expertise in Lean Six Sigma, Data Science, Analytics, Business Transformation, and Operational Excellence.",
     "stats": [
      "4 Patents Submitted",
      "5,000+ Professionals Trained",
@@ -2324,7 +4178,7 @@
      "Lean Six Sigma Expert",
      "Healthcare Specialist"
     ],
-    "bio": "With over 15+ years of experience in leading and executing Lean Six Sigma and continuous improvement programs, Kalpana Devi is an accomplished executive with a proven track record of delivering results in diverse industries, particularly in healthcare.",
+    "bio": "With over 15 years of experience in leading and executing Lean Six Sigma and continuous improvement programs, Kalpanadevi is an accomplished executive with a proven track record of delivering results in diverse industries, particularly in healthcare.",
     "stats": [
      "INR 6.5 Cr Savings",
      "150+ Projects Mentored",
@@ -2344,7 +4198,7 @@
  },
  "contact": {
   "title": "Get in touch",
-  "lead": "Schedule a free consultation with our experts. We'll analyze your requirements and provide a customized solution roadmap within 24 hours.",
+  "lead": "Schedule a free consultation with our experts. We'll analyze your requirements and propose a next step within 2 business days.",
   "formTitle": "Start Your Project Today",
   "formLead": "Tell us about your project requirements and we'll get back to you within 2 hours.",
   "projectTypes": [
@@ -2365,15 +4219,8 @@
    "budget": "$10K - $50K",
    "timeline": "3-6 months"
   },
-  "consentText": "By submitting this form, you agree to our Privacy Policy and Terms of Service. We'll respond within 2 hours during business hours.",
+  "consentText": "We respond within 2 hours, 24/7.",
   "routes": [
-   {
-    "kind": "chat",
-    "title": "Start a Conversation",
-    "body": "Get instant responses to your queries",
-    "action": "Live Chat",
-    "note": "24/7 Available"
-   },
    {
     "kind": "booking",
     "title": "Schedule a Consultation",
@@ -2396,19 +4243,19 @@
     "note": "+91 99447 19972"
    }
   ],
-  "officesTitle": "Global Offices",
+  "officesTitle": "Our office",
   "guarantee": {
    "title": "Response Guarantee",
-   "body": "We guarantee a response within 2 hours during business hours, and a detailed project proposal within 24 hours.",
-   "stat": "99% Response Rate"
+   "body": "We guarantee a response within 2 hours, 24/7, and a proposed next step within 2 business days.",
+   "stat": "2-hour response"
   },
-  "success": "Thank you. Your project details have been sent. We'll respond within 2 hours during business hours.",
+  "success": "Thank you. Your project details have been sent. We'll respond within 2 hours.",
   "error": "Something went wrong and your details were not sent. Please email clientpartner@duanamize.org or call +91 99447 19972."
  },
  "legal": {
   "privacy": {
    "title": "Privacy Policy",
-   "updated": "January 11, 2025",
+   "updated": "December 8, 2026",
    "sections": [
     {
      "heading": null,
@@ -2431,7 +4278,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "We collect information you provide directly to us, such as when you create an account, contact us, or use our services. This may include your name, email address, phone number, company information, and project requirements."
+       "text": "We collect information you provide directly to us, such as when you contact us or use our services. This may include your name, email address, phone number, company information, and project requirements."
       }
      ]
     },
@@ -2451,7 +4298,19 @@
      "blocks": [
       {
        "type": "p",
-       "text": "We use cookies and similar technologies to enhance your experience, analyze usage patterns, and improve our services."
+       "text": "We use essential storage to run the site. With your consent we also load the services below. You can change your choice at any time with \"Cookie settings\" in the footer."
+      },
+      {
+       "type": "li",
+       "text": "Google Analytics (Google LLC): pages viewed, approximate location, device and browser details, and an IP address, used to understand how the site is used. See policies.google.com/privacy."
+      },
+      {
+       "type": "li",
+       "text": "tawk.to live chat (tawk.to inc.), when enabled: chat messages and the details you choose to share. See tawk.to/privacy-policy."
+      },
+      {
+       "type": "li",
+       "text": "Web3Forms: the details you enter in our contact form are sent through Web3Forms so they reach our inbox by email. See web3forms.com/privacy."
       }
      ]
     },
@@ -2470,10 +4329,6 @@
       {
        "type": "li",
        "text": "Process transactions and manage client relationships"
-      },
-      {
-       "type": "li",
-       "text": "Send you relevant updates, newsletters, and marketing materials"
       },
       {
        "type": "li",
@@ -2521,11 +4376,11 @@
      "blocks": [
       {
        "type": "p",
-       "text": "We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. These measures include:"
+       "text": "We use reasonable technical and organizational safeguards to protect your personal information against unauthorized access, alteration, disclosure, or destruction. These include:"
       },
       {
        "type": "li",
-       "text": "Encryption of data in transit and at rest"
+       "text": "Encryption of data in transit (HTTPS)"
       },
       {
        "type": "li",
@@ -2538,10 +4393,6 @@
       {
        "type": "li",
        "text": "Employee training on data protection practices"
-      },
-      {
-       "type": "li",
-       "text": "Secure data centers and infrastructure"
       }
      ]
     },
@@ -2581,10 +4432,6 @@
       },
       {
        "type": "li",
-       "text": "Opt-out: Unsubscribe from marketing communications"
-      },
-      {
-       "type": "li",
        "text": "Restriction: Request restriction of processing in certain circumstances"
       }
      ]
@@ -2615,7 +4462,17 @@
      "blocks": [
       {
        "type": "p",
-       "text": "If you have any questions about this Privacy Policy or our data practices, please contact us at: privacy@duanamize.org"
+       "text": "Duanamize Global Services Private Limited, Sembakkam, Chennai 600073, Tamil Nadu, India. For questions about this Privacy Policy or our data practices, contact privacy@duanamize.org."
+      }
+     ]
+    },
+    {
+     "heading": "Grievance Officer",
+     "level": 3,
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In line with the Information Technology Rules, 2011 and the Digital Personal Data Protection Act, 2023, our Grievance Officer is Dr. Selvan (Founder), privacy@duanamize.org. We acknowledge complaints within 48 hours and resolve them within 30 days."
       }
      ]
     },
@@ -2633,7 +4490,7 @@
   },
   "terms": {
    "title": "Terms of Service",
-   "updated": "January 11, 2025",
+   "updated": "December 8, 2026",
    "sections": [
     {
      "heading": null,
@@ -2651,7 +4508,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "By accessing and using the services provided by Duanamize Global Services Private Limited (\"Company,\" \"we,\" \"our,\" or \"us\"), you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service."
+       "text": "By accessing and using the services provided by Duanamize Global Services Private Limited (\"Company,\" \"we,\" \"our,\" or \"us\"), you accept and agree to be bound by these terms. If you do not agree, please do not use our services."
       }
      ]
     },
@@ -2682,10 +4539,6 @@
       {
        "type": "li",
        "text": "Technology consulting and architecture design"
-      },
-      {
-       "type": "li",
-       "text": "Digital Transformation and R&D services"
       }
      ]
     },
@@ -2933,12 +4786,22 @@
      ]
     },
     {
+     "heading": "Website Use",
+     "level": 3,
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The content of this website is provided for general information and remains our intellectual property unless stated otherwise. You may not copy or reuse it for commercial purposes without our written permission. Links to third-party websites are provided for convenience; we are not responsible for their content. Our Privacy Policy explains how we handle personal information submitted through this website."
+      }
+     ]
+    },
+    {
      "heading": "Governing Law and Jurisdiction",
      "level": 3,
      "blocks": [
       {
        "type": "p",
-       "text": "These terms shall be governed by and construed in accordance with the laws of India. Any disputes arising from these terms or our services shall be subject to the exclusive jurisdiction of the courts in Bangalore, India."
+       "text": "These terms shall be governed by and construed in accordance with the laws of India. Any disputes arising from these terms or our services shall be subject to the exclusive jurisdiction of the courts in Chennai, India."
       }
      ]
     },

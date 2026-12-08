@@ -9,7 +9,7 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").repla
 
 export const metadata: Metadata = {
   title: "Engagement Models",
-  description: "Floating Team, Dedicated Team (Build-Operate-Transfer) and Technology Consulting engagement models, specialised programmes and a 3X ROI guarantee.",
+  description: "Floating Team, Dedicated Team (Build-Operate-Transfer) and Technology Consulting engagement models, specialized programs and agreed ROI targets.",
   alternates: { canonical: "/engagement-models/" },
   openGraph: { images: OG, url: "/engagement-models/" },
 };
@@ -32,7 +32,7 @@ export default function EngagementPage() {
                 <h3 className="eyebrow mb-3 mt-6 !text-ink">Key benefits</h3>
                 <Tags items={m.benefits} />
                 <div className="mt-6 flex-1 rounded-xl bg-surface-alt p-4 text-sm"><span className="font-semibold text-ink">Ideal for: </span>{m.idealFor}</div>
-                <ButtonLink href="/contact/" className="mt-6" variant={i === 1 ? "primary" : "secondary"} track="cta_engagement">Get started</ButtonLink>
+                <ButtonLink href="/contact/" className="mt-6" variant={i === 1 ? "primary" : "secondary"} track="cta_engagement" aria-label={`Get started with ${m.name}`}>Get started</ButtonLink>
               </li>
             ))}
           </ul>
@@ -47,7 +47,7 @@ export default function EngagementPage() {
               <caption className="sr-only">{engagement.specializedTitle}</caption>
               <thead>
                 <tr className="border-b-2 border-ink">
-                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">Programme</th>
+                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">Program</th>
                   <th scope="col" className="py-3 pr-4 font-semibold text-ink">Scope</th>
                   <th scope="col" className="py-3 text-right font-semibold text-ink">Duration</th>
                 </tr>

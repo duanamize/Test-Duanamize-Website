@@ -11,12 +11,19 @@ export default function LegalPage({ doc, crumb }: { doc: { title: string | null;
       <div className="prose-legal mt-8">
         {doc.sections.map((s, i) => {
           const H = s.level >= 4 ? "h3" : "h2";
-          const items = s.blocks.filter((b) => b.type === "li");
+          // Keep blocks in their written order; group consecutive list items into one <ul>.
+          const groups: { type: string; texts: string[] }[] = [];
+          for (const b of s.blocks) {
+            const last = groups[groups.length - 1];
+            if (b.type === "li" && last?.type === "li") last.texts.push(b.text);
+            else groups.push({ type: b.type, texts: [b.text] });
+          }
           return (
             <section key={i} aria-label={s.heading ?? undefined}>
               {s.heading && <H className={H === "h3" ? "!mt-6 text-lg font-semibold" : ""}>{s.heading}</H>}
-              {s.blocks.filter((b) => b.type === "p").map((b, j) => <p key={j}>{b.text}</p>)}
-              {items.length > 0 && <ul>{items.map((b, j) => <li key={j}>{b.text}</li>)}</ul>}
+              {groups.map((g, j) => g.type === "li"
+                ? <ul key={j}>{g.texts.map((t, k) => <li key={k}>{t}</li>)}</ul>
+                : <p key={j}>{g.texts[0]}</p>)}
             </section>
           );
         })}

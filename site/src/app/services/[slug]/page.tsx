@@ -32,7 +32,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const s = getService(slug);
   if (!s) notFound();
-  const related = content.caseStudies.items.filter((c) => c.relatedServices.includes(s.slug)).slice(0, 3);
+  const related = content.caseStudies.items
+    .filter((c) => c.relatedServices.includes(s.slug))
+    .map((c, i) => ({ c, i }))
+    .sort((a, b) => a.c.relatedServices.indexOf(s.slug) - b.c.relatedServices.indexOf(s.slug) || a.i - b.i)
+    .map(({ c }) => c)
+    .slice(0, 3);
 
   const ld = {
     "@context": "https://schema.org",
@@ -112,7 +117,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <h4 className="eyebrow mb-3 mt-4 !text-green">Use cases</h4>
                 <IconList items={ind.useCases} icon={Target} tone="onDark" className="flex-1 text-white/90" />
                 {ind.results && (
-                  <p className="mt-6 border-t border-white/20 pt-4 text-sm"><span className="font-semibold text-green">Results achieved: </span>{ind.results}</p>
+                  <p className="mt-6 border-t border-white/20 pt-4 text-sm"><span className="font-semibold text-green">Typical outcomes: </span>{ind.results}</p>
                 )}
               </li>
             ))}

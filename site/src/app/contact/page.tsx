@@ -10,7 +10,7 @@ const { contact, site } = content;
 
 export const metadata: Metadata = {
   title: "Contact Us: Book a Free Consultation",
-  description: "Tell us about your project. Duanamize responds within 2 hours during business hours and sends a proposal within 24 hours. Chennai, India.",
+  description: "Tell us about your project. Duanamize responds within 2 hours, 24/7, and proposes a next step within 2 business days. Chennai, India.",
   alternates: { canonical: "/contact/" },
   openGraph: { images: OG, url: "/contact/" },
 };

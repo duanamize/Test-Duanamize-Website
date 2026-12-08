@@ -8,7 +8,7 @@ const { about, home } = content;
 const pillarIcons = [Globe2, Layers, Lightbulb, TrendingUp];
 
 export const metadata: Metadata = {
-  title: "About Duanamize",
+  title: "About Us and Leadership",
   description: "Duanamize Global Services combines technology with management excellence. Meet our leadership team, Dr. Selvan C and Kalpanadevi Sridharan.",
   alternates: { canonical: "/about/" },
   openGraph: { images: OG, url: "/about/" },

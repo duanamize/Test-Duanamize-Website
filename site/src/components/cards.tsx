@@ -29,7 +29,7 @@ export function CaseCard({ c, headingLevel = "h3" }: { c: CaseStudy; headingLeve
         <Link href={`/case-studies/${c.slug}/`} className="after:absolute after:inset-0 after:rounded-[var(--radius-card)] focus-visible:outline-none">{c.title}</Link>
       </H>
       <dl className="mt-4 grid grid-cols-2 gap-3 border-y border-line py-4">
-        <div><dt className="text-xs uppercase tracking-wide text-muted">ROI</dt><dd className="font-display text-2xl font-bold text-navy">{c.roi}</dd></div>
+        <div><dt className="text-xs uppercase tracking-wide text-muted">{/%$/.test(c.roi) ? "ROI" : "Status"}</dt><dd className="font-display text-2xl font-bold text-navy">{c.roi}</dd></div>
         <div><dt className="text-xs uppercase tracking-wide text-muted">Duration</dt><dd className="font-display text-2xl font-bold text-navy">{c.duration}</dd></div>
       </dl>
       <p className="mt-4 text-sm"><span className="font-semibold text-ink">Challenge: </span>{c.summaryChallenge}</p>

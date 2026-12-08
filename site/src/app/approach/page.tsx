@@ -74,7 +74,12 @@ export default function ApproachPage() {
       <section aria-labelledby="backbone-title" className="section-y">
         <div className="container-site grid items-center gap-8 lg:grid-cols-[1fr_1.4fr]">
           <h2 id="backbone-title" className="text-h2">{approach.backbone.title}</h2>
-          <p className="text-lead">{approach.backbone.body}</p>
+          <div>
+            <p className="text-lead">{approach.backbone.body}</p>
+            {"points" in approach.backbone && Array.isArray(approach.backbone.points) && (
+              <ul className="mt-4 list-disc space-y-1 pl-5">{approach.backbone.points.map((p: string) => <li key={p}>{p}</li>)}</ul>
+            )}
+          </div>
         </div>
       </section>
 
