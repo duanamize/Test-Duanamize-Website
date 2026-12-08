@@ -9,7 +9,7 @@ const { industries, home } = content;
 
 export const metadata: Metadata = {
   title: "Industries We Serve",
-  description: "How Duanamize applies AI, data, Industry 4.0 and Lean Six Sigma in healthcare, financial services, logistics, manufacturing, EdTech and gaming.",
+  description: "How Duanamize applies AI, data, Industry 4.0 and Lean Six Sigma in healthcare, financial services, logistics and manufacturing.",
   alternates: { canonical: "/industries/" },
   openGraph: { images: OG, url: "/industries/" },
 };

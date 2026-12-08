@@ -230,7 +230,7 @@ with sync_playwright() as p:
     def zoom_200():
         # 200% zoom on a 1280px window = 640 CSS px viewport
         ctx, pg = new(640, 450, device_scale_factor=2)
-        for path in ["/", "/contact/", "/case-studies/gaming-platform-optimization/"]:
+        for path in ["/", "/contact/", "/case-studies/healthcare-ai-transformation/"]:
             pg.goto(BASE + path)
             o = pg.evaluate("document.documentElement.scrollWidth - innerWidth"); assert o <= 0, (path, o)
         ctx.close()

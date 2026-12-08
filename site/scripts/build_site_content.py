@@ -140,8 +140,8 @@ for old, slug in SERVICE_SLUGS.items():
 changes.append("Removed the Blockchain & Web3 service (service card, service page, pricing row, contact-form option, home and Terms mentions) per owner instruction.")
 
 # ---------------------------------------------------------------- case studies
-CASE_ORDER = ["healthcare-ai-transformation", "smart-manufacturing-revolution", "supply-chain-intelligence-platform",
-              "edtech-learning-transformation", "gaming-platform-optimization"]
+CASE_ORDER = ["healthcare-ai-transformation", "smart-manufacturing-revolution", "supply-chain-intelligence-platform"]
+# EdTech and Gaming case studies removed on owner instruction (Dec 2026).
 CASE_IMG = {"healthcare-ai-transformation": "/images/case-studies/healthcare.jpg"}
 changes.append("Removed the FinTech Trading Platform case study: its client is a cryptocurrency exchange and the solution is blockchain-based throughout, so it could not be kept without blockchain content.")
 
@@ -486,8 +486,6 @@ INDUSTRIES = [
     {"slug": "fintech", "name": "FinTech and Financial Services", "match": ["FinTech", "Financial Services"], "cases": []},
     {"slug": "supply-chain-logistics", "name": "Supply Chain and Logistics", "match": ["Supply Chain"], "cases": ["supply-chain-intelligence-platform"]},
     {"slug": "automotive-manufacturing", "name": "Automotive and Manufacturing", "match": ["Manufacturing", "Automotive"], "cases": ["smart-manufacturing-revolution"]},
-    {"slug": "edtech", "name": "EdTech", "match": [], "cases": ["edtech-learning-transformation"]},
-    {"slug": "gaming-entertainment", "name": "Gaming and Entertainment", "match": [], "cases": ["gaming-platform-optimization"]},
 ]
 industries = []
 for ind in INDUSTRIES:
@@ -534,7 +532,7 @@ content = {
             "image": "/images/hero.jpg",
         },
         "badges": ["Fortune 500 Trusted", "Transparent Pricing", "24/7 Global Support", "99.9% Uptime SLA"],
-        "stats": [{"value": "75+", "label": "Global projects"}, {"value": "95%", "label": "Success rate"}, {"value": "3X", "label": "ROI average"}],
+        "stats": [{"value": "75+", "label": "Global projects"}, {"value": "95%", "label": "Success rate"}, {"value": "112%", "label": "ROI average"}],
         "serviceModels": [
             {"label": "Dedicated Team", "detail": "Build-Operate-Transfer", "href": "/engagement-models/#dedicated-team-model"},
             {"label": "Floating Team", "detail": "$10K-$20K/mo", "href": "/engagement-models/#floating-team-model"},
@@ -590,7 +588,7 @@ content = {
     },
     "industries": {
         "title": "Industries we serve",
-        "lead": "We serve clients across Healthcare, FinTech, Supply Chain, Logistics, Automotive and EdTech industries. From innovative startups to CMM Level-5 enterprises, our customers consistently find our services exceed their expectations with custom solutions tailored to meet their unique business needs.",
+        "lead": "We serve clients across Healthcare, FinTech, Supply Chain, Logistics and Automotive industries. From innovative startups to CMM Level-5 enterprises, our customers consistently find our services exceed their expectations with custom solutions tailored to meet their unique business needs.",
         "items": industries,
         "gapNote": "[CONTENT NEEDED: industry page copy - 2-3 problems you solve per industry and typical engagements]",
     },

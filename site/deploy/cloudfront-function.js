@@ -13,8 +13,8 @@ var CASE_MAP = {
   "healthcare-ai-transformation": "/case-studies/healthcare-ai-transformation/",
   "smart-manufacturing-revolution": "/case-studies/smart-manufacturing-revolution/",
   "supply-chain-intelligence-platform": "/case-studies/supply-chain-intelligence-platform/",
-  "edtech-learning-transformation": "/case-studies/edtech-learning-transformation/",
-  "gaming-platform-optimization": "/case-studies/gaming-platform-optimization/",
+  "edtech-learning-transformation": "/case-studies/",
+  "gaming-platform-optimization": "/case-studies/",
   "fintech-blockchain-scale": "/case-studies/"
 };
 var PATH_MAP = { "/success-stories": "/case-studies/", "/success-stories/": "/case-studies/" };

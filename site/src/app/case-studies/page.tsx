@@ -7,7 +7,7 @@ const { caseStudies, services } = content;
 
 export const metadata: Metadata = {
   title: "Success Stories",
-  description: "Case studies from Duanamize across healthcare, automotive manufacturing, logistics, education and gaming, with ROI, timelines and measured results.",
+  description: "Case studies from Duanamize across healthcare, automotive manufacturing and logistics, with ROI, timelines and measured results.",
   alternates: { canonical: "/case-studies/" },
   openGraph: { images: OG, url: "/case-studies/" },
 };
