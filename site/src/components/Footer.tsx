@@ -15,7 +15,7 @@ export default function Footer() {
             <img src={site.logo.src} alt="" width={54} height={48} className="h-12 w-auto" loading="lazy" />
             <span className="font-display font-bold leading-tight text-ink">Duanamize <span className="block text-xs font-semibold tracking-wide text-navy">Global Services</span></span>
           </Link>
-          <p className="mt-4 max-w-xs text-sm">{site.description}</p>
+          <p className="mt-4 max-w-xs text-sm">{site.footerDescription}</p>
           {isGap(site.registeredOffice) ? <ContentNeeded text={site.registeredOffice} /> : <p className="mt-1 text-sm text-muted">{site.registeredOffice}</p>}
         </div>
         <nav aria-labelledby="f-services">

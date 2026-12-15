@@ -1,6 +1,6 @@
 "use client";
 
-export type Consent = { analytics: boolean; chat: boolean; ts: number };
+export type Consent = { analytics: boolean; ts: number };
 const KEY = "dgs-consent-v1";
 const EVT = "dgs-consent-change";
 

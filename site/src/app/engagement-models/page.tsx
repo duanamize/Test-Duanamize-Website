@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import { CirclePlus, ShieldCheck } from "lucide-react";
+import { CirclePlus, Handshake } from "lucide-react";
 import { content, OG } from "@/lib/content";
 import { CtaBand, PageHero } from "@/components/blocks";
-import { ButtonLink, IconList, SectionHeader, Tags } from "@/components/ui";
+import { ButtonLink, IconList, Tags } from "@/components/ui";
 
-const { engagement, home } = content;
+const { engagement, caseStudies } = content;
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
 export const metadata: Metadata = {
   title: "Engagement Models",
-  description: "Floating Team, Dedicated Team (Build-Operate-Transfer) and Technology Consulting engagement models, specialized programs and agreed ROI targets.",
+  description: "Discovery sprint, Process Excellence programme, AI product build, AI Ops and SRE programme, embedded business excellence head, and capability programmes.",
   alternates: { canonical: "/engagement-models/" },
   openGraph: { images: OG, url: "/engagement-models/" },
 };
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
 export default function EngagementPage() {
   return (
     <>
-      <PageHero eyebrow="How we engage" title={engagement.title} lead={engagement.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Engagement models" }]} />
+      <PageHero eyebrow="How we engage" title={engagement.title} lead={engagement.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Approach", href: "/approach/" }, { label: "Engagement models" }]} />
 
       <section aria-label="Engagement models" className="section-y">
         <div className="container-site">
           <ul className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-            {engagement.models.map((m, i) => (
-              <li key={m.name} id={slugify(m.name)} className={`card flex flex-col p-6 md:p-8 ${i === 1 ? "ring-2 ring-action" : ""}`}>
+            {engagement.models.map((m) => (
+              <li key={m.name} id={slugify(m.name)} className="card flex flex-col p-6 md:p-8">
                 <h2 className="text-h3">{m.name}</h2>
                 <p className="mt-1 font-semibold text-navy">{m.subtitle}</p>
                 <p className="mt-4">{m.summary}</p>
@@ -32,57 +32,23 @@ export default function EngagementPage() {
                 <h3 className="eyebrow mb-3 mt-6 !text-ink">Key benefits</h3>
                 <Tags items={m.benefits} />
                 <div className="mt-6 flex-1 rounded-xl bg-surface-alt p-4 text-sm"><span className="font-semibold text-ink">Ideal for: </span>{m.idealFor}</div>
-                <ButtonLink href="/contact/" className="mt-6" variant={i === 1 ? "primary" : "secondary"} track="cta_engagement" aria-label={`Get started with ${m.name}`}>Get started</ButtonLink>
+                <ButtonLink href="/contact/" className="mt-6" variant="secondary" track="cta_engagement" aria-label={`Talk to us about ${m.name}`}>Talk to us</ButtonLink>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <section aria-labelledby="spec-title" className="section-y bg-surface-alt">
+      <section aria-label="Delivery partner" className="pb-16">
         <div className="container-site">
-          <SectionHeader id="spec-title" title={engagement.specializedTitle} />
-          <div className="mt-8 overflow-x-auto">
-            <table className="w-full min-w-[30rem] border-collapse text-left">
-              <caption className="sr-only">{engagement.specializedTitle}</caption>
-              <thead>
-                <tr className="border-b-2 border-ink">
-                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">Program</th>
-                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">Scope</th>
-                  <th scope="col" className="py-3 text-right font-semibold text-ink">Duration</th>
-                </tr>
-              </thead>
-              <tbody>
-                {engagement.specialized.map((r) => (
-                  <tr key={r.name} className="border-b border-line">
-                    <th scope="row" className="py-4 pr-4 font-semibold text-ink">{r.name}</th>
-                    <td className="py-4 pr-4">{r.description}</td>
-                    <td className="py-4 text-right tabular-nums">{r.duration}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <p className="flex max-w-3xl gap-3 rounded-xl border-l-4 border-navy bg-blue-tint p-5 text-lg font-medium text-ink">
+            <Handshake aria-hidden className="mt-1 h-6 w-6 flex-none text-navy" />
+            <span>{engagement.partnerNote}</span>
+          </p>
         </div>
       </section>
 
-      <section aria-labelledby="roi-title" className="section-y">
-        <div className="container-site">
-          <div className="grid items-center gap-8 rounded-[var(--radius-card)] bg-green-tint p-8 md:grid-cols-[auto_1fr_auto] md:p-12">
-            <ShieldCheck aria-hidden className="h-14 w-14 text-navy" strokeWidth={1.5} />
-            <div>
-              <h2 id="roi-title" className="text-h2">{engagement.guarantee.title}</h2>
-              <p className="text-lead mt-3 max-w-2xl">{engagement.guarantee.body}</p>
-            </div>
-            <div className="flex flex-wrap gap-3 md:flex-col">
-              <ButtonLink href={engagement.guarantee.primaryCta.href} track="cta_roi">{engagement.guarantee.primaryCta.label}</ButtonLink>
-              <ButtonLink href={engagement.guarantee.secondaryCta.href} variant="secondary">{engagement.guarantee.secondaryCta.label}</ButtonLink>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <CtaBand title={home.closing.title} body={home.closing.body} primary={home.closing.primaryCta} secondary={home.closing.secondaryCta} />
+      <CtaBand title={caseStudies.closing.title} body={caseStudies.closing.body} primary={{ label: "Book a discovery conversation", href: "/contact/" }} secondary={{ label: "See our approach", href: "/approach/" }} />
     </>
   );
 }

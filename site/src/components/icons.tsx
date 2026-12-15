@@ -1,9 +1,7 @@
-import { BrainCircuit, Compass, Database, Factory, Gauge, type LucideIcon } from "lucide-react";
+import { BrainCircuit, Gauge, ServerCog, type LucideIcon } from "lucide-react";
 
 export const serviceIcon: Record<string, LucideIcon> = {
-  "ai-machine-learning": BrainCircuit,
-  "data-engineering": Database,
-  "industry-4-0": Factory,
-  "lean-six-sigma": Gauge,
-  "technology-consulting": Compass,
+  "process-excellence": Gauge,
+  "ai-products-transformation": BrainCircuit,
+  "ai-ops-sre": ServerCog,
 };

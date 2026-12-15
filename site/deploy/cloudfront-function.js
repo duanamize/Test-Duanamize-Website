@@ -2,22 +2,37 @@
 // 1) 301-redirects old duanamize.org URLs to the new structure.
 // 2) Serves /path/ as /path/index.html from the S3 origin (static export with trailingSlash).
 var SERVICE_MAP = {
-  "ai-machine-learning": "/services/ai-machine-learning/",
-  "data-engineering": "/services/data-engineering/",
-  "industry-40": "/services/industry-4-0/",
-  "lean-six-sigma": "/services/lean-six-sigma/",
-  "technology-consulting": "/services/technology-consulting/",
+  "ai-machine-learning": "/services/ai-products-transformation/",
+  "data-engineering": "/services/ai-products-transformation/",
+  "industry-40": "/services/process-excellence/",
+  "lean-six-sigma": "/services/process-excellence/",
+  "technology-consulting": "/services/ai-ops-sre/",
   "blockchain-web3": "/services/"
 };
 var CASE_MAP = {
-  "healthcare-ai-transformation": "/case-studies/healthcare-ai-transformation/",
+  "healthcare-ai-transformation": "/case-studies/hospital-excellence-programme/",
   "smart-manufacturing-revolution": "/case-studies/smart-manufacturing-revolution/",
   "supply-chain-intelligence-platform": "/case-studies/supply-chain-intelligence-platform/",
   "edtech-learning-transformation": "/case-studies/",
   "gaming-platform-optimization": "/case-studies/",
   "fintech-blockchain-scale": "/case-studies/"
 };
-var PATH_MAP = { "/success-stories": "/case-studies/", "/success-stories/": "/case-studies/" };
+// Retired pages (December 2026 restructure): five services became three service lines.
+var RETIRED = {
+  "/services/lean-six-sigma/": "/services/process-excellence/",
+  "/services/industry-4-0/": "/services/process-excellence/",
+  "/services/ai-machine-learning/": "/services/ai-products-transformation/",
+  "/services/data-engineering/": "/services/ai-products-transformation/",
+  "/services/technology-consulting/": "/services/ai-ops-sre/",
+  "/case-studies/healthcare-ai-transformation/": "/case-studies/hospital-excellence-programme/",
+  "/success-stories/": "/case-studies/"
+};
+var PATH_MAP = {};
+for (var k in RETIRED) {
+  PATH_MAP[k] = RETIRED[k];
+  PATH_MAP[k.slice(0, -1)] = RETIRED[k];
+  PATH_MAP[k + "index.html"] = RETIRED[k];
+}
 
 function redirect(location) {
   return { statusCode: 301, statusDescription: "Moved Permanently", headers: { location: { value: location }, "cache-control": { value: "max-age=86400" } } };

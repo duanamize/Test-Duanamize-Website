@@ -11,8 +11,8 @@ const LINKS = [
   { label: "Industries", href: "/industries/" },
   { label: "Success stories", href: "/case-studies/" },
   { label: "Approach", href: "/approach/" },
-  { label: "Engagement models", href: "/engagement-models/" },
   { label: "About", href: "/about/" },
+  { label: "Contact", href: "/contact/" },
 ];
 
 /** Links in the horizontal scrolling bar used below desktop width (no hamburger menu). */
@@ -20,7 +20,6 @@ const STRIP = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services/" },
   ...LINKS,
-  { label: "Contact", href: "/contact/" },
 ];
 
 export default function Header({ services, logo, cta }: { services: NavService[]; logo: { src: string; alt: string }; cta: { label: string; href: string } }) {
@@ -31,7 +30,8 @@ export default function Header({ services, logo, cta }: { services: NavService[]
   const svcRef = useRef<HTMLLIElement>(null);
   const strip = useRef<HTMLUListElement>(null);
 
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : !!pathname?.startsWith(href));
+  // Engagement models sits under Approach, so it highlights Approach
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : !!pathname?.startsWith(href) || (href === "/approach/" && !!pathname?.startsWith("/engagement-models")));
 
   // Show the left/right scroll hints only when there is more to scroll
   const updateEdges = useCallback(() => {
@@ -91,10 +91,10 @@ export default function Header({ services, logo, cta }: { services: NavService[]
               <div
                 id={panelId}
                 hidden={!svcOpen}
-                className="absolute left-1/2 top-full mt-3 w-[min(44rem,90vw)] -translate-x-1/2 rounded-[var(--radius-card)] border border-line bg-white p-6 shadow-[var(--shadow-card-hover)]"
+                className="absolute left-1/2 top-full mt-3 w-[min(30rem,90vw)] -translate-x-1/2 rounded-[var(--radius-card)] border border-line bg-white p-6 shadow-[var(--shadow-card-hover)]"
               >
                 <p className="eyebrow mb-3">Our services</p>
-                <ul className="grid grid-cols-2 gap-1">
+                <ul className="grid gap-1">
                   {services.map((s) => (
                     <li key={s.slug}>
                       <Link href={`/services/${s.slug}/`} className="block rounded-xl p-3 hover:bg-blue-tint">
@@ -103,7 +103,7 @@ export default function Header({ services, logo, cta }: { services: NavService[]
                       </Link>
                     </li>
                   ))}
-                  <li className="col-span-2 mt-2 border-t border-line pt-3">
+                  <li className="mt-2 border-t border-line pt-3">
                     <Link href="/services/" className="inline-flex min-h-11 items-center gap-1 px-3 font-semibold text-action hover:underline">
                       All services <ChevronRight aria-hidden className="h-4 w-4" />
                     </Link>

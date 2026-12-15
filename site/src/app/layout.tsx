@@ -15,7 +15,7 @@ const { site } = content;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: `${site.name} | Technology & Management Consulting`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | Process-first AI consulting`, template: `%s | ${site.name}` },
   description: site.description ?? undefined,
   applicationName: site.name,
   authors: [{ name: site.name }],

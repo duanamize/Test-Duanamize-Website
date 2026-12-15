@@ -4,11 +4,11 @@ import { CtaBand, PageHero } from "@/components/blocks";
 import { ServiceCard } from "@/components/cards";
 import { SectionHeader } from "@/components/ui";
 
-const { services, home, engagement } = content;
+const { services, servicesHub: hub, caseStudies } = content;
 
 export const metadata: Metadata = {
-  title: "Consulting Services",
-  description: "Five consulting practices: AI & Machine Learning, Data Engineering & Analytics, Industry 4.0, Lean Six Sigma and Technology Consulting.",
+  title: "Services",
+  description: "Three service lines: Process Excellence, AI Products and Transformation, and AI Ops and SRE.",
   alternates: { canonical: "/services/" },
   openGraph: { images: OG, url: "/services/" },
 };
@@ -16,38 +16,33 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
-      <PageHero
-        eyebrow={home.servicesIntro.eyebrow}
-        title={home.servicesIntro.title}
-        lead="From AI to process optimization, we deliver comprehensive technology solutions that scale with your business and drive measurable results."
-        crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
-      />
+      <PageHero eyebrow={hub.eyebrow} title={hub.title} lead={hub.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]} />
       <section aria-label="All services" className="section-y">
         <div className="container-site">
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid gap-6 md:grid-cols-3">
             {services.map((s) => <li key={s.slug}><ServiceCard s={s} headingLevel="h2" /></li>)}
           </ul>
         </div>
       </section>
       <section aria-labelledby="spec-title" className="section-y bg-surface-alt">
         <div className="container-site">
-          <SectionHeader id="spec-title" title={engagement.specializedTitle} body="Scope and typical duration of our specialized programs." />
+          <SectionHeader id="spec-title" title={hub.programmesTitle} />
           <div className="mt-8 overflow-x-auto">
             <table className="w-full min-w-[30rem] border-collapse text-left">
-              <caption className="sr-only">{engagement.specializedTitle}</caption>
+              <caption className="sr-only">{hub.programmesTitle}</caption>
               <thead>
                 <tr className="border-b-2 border-ink">
-                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">Program</th>
+                  <th scope="col" className="py-3 pr-4 font-semibold text-ink">Programme</th>
                   <th scope="col" className="py-3 pr-4 font-semibold text-ink">Scope</th>
                   <th scope="col" className="py-3 text-right font-semibold text-ink">Duration</th>
                 </tr>
               </thead>
               <tbody>
-                {engagement.specialized.map((r) => (
+                {hub.programmes.map((r) => (
                   <tr key={r.name} className="border-b border-line">
                     <th scope="row" className="py-4 pr-4 font-semibold text-ink">{r.name}</th>
                     <td className="py-4 pr-4">{r.description}</td>
-                    <td className="py-4 text-right tabular-nums">{r.duration}</td>
+                    <td className="py-4 text-right">{r.duration}</td>
                   </tr>
                 ))}
               </tbody>
@@ -55,7 +50,7 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
-      <CtaBand title={home.closing.title} body={home.closing.body} primary={home.closing.primaryCta} secondary={{ label: "Compare engagement models", href: "/engagement-models/" }} />
+      <CtaBand title={caseStudies.closing.title} body={caseStudies.closing.body} primary={{ label: "Book a discovery conversation", href: "/contact/" }} secondary={{ label: "See how we engage", href: "/approach/" }} />
     </>
   );
 }

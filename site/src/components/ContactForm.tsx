@@ -7,12 +7,12 @@ import { track } from "@/lib/consent";
 const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "";
 const CRM_WEBHOOK = process.env.NEXT_PUBLIC_CRM_WEBHOOK_URL || "";
 
-type Errors = Partial<Record<"fullName" | "email" | "phone" | "projectType" | "description" | "consent", string>>;
+type Errors = Partial<Record<"fullName" | "email" | "serviceLine" | "description" | "consent", string>>;
 
 export default function ContactForm({
-  projectTypes, placeholders, consentText, successText, errorText,
+  serviceLines, placeholders, consentText, successText, errorText,
 }: {
-  projectTypes: string[];
+  serviceLines: string[];
   placeholders: Record<string, string>;
   consentText: string;
   successText: string;
@@ -27,12 +27,10 @@ export default function ContactForm({
     const e: Errors = {};
     const name = String(fd.get("fullName") || "").trim();
     const email = String(fd.get("email") || "").trim();
-    const phone = String(fd.get("phone") || "").trim();
     if (name.length < 2) e.fullName = "Enter your full name.";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) e.email = "Enter a valid email address, for example name@company.com.";
-    if (phone && !/^[+()\d\s-]{7,20}$/.test(phone)) e.phone = "Enter a valid phone number, digits and + only.";
-    if (fd.getAll("projectType").length === 0) e.projectType = "Select at least one project type.";
-    if (String(fd.get("description") || "").trim().length < 20) e.description = "Describe your project in at least 20 characters.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) e.email = "Enter a valid work email, for example name@company.com.";
+    if (!fd.get("serviceLine")) e.serviceLine = "Choose a service line, or Not sure yet.";
+    if (String(fd.get("description") || "").trim().length < 20) e.description = "Tell us about the process in at least 20 characters.";
     if (!fd.get("consent")) e.consent = "Please confirm you agree so we can reply to you.";
     return e;
   };
@@ -54,10 +52,8 @@ export default function ContactForm({
       fullName: String(fd.get("fullName")).trim(),
       email: String(fd.get("email")).trim(),
       company: String(fd.get("company") || "").trim(),
-      phone: String(fd.get("phone") || "").trim(),
-      projectType: fd.getAll("projectType").join(", "),
+      serviceLine: String(fd.get("serviceLine") || ""),
       description: String(fd.get("description")).trim(),
-      budget: String(fd.get("budget") || "").trim(),
       timeline: String(fd.get("timeline") || "").trim(),
       page: typeof window !== "undefined" ? window.location.pathname : "",
     };
@@ -66,16 +62,14 @@ export default function ContactForm({
       // Plain multipart form post (no custom headers) = a CORS "simple request", no preflight needed
       const body = new FormData();
       body.append("access_key", WEB3FORMS_KEY);
-      body.append("subject", `New project enquiry from ${payload.fullName}`);
+      body.append("subject", `New enquiry from ${payload.fullName}: ${payload.serviceLine}`);
       body.append("from_name", "Duanamize website");
       body.append("replyto", payload.email);
       body.append("name", payload.fullName);
       body.append("email", payload.email);
       body.append("message", payload.description);
       body.append("Company", payload.company || "-");
-      body.append("Phone", payload.phone || "-");
-      body.append("Project type", payload.projectType);
-      body.append("Budget range", payload.budget || "-");
+      body.append("Service line", payload.serviceLine);
       body.append("Timeline", payload.timeline || "-");
       body.append("Page", payload.page);
       const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body });
@@ -85,7 +79,7 @@ export default function ContactForm({
         // Optional CRM hook (Zoho Flow / HubSpot workflow webhook). Failures never block the user.
         fetch(CRM_WEBHOOK, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ source: "duanamize.org", ...payload }), keepalive: true }).catch(() => {});
       }
-      track("generate_lead", { form: "project_enquiry", project_type: payload.projectType });
+      track("generate_lead", { form: "project_enquiry", service_line: payload.serviceLine });
       setStatus("sent");
       form.reset();
     } catch (err) {
@@ -120,56 +114,45 @@ export default function ContactForm({
           {err("fullName")}
         </div>
         <div>
-          <label htmlFor="email" className={label}>Email address <span aria-hidden className="text-error">*</span></label>
+          <label htmlFor="email" className={label}>Work email <span aria-hidden className="text-error">*</span></label>
           <input id="email" name="email" type="email" autoComplete="email" inputMode="email" required placeholder={placeholders.email} className={field} {...a11y("email")} />
           {err("email")}
         </div>
-        <div>
-          <label htmlFor="company" className={label}>Company name</label>
+        <div className="sm:col-span-2">
+          <label htmlFor="company" className={label}>Company</label>
           <input id="company" name="company" autoComplete="organization" placeholder={placeholders.company} className={field} />
-        </div>
-        <div>
-          <label htmlFor="phone" className={label}>Phone number</label>
-          <input id="phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" placeholder={placeholders.phone} className={field} {...a11y("phone")} />
-          {err("phone")}
         </div>
       </div>
 
-      <fieldset aria-describedby={errors.projectType ? "projectType-error" : undefined}>
-        <legend className={label}>Project type <span aria-hidden className="text-error">*</span> <span className="font-normal text-muted">(select all that apply)</span></legend>
+      <fieldset aria-describedby={errors.serviceLine ? "serviceLine-error" : undefined}>
+        <legend className={label}>Service line <span aria-hidden className="text-error">*</span></legend>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
-          {projectTypes.map((t) => (
+          {serviceLines.map((t) => (
             <label key={t} className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border border-line px-3 py-2 hover:border-action has-[:checked]:border-action has-[:checked]:bg-blue-tint">
-              <input type="checkbox" name="projectType" value={t} className="h-5 w-5 flex-none accent-[#1a6fa8]" />
+              <input type="radio" name="serviceLine" value={t} required className="h-5 w-5 flex-none accent-[#1a6fa8]" />
               <span className="text-sm text-ink">{t}</span>
             </label>
           ))}
         </div>
-        {err("projectType")}
+        {err("serviceLine")}
       </fieldset>
 
       <div>
-        <label htmlFor="description" className={label}>Project description <span aria-hidden className="text-error">*</span></label>
+        <label htmlFor="description" className={label}>Message <span aria-hidden className="text-error">*</span></label>
         <textarea id="description" name="description" rows={5} required placeholder={placeholders.description} className={field} {...a11y("description")} />
         {err("description")}
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div>
-          <label htmlFor="budget" className={label}>Budget range</label>
-          <input id="budget" name="budget" placeholder={placeholders.budget} className={field} />
-        </div>
-        <div>
-          <label htmlFor="timeline" className={label}>Timeline</label>
-          <input id="timeline" name="timeline" placeholder={placeholders.timeline} className={field} />
-        </div>
+      <div className="sm:max-w-xs">
+        <label htmlFor="timeline" className={label}>Timeline <span className="font-normal text-muted">(optional)</span></label>
+        <input id="timeline" name="timeline" placeholder={placeholders.timeline} className={field} />
       </div>
 
       <div>
         <label className="flex cursor-pointer items-start gap-3 text-sm">
           <input type="checkbox" name="consent" value="yes" className="mt-0.5 h-5 w-5 flex-none accent-[#1a6fa8]" {...a11y("consent")} />
           <span>
-            I agree to Duanamize contacting me about this enquiry and to the <Link href="/privacy-policy/" className="font-semibold text-action underline">Privacy Policy</Link> and <Link href="/terms-of-service/" className="font-semibold text-action underline">Terms of Service</Link>. <span aria-hidden className="text-error">*</span>
+            I agree that Duanamize may contact me about this enquiry, as set out in the <Link href="/privacy-policy/" className="font-semibold text-action underline">Privacy Policy</Link> and <Link href="/terms-of-service/" className="font-semibold text-action underline">Terms of Service</Link>. <span aria-hidden className="text-error">*</span>
           </span>
         </label>
         {err("consent")}
@@ -182,7 +165,7 @@ export default function ContactForm({
       )}
 
       <button type="submit" disabled={status === "sending"} className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-action px-6 font-semibold text-white hover:bg-navy disabled:cursor-wait disabled:opacity-70 sm:w-auto">
-        {status === "sending" ? "Sending..." : "Send project details"}
+        {status === "sending" ? "Sending..." : "Send"}
       </button>
     </form>
   );

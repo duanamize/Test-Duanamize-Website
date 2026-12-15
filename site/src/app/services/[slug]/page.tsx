@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { AlertTriangle, Lightbulb, Target, TrendingUp } from "lucide-react";
+import { AlertTriangle, Handshake, Lightbulb, Target, TrendingUp } from "lucide-react";
 import { content, getService, SITE_URL } from "@/lib/content";
 import { CtaBand, PageHero } from "@/components/blocks";
 import { CaseCard } from "@/components/cards";
-import { ArrowLink, ButtonLink, IconList, JsonLd, SectionHeader, Tags } from "@/components/ui";
+import { ArrowLink, ButtonLink, IconList, JsonLd, SectionHeader } from "@/components/ui";
 import Tabs from "@/components/Tabs";
 
 function clip(t: string, n = 158) {
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!s) return {};
   return {
     title: s.title,
-    description: clip(`${s.lead}. ${s.overview.benefits[0]}.`),
+    description: clip(s.lead),
     alternates: { canonical: `/services/${s.slug}/` },
     openGraph: { url: `/services/${s.slug}/`, title: `${s.title} | Duanamize Global Services`, images: [{ url: `${s.image.replace(".jpg", "")}-1200.webp`, width: 1200, height: 675 }] },
   };
@@ -32,11 +32,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const s = getService(slug);
   if (!s) notFound();
+  // Featured home stories first, so the same three stories represent each line everywhere
+  const featured = content.home.featuredCases;
+  const rank = (slug: string) => (featured.includes(slug) ? featured.indexOf(slug) : featured.length);
   const related = content.caseStudies.items
-    .filter((c) => c.relatedServices.includes(s.slug))
-    .map((c, i) => ({ c, i }))
-    .sort((a, b) => a.c.relatedServices.indexOf(s.slug) - b.c.relatedServices.indexOf(s.slug) || a.i - b.i)
-    .map(({ c }) => c)
+    .filter((c) => c.serviceLine === s.slug)
+    .sort((a, b) => rank(a.slug) - rank(b.slug))
     .slice(0, 3);
 
   const ld = {
@@ -60,7 +61,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         imageAlt={s.imageAlt}
         crumbs={[{ label: "Home", href: "/" }, { label: "Services", href: "/services/" }, { label: s.navTitle }]}
       >
-        <ButtonLink href="/contact/" track="cta_service">Book a free consultation</ButtonLink>
+        <ButtonLink href="/contact/" track="cta_service">Book a discovery conversation</ButtonLink>
         <ButtonLink href="/case-studies/" variant="secondary">Success stories</ButtonLink>
       </PageHero>
 
@@ -68,8 +69,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <section aria-labelledby="ov-title" className="section-y">
         <div className="container-site grid gap-10 md:grid-cols-[1.2fr_1fr]">
           <div>
-            <h2 id="ov-title" className="text-h2">Transform your business with proven solutions</h2>
+            <h2 id="ov-title" className="text-h2">{s.overview.title}</h2>
             <p className="text-lead mt-4">{s.overview.body}</p>
+            <p className="mt-6 text-sm"><span className="font-semibold text-ink">Tools: </span>{s.tools.join(", ")}</p>
           </div>
           <div className="rounded-[var(--radius-card)] bg-green-tint p-6 md:p-8">
             <h3 className="eyebrow mb-4 !text-ink">What you can expect</h3>
@@ -81,23 +83,17 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       {/* Capability explorer */}
       <section aria-labelledby="cap-title" className="section-y bg-surface-alt">
         <div className="container-site">
-          <SectionHeader id="cap-title" title="Technical capabilities" body={s.capabilitiesIntro} />
+          <SectionHeader id="cap-title" title="Capabilities" body={s.capabilitiesIntro} />
           <div className="mt-10">
             <Tabs
-              label="Technical capabilities"
+              label="Capabilities"
               items={s.capabilities.map((c, i) => ({
                 id: `cap-${i}`,
                 label: c.title,
                 panel: (
-                  <div className="card grid gap-6 p-6 md:grid-cols-[1.2fr_1fr] md:p-10">
-                    <div>
-                      <h3 className="text-h3">{c.title}</h3>
-                      <p className="mt-3">{c.body}</p>
-                    </div>
-                    <div>
-                      <h4 className="eyebrow mb-3 !text-ink">Tools and platforms</h4>
-                      <Tags items={c.tags} />
-                    </div>
+                  <div className="card p-6 md:p-10">
+                    <h3 className="text-h3">{c.title}</h3>
+                    <p className="mt-3 max-w-3xl">{c.body}</p>
                   </div>
                 ),
               }))}
@@ -116,21 +112,41 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <h3 className="text-h3 !text-white">{ind.name}</h3>
                 <h4 className="eyebrow mb-3 mt-4 !text-green">Use cases</h4>
                 <IconList items={ind.useCases} icon={Target} tone="onDark" className="flex-1 text-white/90" />
-                {ind.results && (
-                  <p className="mt-6 border-t border-white/20 pt-4 text-sm"><span className="font-semibold text-green">Typical outcomes: </span>{ind.results}</p>
-                )}
               </li>
             ))}
           </ul>
         </div>
       </section>
 
+      {s.howWeBuild && (
+        <section aria-labelledby="build-title" className="section-y">
+          <div className="container-site">
+            <SectionHeader id="build-title" title={s.howWeBuildTitle ?? "How we build"} />
+            <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+              {s.howWeBuild.map((p, i) => (
+                <li key={p.title} className="border-t-2 border-navy pt-5">
+                  <p className="eyebrow">Step {i + 1} &middot; {p.duration}</p>
+                  <h3 className="mt-2 text-lg font-semibold">{p.title}</h3>
+                  <p className="mt-2 text-sm">{p.body}</p>
+                </li>
+              ))}
+            </ol>
+            {s.deliveryNote && (
+              <p className="mt-10 flex max-w-3xl gap-3 rounded-xl border-l-4 border-navy bg-blue-tint p-4">
+                <Handshake aria-hidden className="mt-0.5 h-5 w-5 flex-none text-navy" />
+                <span>{s.deliveryNote}</span>
+              </p>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* Best practices and pitfalls */}
       <section aria-labelledby="bp-title" className="section-y">
         <div className="container-site grid gap-12 md:grid-cols-2">
           <div>
             <h2 id="bp-title" className="text-h2">Best practices</h2>
-            <p className="mt-2 text-muted">Proven methodologies that ensure project success</p>
+            <p className="mt-2 text-muted">What we hold to on every engagement</p>
             <ul className="mt-6 space-y-5">
               {s.bestPractices.map((b) => (
                 <li key={b.title} className="flex gap-4">
@@ -142,7 +158,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
           <div>
             <h2 className="text-h2">Common pitfalls</h2>
-            <p className="mt-2 text-muted">Critical mistakes to avoid during implementation</p>
+            <p className="mt-2 text-muted">Mistakes we help clients avoid</p>
             <ul className="mt-6 space-y-5">
               {s.pitfalls.map((p) => (
                 <li key={p} className="flex gap-4">
@@ -172,8 +188,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <CtaBand
         title={s.cta.title}
         body={s.cta.body}
-        primary={{ label: "Start your project", href: "/contact/" }}
-        secondary={{ label: "Compare engagement models", href: "/engagement-models/" }}
+        primary={{ label: "Book a discovery conversation", href: "/contact/" }}
+        secondary={{ label: "See engagement models", href: "/engagement-models/" }}
       />
     </>
   );

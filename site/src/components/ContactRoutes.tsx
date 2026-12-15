@@ -1,36 +1,26 @@
-"use client";
-
-import { CalendarDays, Mail, MessageCircle, Phone } from "lucide-react";
-import { openConsentSettings, readConsent, track } from "@/lib/consent";
+import { CalendarDays, Mail, Phone } from "lucide-react";
 
 type Route = { kind: string; title: string; body: string; action: string; note: string };
 
-const icons = { chat: MessageCircle, booking: CalendarDays, email: Mail, phone: Phone } as const;
+const icons = { booking: CalendarDays, email: Mail, phone: Phone } as const;
 
 export default function ContactRoutes({ routes, email, phoneHref, bookingUrl, whatsapp }: {
   routes: Route[]; email: string; phoneHref: string; bookingUrl: string | null; whatsapp: { enabled: boolean; number: string };
 }) {
-  const openChat = () => {
-    track("chat_open");
-    const api = (window as unknown as { Tawk_API?: { maximize?: () => void } }).Tawk_API;
-    if (api?.maximize) { api.maximize(); return; }
-    if (!readConsent()?.chat) openConsentSettings();
-  };
-
   return (
     <ul className="grid gap-4 sm:grid-cols-2">
       {routes.map((r) => {
         const Icon = icons[r.kind as keyof typeof icons] ?? Mail;
-        const btn = "mt-4 inline-flex min-h-11 items-center justify-center rounded-full border-2 border-ink px-5 font-semibold text-ink hover:bg-ink hover:text-white";
+        const btn = "mt-4 inline-flex min-h-11 items-center justify-center rounded-full border-2 border-ink px-5 text-center font-semibold text-ink hover:bg-ink hover:text-white";
         let action: React.ReactNode = null;
         if (r.kind === "email") action = <a href={`mailto:${email}`} data-track="email_click" className={btn}>{r.action}</a>;
         if (r.kind === "phone") action = <a href={phoneHref} data-track="phone_click" className={btn}>{r.action}</a>;
-        if (r.kind === "chat") action = <button type="button" onClick={openChat} className={btn}>{r.action}</button>;
+        // With a booking URL (Cal.com, Calendly) set in site.booking.url, link to it; otherwise go to the form.
         if (r.kind === "booking") action = bookingUrl
           ? <a href={bookingUrl} target="_blank" rel="noopener noreferrer" data-track="booking_click" className={btn}>{r.action}<span className="sr-only"> (opens in a new tab)</span></a>
-          : <a href="#enquiry" className={btn}>Request a time</a>;
+          : <a href="#enquiry" data-track="booking_click" className={btn}>{r.action}</a>;
         return (
-          <li key={r.kind} className="card flex flex-col p-5">
+          <li key={r.kind} className={`card flex flex-col p-5 ${r.kind === "booking" ? "sm:col-span-2" : ""}`}>
             <Icon aria-hidden className="h-6 w-6 text-navy" strokeWidth={1.75} />
             <h3 className="mt-3 font-semibold text-ink">{r.title}</h3>
             <p className="mt-1 flex-1 text-sm">{r.body}</p>

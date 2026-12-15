@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import { ChevronRight, FileText } from "lucide-react";
-import { badgeIcon } from "@/components/badgeIcon";
 import { content, OG } from "@/lib/content";
 import { CtaBand, PageHero } from "@/components/blocks";
-import { IconList, SectionHeader } from "@/components/ui";
+import { ButtonLink, IconList, SectionHeader } from "@/components/ui";
 
-const { approach, home } = content;
+const { approach, caseStudies } = content;
 
 export const metadata: Metadata = {
   title: "Our Approach",
-  description: "Discovery & Analysis, Solution Design, Development & Implementation, and Optimization & Transfer: how Duanamize runs every engagement.",
+  description: "Diagnose, Prove, Build and Sustain: how Duanamize runs every engagement, and the methods we use.",
   alternates: { canonical: "/approach/" },
   openGraph: { images: OG, url: "/approach/" },
 };
@@ -18,9 +17,7 @@ export default function ApproachPage() {
   return (
     <>
       <PageHero eyebrow="Our process" title={approach.title} lead={approach.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Approach" }]}>
-        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-ink">
-          {approach.badges.map((b) => { const I = badgeIcon(b); return <li key={b} className="flex items-center gap-1.5"><I aria-hidden className="h-4 w-4 text-navy" />{b}</li>; })}
-        </ul>
+        <ButtonLink href={approach.backbone.cta.href} variant="secondary">{approach.backbone.cta.label}</ButtonLink>
       </PageHero>
 
       <section aria-labelledby="phases-title" className="section-y">
@@ -59,7 +56,7 @@ export default function ApproachPage() {
       <section aria-labelledby="meth-title" className="section-y bg-surface-alt">
         <div className="container-site">
           <SectionHeader id="meth-title" title={approach.methodologiesTitle} />
-          <ul className="mt-10 grid gap-6 md:grid-cols-3">
+          <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {approach.methodologies.map((m) => (
               <li key={m.title} className="card p-6">
                 <h3 className="text-h3">{m.title}</h3>
@@ -76,14 +73,12 @@ export default function ApproachPage() {
           <h2 id="backbone-title" className="text-h2">{approach.backbone.title}</h2>
           <div>
             <p className="text-lead">{approach.backbone.body}</p>
-            {"points" in approach.backbone && Array.isArray(approach.backbone.points) && (
-              <ul className="mt-4 list-disc space-y-1 pl-5">{approach.backbone.points.map((p: string) => <li key={p}>{p}</li>)}</ul>
-            )}
+            <ButtonLink href={approach.backbone.cta.href} className="mt-6">{approach.backbone.cta.label}</ButtonLink>
           </div>
         </div>
       </section>
 
-      <CtaBand title={home.closing.title} body={home.closing.body} primary={home.closing.primaryCta} secondary={home.closing.secondaryCta} />
+      <CtaBand title={caseStudies.closing.title} body={caseStudies.closing.body} primary={{ label: "Book a discovery conversation", href: "/contact/" }} secondary={{ label: "See engagement models", href: "/engagement-models/" }} />
     </>
   );
 }

@@ -1,19 +1,25 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import type { CaseStudy } from "@/lib/content";
 import { CaseCard } from "./cards";
 
-export default function CaseFilter({ items, services }: { items: CaseStudy[]; services: { slug: string; title: string }[] }) {
+export default function CaseFilter({ items, serviceLines, industries }: { items: CaseStudy[]; serviceLines: { slug: string; title: string }[]; industries: string[] }) {
   const [industry, setIndustry] = useState("all");
-  const [service, setService] = useState("all");
-  const industries = useMemo(() => Array.from(new Set(items.map((i) => i.industry).filter(Boolean))) as string[], [items]);
-  const shown = items.filter((i) => (industry === "all" || i.industry === industry) && (service === "all" || i.relatedServices.includes(service)));
+  const [line, setLine] = useState("all");
+  const shown = items.filter((i) => (industry === "all" || i.industry === industry) && (line === "all" || i.serviceLine === line));
 
   const select = "mt-1.5 block min-h-12 w-full rounded-lg border border-line-strong bg-white px-3 text-base text-ink focus:border-action focus:outline-none focus:ring-2 focus:ring-action/30";
   return (
     <div>
       <form className="grid gap-4 sm:grid-cols-[1fr_1fr_auto] sm:items-end" onSubmit={(e) => e.preventDefault()} aria-label="Filter success stories">
+        <div>
+          <label htmlFor="f-service" className="text-sm font-semibold text-ink">Service line</label>
+          <select id="f-service" value={line} onChange={(e) => setLine(e.target.value)} className={select}>
+            <option value="all">All service lines</option>
+            {serviceLines.map((s) => <option key={s.slug} value={s.slug}>{s.title}</option>)}
+          </select>
+        </div>
         <div>
           <label htmlFor="f-industry" className="text-sm font-semibold text-ink">Industry</label>
           <select id="f-industry" value={industry} onChange={(e) => setIndustry(e.target.value)} className={select}>
@@ -21,14 +27,7 @@ export default function CaseFilter({ items, services }: { items: CaseStudy[]; se
             {industries.map((i) => <option key={i} value={i}>{i}</option>)}
           </select>
         </div>
-        <div>
-          <label htmlFor="f-service" className="text-sm font-semibold text-ink">Service</label>
-          <select id="f-service" value={service} onChange={(e) => setService(e.target.value)} className={select}>
-            <option value="all">All services</option>
-            {services.map((s) => <option key={s.slug} value={s.slug}>{s.title}</option>)}
-          </select>
-        </div>
-        <button type="button" onClick={() => { setIndustry("all"); setService("all"); }} className="min-h-12 px-2 font-semibold text-action underline underline-offset-4 disabled:text-muted disabled:no-underline" disabled={industry === "all" && service === "all"}>
+        <button type="button" onClick={() => { setIndustry("all"); setLine("all"); }} className="min-h-12 px-2 font-semibold text-action underline underline-offset-4 disabled:text-muted disabled:no-underline" disabled={industry === "all" && line === "all"}>
           Clear filters
         </button>
       </form>
