@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers static-assets deploy of the Next.js static export (next build -> out/).
+  // An explicit config stops `wrangler deploy` from auto-configuring OpenNext, which does not
+  // support `output: "export"`. "name" must match the Worker name in the Cloudflare dashboard.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "test-duanamize-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
