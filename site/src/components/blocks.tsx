@@ -34,7 +34,7 @@ export function PageHero({
   return (
     <section className="bg-blue-tint">
       <div className={`container-site grid items-center gap-8 py-12 md:py-16 lg:gap-12 ${image ? "md:grid-cols-[1.1fr_1fr] lg:grid-cols-[1.05fr_1fr]" : ""}`}>
-        <div className="min-w-0">
+        <div className="hero-in min-w-0">
           {crumbs && <Breadcrumbs items={crumbs} />}
           {eyebrow && <p className="eyebrow mb-3">{eyebrow}</p>}
           <h1 className="text-display">{title}</h1>
@@ -47,7 +47,7 @@ export function PageHero({
             alt={imageAlt}
             priority
             sizes="(min-width: 1024px) 45vw, (min-width: 768px) 46vw, 100vw"
-            className="block"
+            className="hero-img-in block"
             imgClassName="aspect-[16/10] w-full rounded-[var(--radius-card)] object-cover shadow-[var(--shadow-card)]"
           />
         )}
@@ -63,7 +63,7 @@ export function StatBand({ stats, note }: { stats: { value: string; label: strin
         {stats.map((s) => (
           <div key={s.label} className="flex flex-col-reverse gap-2 border-t-2 border-navy pt-4">
             <dt className="eyebrow !text-muted">{s.label}</dt>
-            <dd className="font-display text-[clamp(2.5rem,2rem+2vw,3.5rem)] font-bold leading-none text-navy">{s.value}</dd>
+            <dd data-countup className="font-display text-[clamp(2.5rem,2rem+2vw,3.5rem)] font-bold leading-none text-navy tabular-nums">{s.value}</dd>
           </div>
         ))}
       </dl>

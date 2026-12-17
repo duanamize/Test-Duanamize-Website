@@ -4,6 +4,8 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ConsentManager from "@/components/ConsentManager";
+import Motion from "@/components/Motion";
+import { ViewTransition } from "react";
 import ScrollButtons from "@/components/ScrollButtons";
 import { JsonLd } from "@/components/ui";
 import { content, SITE_URL } from "@/lib/content";
@@ -52,14 +54,22 @@ const orgLd = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const navServices = content.services.map((s) => ({ slug: s.slug, title: s.navTitle, short: s.short }));
   return (
-    <html lang="en-IN" className={`${inter.variable} ${montserrat.variable}`}>
+    <html lang="en-IN" suppressHydrationWarning className={`${inter.variable} ${montserrat.variable}`}>
+      <head>
+        {/* Before first paint: mark that scripted motion is available, so scenes can wait for scroll without a flash */}
+        <script dangerouslySetInnerHTML={{ __html: `try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion")}catch(e){}` }} />
+      </head>
       <body className="flex min-h-dvh flex-col antialiased">
         <JsonLd data={orgLd} />
         <Header services={navServices} logo={{ src: site.logo.src, alt: site.logo.alt }} cta={site.primaryCta} />
-        <main id="main" tabIndex={-1} className="flex-1 outline-none">{children}</main>
+        <main id="main" tabIndex={-1} className="flex-1 outline-none">
+          {/* Page transition on every client navigation (React ViewTransition; ignored by browsers without support) */}
+          <ViewTransition default="page">{children}</ViewTransition>
+        </main>
         <Footer />
         <ScrollButtons />
         <ConsentManager />
+        <Motion />
       </body>
     </html>
   );

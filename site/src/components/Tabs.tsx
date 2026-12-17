@@ -45,7 +45,7 @@ export default function Tabs({ items, label, variant = "pill" }: { items: { id: 
         ))}
       </div>
       {items.map((t, i) => (
-        <div key={t.id} role="tabpanel" id={`${base}-panel-${i}`} aria-labelledby={`${base}-tab-${i}`} hidden={i !== active} tabIndex={0} className="mt-6 focus-visible:outline-offset-4">
+        <div key={t.id} role="tabpanel" id={`${base}-panel-${i}`} aria-labelledby={`${base}-tab-${i}`} hidden={i !== active} tabIndex={0} className="tab-panel mt-6 focus-visible:outline-offset-4">
           {t.panel}
         </div>
       ))}

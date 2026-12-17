@@ -25,6 +25,7 @@ const STRIP = [
 export default function Header({ services, logo, cta }: { services: NavService[]; logo: { src: string; alt: string }; cta: { label: string; href: string } }) {
   const [svcOpen, setSvcOpen] = useState(false);
   const [edges, setEdges] = useState({ left: false, right: false });
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
   const panelId = useId();
   const svcRef = useRef<HTMLLIElement>(null);
@@ -57,13 +58,17 @@ export default function Header({ services, logo, cta }: { services: NavService[]
     document.addEventListener("keydown", onKey);
     document.addEventListener("click", onClick);
     window.addEventListener("resize", updateEdges);
-    return () => { document.removeEventListener("keydown", onKey); document.removeEventListener("click", onClick); window.removeEventListener("resize", updateEdges); };
+    // Lift the header with a shadow once the page scrolls under it
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => { document.removeEventListener("keydown", onKey); document.removeEventListener("click", onClick); window.removeEventListener("resize", updateEdges); window.removeEventListener("scroll", onScroll); };
   }, [updateEdges]);
 
   const nudge = (dir: 1 | -1) => strip.current?.scrollBy({ left: dir * strip.current.clientWidth * 0.6, behavior: "smooth" });
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
+    <header className={`sticky top-0 z-50 border-b bg-white/95 backdrop-blur transition-[box-shadow,border-color] duration-300 supports-[backdrop-filter]:bg-white/85 ${scrolled ? "border-transparent shadow-[0_6px_24px_rgb(15_42_68/0.10)]" : "border-line"}`}>
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
         Skip to content
       </a>
@@ -84,20 +89,20 @@ export default function Header({ services, logo, cta }: { services: NavService[]
                 aria-expanded={svcOpen}
                 aria-controls={panelId}
                 onClick={() => setSvcOpen((v) => !v)}
-                className={`flex min-h-11 items-center gap-1 rounded-full px-2.5 text-[0.95rem] font-medium hover:bg-blue-tint 2xl:px-3 2xl:text-base ${isActive("/services") ? "text-action" : "text-ink"}`}
+                className={`flex min-h-11 items-center gap-1 rounded-full px-2.5 text-[0.95rem] font-medium transition-colors duration-150 hover:bg-blue-tint 2xl:px-3 2xl:text-base ${isActive("/services") ? "text-action" : "text-ink"}`}
               >
                 Services <ChevronDown aria-hidden className={`h-4 w-4 transition-transform ${svcOpen ? "rotate-180" : ""}`} />
               </button>
               <div
                 id={panelId}
-                hidden={!svcOpen}
-                className="absolute left-1/2 top-full mt-3 w-[min(30rem,90vw)] -translate-x-1/2 rounded-[var(--radius-card)] border border-line bg-white p-6 shadow-[var(--shadow-card-hover)]"
+                // visibility:hidden (not display:none) so the panel can fade and slide; it still leaves the tab order when closed
+                className={`absolute left-1/2 top-full mt-3 w-[min(30rem,90vw)] -translate-x-1/2 rounded-[var(--radius-card)] border border-line bg-white p-6 shadow-[var(--shadow-card-hover)] transition-[opacity,transform,visibility] duration-200 ease-out ${svcOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0"}`}
               >
                 <p className="eyebrow mb-3">Our services</p>
                 <ul className="grid gap-1">
                   {services.map((s) => (
                     <li key={s.slug}>
-                      <Link href={`/services/${s.slug}/`} className="block rounded-xl p-3 hover:bg-blue-tint">
+                      <Link href={`/services/${s.slug}/`} className="block rounded-xl p-3 transition-colors duration-150 hover:bg-blue-tint">
                         <span className="block font-semibold text-ink">{s.title}</span>
                         <span className="mt-0.5 block text-sm text-muted">{s.short}</span>
                       </Link>
@@ -116,7 +121,7 @@ export default function Header({ services, logo, cta }: { services: NavService[]
                 <Link
                   href={l.href}
                   aria-current={isActive(l.href) ? "page" : undefined}
-                  className={`flex min-h-11 items-center whitespace-nowrap rounded-full px-2.5 text-[0.95rem] font-medium hover:bg-blue-tint 2xl:px-3 2xl:text-base ${isActive(l.href) ? "text-action" : "text-ink"}`}
+                  className={`flex min-h-11 items-center whitespace-nowrap rounded-full px-2.5 text-[0.95rem] font-medium transition-colors duration-150 hover:bg-blue-tint 2xl:px-3 2xl:text-base ${isActive(l.href) ? "text-action" : "text-ink"}`}
                 >
                   {l.label}
                 </Link>
@@ -125,7 +130,7 @@ export default function Header({ services, logo, cta }: { services: NavService[]
           </ul>
         </nav>
 
-        <Link href={cta.href} data-track="cta_header" className="ml-auto inline-flex min-h-11 flex-none items-center whitespace-nowrap rounded-full bg-action px-4 text-sm font-semibold text-white hover:bg-navy sm:px-5 sm:text-base xl:ml-2">
+        <Link href={cta.href} data-track="cta_header" className="btn-motion ml-auto inline-flex min-h-11 flex-none items-center whitespace-nowrap rounded-full bg-action px-4 text-sm font-semibold text-white hover:bg-navy sm:px-5 sm:text-base xl:ml-2">
           <span className="sm:hidden">Book a call</span>
           <span className="hidden sm:inline">{cta.label}</span>
         </Link>

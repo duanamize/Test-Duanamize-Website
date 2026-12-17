@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { badgeIcon } from "@/components/badgeIcon";
 import { content, OG } from "@/lib/content";
-import { ArrowLink, ButtonLink, Picture, SectionHeader } from "@/components/ui";
+import { ArrowLink, ButtonLink, SectionHeader } from "@/components/ui";
+import HeroVisual from "@/components/HeroVisual";
+import WhyDuanamize from "@/components/WhyDuanamize";
+import ProcessStepper from "@/components/ProcessStepper";
 import { CtaBand, StatBand } from "@/components/blocks";
 import { CaseCard, ServiceCard } from "@/components/cards";
 import Carousel from "@/components/Carousel";
@@ -25,7 +28,7 @@ export default function Home() {
       <section className="relative overflow-hidden bg-gradient-to-b from-blue-tint to-white">
         <SparkField />
         <div className="container-site relative z-10 grid items-center gap-8 pb-12 pt-10 md:grid-cols-[1.15fr_1fr] md:pt-14 lg:gap-12 lg:grid-cols-[1.1fr_1fr] lg:pb-20">
-          <div className="min-w-0">
+          <div className="hero-in min-w-0">
             <p className="eyebrow mb-4">{home.hero.eyebrow}</p>
             <h1 className="text-display">{home.hero.title}</h1>
             <p className="text-lead mt-5 max-w-xl">{home.hero.lead}</p>
@@ -40,8 +43,8 @@ export default function Home() {
               })}
             </ul>
           </div>
-          <div className="min-w-0">
-            <Picture src={home.hero.image} alt="Two professionals walking through an office lined with digital data displays" priority sizes="(min-width: 768px) 46vw, 100vw" imgClassName="aspect-[4/3] w-full rounded-[var(--radius-card)] object-cover shadow-[var(--shadow-card-hover)] lg:aspect-[5/4]" />
+          <div className="hero-img-in min-w-0">
+            <HeroVisual />
           </div>
         </div>
       </section>
@@ -70,14 +73,7 @@ export default function Home() {
       <section aria-labelledby="diff-title" className="bg-ink text-white">
         <div className="container-site section-y">
           <SectionHeader id="diff-title" eyebrow={home.differentiator.eyebrow} title={home.differentiator.title} body={home.differentiator.body} onDark />
-          <dl className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {home.differentiator.points.map((a) => (
-              <div key={a.title} className="border-t-2 border-green pt-4">
-                <dt className="font-display text-lg font-semibold text-green">{a.title}</dt>
-                <dd className="mt-2 text-white/85">{a.body}</dd>
-              </div>
-            ))}
-          </dl>
+          <WhyDuanamize points={home.differentiator.points} />
           <ButtonLink href={home.differentiator.cta.href} variant="onDark" className="mt-10">{home.differentiator.cta.label}</ButtonLink>
         </div>
       </section>
@@ -86,15 +82,7 @@ export default function Home() {
       <section aria-labelledby="process-title" className="section-y">
         <div className="container-site">
           <SectionHeader id="process-title" eyebrow={home.approachIntro.eyebrow} title={home.approachIntro.title} body={home.approachIntro.body} />
-          <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {approach.phases.map((p) => (
-              <li key={p.step} className="relative border-t-2 border-navy pt-5">
-                <p className="eyebrow">Step {p.step} &middot; {p.duration}</p>
-                <h3 className="mt-2 text-lg font-semibold">{p.title}</h3>
-                <p className="mt-2 text-sm">{p.description}</p>
-              </li>
-            ))}
-          </ol>
+          <ProcessStepper phases={approach.phases} />
           <div className="mt-8"><ArrowLink href={home.approachIntro.cta.href}>{home.approachIntro.cta.label}</ArrowLink></div>
         </div>
       </section>

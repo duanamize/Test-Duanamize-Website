@@ -16,7 +16,7 @@ export function ButtonLink({
   href, children, variant = "primary", className = "", track,
 }: { href: string; children: ReactNode; variant?: Variant; className?: string; track?: string }) {
   const external = /^(https?:|mailto:|tel:)/.test(href);
-  const cls = `inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold transition-colors duration-150 ${variants[variant]} ${className}`;
+  const cls = `btn-motion inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold ${variants[variant]} ${className}`;
   if (external) {
     return <a href={href} className={cls} data-track={track}>{children}</a>;
   }

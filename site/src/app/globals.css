@@ -87,8 +87,120 @@
   .prose-legal li { margin-bottom: 0.375rem; }
 }
 
+/* ------------------------------------------------------------------ Motion
+   One easing and three durations across the site. Everything below is
+   switched off by the reduced-motion block at the end of this file, and
+   nothing is hidden unless JavaScript has added html.motion. */
+:root {
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 300ms;
+  --dur-slow: 650ms;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  /* Hero entrance on first paint: text lines rise in sequence, image settles in */
+  .hero-in > * { animation: fade-up var(--dur-slow) var(--ease-out) both; }
+  .hero-in > :nth-child(2) { animation-delay: 80ms; }
+  .hero-in > :nth-child(3) { animation-delay: 160ms; }
+  .hero-in > :nth-child(4) { animation-delay: 240ms; }
+  .hero-in > :nth-child(5) { animation-delay: 320ms; }
+  .hero-in > :nth-child(n+6) { animation-delay: 400ms; }
+  .hero-img-in { animation: settle-in 900ms var(--ease-out) 120ms both; }
+
+  /* Scroll reveal (classes added by components/Motion.tsx, below the fold only) */
+  html.motion .rv {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity var(--dur-slow) var(--ease-out) var(--rv-delay, 0ms), transform var(--dur-slow) var(--ease-out) var(--rv-delay, 0ms);
+  }
+  html.motion .rv.rv-in { opacity: 1; transform: none; }
+
+  /* Tab panels, success messages, consent bar */
+  .tab-panel:not([hidden]) { animation: fade-up 380ms var(--ease-out) both; }
+  .anim-fade-up { animation: fade-up 450ms var(--ease-out) both; }
+  .anim-slide-up { animation: slide-up 500ms var(--ease-out) both; }
+
+  /* Buttons: colour change plus a small press */
+  .btn-motion { transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, color var(--dur-fast) ease, transform var(--dur-fast) ease, box-shadow var(--dur-base) var(--ease-out); }
+  .btn-motion:hover { box-shadow: 0 6px 18px rgb(15 42 68 / 0.18); }
+  .btn-motion:active { transform: scale(0.97); }
+
+  /* Cards: lift, deeper shadow and a hint of brand colour on the edge */
+  .card { transition: box-shadow var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out), border-color var(--dur-base) ease; }
+  .card-link:hover { transform: translateY(-4px); border-color: rgb(26 111 168 / 0.35); }
+  .card-link:active { transform: translateY(-1px); }
+  .tag { transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease; }
+
+  /* Page transitions between routes (React ViewTransition default="page" in app/layout.tsx) */
+  ::view-transition-old(.page) { animation: page-out 160ms ease-in both; }
+  ::view-transition-new(.page) { animation: page-in 380ms var(--ease-out) 60ms both; }
+  ::view-transition-group(.page) { animation-duration: 0s; }
+}
+
+/* ---------------------------------------------------------------- Scenes
+   Why Duanamize (.wd-*), process stepper (.ps-*).
+   Resting state = finished picture. Scenes marked data-animate wait until
+   Motion.tsx sets data-inview. */
+html.motion [data-animate]:not([data-inview]) * { animation-play-state: paused !important; }
+
+.wd-chip, .wd-stamp, .wd-hand, .wd-straight-head { transform-box: fill-box; transform-origin: center; }
+.wd-bar { transform-box: fill-box; transform-origin: bottom; }
+.wd-ring { transform-box: fill-box; transform-origin: center; }
+.wd-tangle { opacity: 0.18; }
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* Why Duanamize: each card plays its own story, cards staggered by --c */
+  .wd-tangle { stroke-dasharray: 1; animation: wd-tangle 1.4s var(--ease-out) calc(var(--c) * 0.25s) both; }
+  .wd-straight { stroke-dasharray: 1; animation: draw 0.8s var(--ease-out) calc(var(--c) * 0.25s + 1s) both; }
+  .wd-straight-head { animation: pop 0.35s var(--ease-out) calc(var(--c) * 0.25s + 1.6s) both; }
+  .wd-chip { animation: pop 0.45s var(--ease-out) calc(var(--c) * 0.25s + 1.9s) both; }
+  .wd-week { animation: light-up 0.4s ease calc(var(--c) * 0.25s + 0.3s + var(--i) * 0.16s) both; }
+  .wd-ring { animation: pop 0.5s var(--ease-out) calc(var(--c) * 0.25s) both, breathe 3s ease-in-out 3s infinite; }
+  .wd-bar { animation: grow-y 0.6s var(--ease-out) calc(var(--c) * 0.25s + var(--i) * 0.14s) both; }
+  .wd-stamp { animation: stamp 0.5s var(--ease-out) calc(var(--c) * 0.25s + 0.9s) both; }
+  .wd-tick { stroke-dasharray: 1; animation: draw 0.4s ease calc(var(--c) * 0.25s + 1.3s) both; }
+  .wd-hand { animation: hand-over 0.8s var(--ease-out) calc(var(--c) * 0.25s + 0.4s + var(--i) * 0.3s) both; }
+  .wd-card:hover .wd-ring { animation-duration: 0.5s, 1.2s; }
+
+  /* Process stepper */
+  .ps-bar { transform-origin: left; animation: fill-x linear both; }
+  .ps-bar-static { animation: none; }
+  .ps-panel { animation: fade-up 0.45s var(--ease-out) both; }
+  .ps-item { animation: fade-up 0.4s var(--ease-out) calc(0.12s + var(--i) * 0.06s) both; }
+  .ps-outcome { animation: slide-in-x 0.5s var(--ease-out) 0.18s both; }
+}
+
+
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes wd-tangle { 0% { stroke-dashoffset: 1; opacity: 1; } 60% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0.18; } }
+@keyframes pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes drop-in { from { opacity: 0; transform: translateY(-12px); } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(24px); } }
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+@keyframes breathe { 0%, 100% { transform: none; } 50% { transform: scale(1.08); } }
+@keyframes travel { 0% { offset-distance: 0%; opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+@keyframes light-up { from { opacity: 0.15; } }
+@keyframes grow-y { from { transform: scaleY(0); } }
+@keyframes stamp { from { opacity: 0; transform: scale(1.8) rotate(12deg); } }
+@keyframes hand-over { from { transform: translateX(-126px); } }
+@keyframes fill-x { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes slide-in-x { from { opacity: 0; transform: translateX(20px); } }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes slide-up { from { opacity: 0; transform: translateY(100%); } to { opacity: 1; transform: none; } }
+@keyframes settle-in { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
+@keyframes page-out { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes page-in { from { opacity: 0; transform: translateY(14px); } }
+
 @media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
   *, *::before, *::after {
+    animation-delay: 0s !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;

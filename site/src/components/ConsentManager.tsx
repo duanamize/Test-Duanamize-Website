@@ -63,7 +63,7 @@ export default function ConsentManager() {
       role="dialog"
       aria-modal="false"
       aria-labelledby="consent-title"
-      className="fixed inset-x-0 bottom-0 z-[60] border-t border-line bg-white shadow-[0_-8px_24px_rgb(15_42_68/0.12)] outline-none"
+      className="anim-slide-up fixed inset-x-0 bottom-0 z-[60] border-t border-line bg-white shadow-[0_-8px_24px_rgb(15_42_68/0.12)] outline-none"
     >
       <div className="container-site py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
         <h2 id="consent-title" className="text-lg font-semibold">Cookies on this site</h2>

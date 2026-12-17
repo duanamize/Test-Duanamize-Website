@@ -97,7 +97,7 @@ export default function ContactForm({
 
   if (status === "sent") {
     return (
-      <div ref={statusRef} tabIndex={-1} role="status" className="rounded-[var(--radius-card)] border-2 border-success bg-green-tint p-6 outline-none">
+      <div ref={statusRef} tabIndex={-1} role="status" className="anim-fade-up rounded-[var(--radius-card)] border-2 border-success bg-green-tint p-6 outline-none">
         <p className="text-lg font-semibold text-ink">{successText}</p>
         <button type="button" onClick={() => setStatus("idle")} className="mt-4 min-h-11 font-semibold text-action underline underline-offset-4">Send another enquiry</button>
       </div>
@@ -161,7 +161,7 @@ export default function ContactForm({
       <p id="form-note" className="text-sm text-muted">{consentText}</p>
 
       {status === "failed" && (
-        <div ref={statusRef} tabIndex={-1} role="alert" className="rounded-lg border-2 border-error bg-[#fef3f2] p-4 text-sm font-medium text-error outline-none">{errorText}</div>
+        <div ref={statusRef} tabIndex={-1} role="alert" className="anim-fade-up rounded-lg border-2 border-error bg-[#fef3f2] p-4 text-sm font-medium text-error outline-none">{errorText}</div>
       )}
 
       <button type="submit" disabled={status === "sending"} className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-action px-6 font-semibold text-white hover:bg-navy disabled:cursor-wait disabled:opacity-70 sm:w-auto">
