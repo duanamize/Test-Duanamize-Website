@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Base design tokens from docs/design_tokens_final.json; the tone-* and warning-* tokens were added here */
+/* Design tokens: the single source for colours, radii and shadows. Add new ones here, not as hex in classes */
 @theme {
   --color-navy: #135488;
   --color-brand-blue: #248ecb;

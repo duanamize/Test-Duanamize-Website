@@ -1,3 +1,12 @@
+# Only these root items go to GitHub; everything else at the root stays local
+# (planning notes, QA runs, CLAUDE.md, .claude/ and the like).
+/*
+!/.gitignore
+!/.github/
+!/content/
+!/graphify-out/
+!/site/
+
 **/node_modules/
 **/.next/
 **/out/
@@ -8,8 +17,13 @@
 **/__pycache__/
 **/.venv/
 
-# Graphify knowledge-graph output: generated, holds caches and local machine paths
-**/graphify-out/
+# Graphify: only the root graph itself (graph.json, graph.html, GRAPH_REPORT.md) is pushed.
+# Caches and state files hold local machine paths; site/graphify-out is an old copy.
+/graphify-out/*
+!/graphify-out/graph.json
+!/graphify-out/graph.html
+!/graphify-out/GRAPH_REPORT.md
+/site/graphify-out/
 
 # Stray media at the repo root (site assets live in site/public/)
 /gif 1.gif
@@ -32,5 +46,5 @@
 Thumbs.db
 desktop.ini
 .idea/
-.vscode/
+.vscode/als 
 *.swp
