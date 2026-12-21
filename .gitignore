@@ -7,3 +7,30 @@
 !**/.env.example
 **/__pycache__/
 **/.venv/
+
+# Graphify knowledge-graph output: generated, holds caches and local machine paths
+**/graphify-out/
+
+# Stray media at the repo root (site assets live in site/public/)
+/gif 1.gif
+
+# Test, coverage and build caches
+**/coverage/
+**/test-results/
+**/playwright-report/
+**/.wrangler/
+**/*.tsbuildinfo
+
+# Logs
+*.log
+
+# Claude Code personal settings (project skills in .claude/skills/ stay tracked)
+**/.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
