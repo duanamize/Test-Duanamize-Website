@@ -1,4 +1,4 @@
-// Post-build fix for a Next.js 16.4 static-export mismatch.
+// Post-build fix for a Next.js 16.4 static-export mismatch, seen on Windows builds.
 // The export writes segment prefetch files as  <route>/__next.<a>/<b>/__PAGE__.txt
 // but the client router requests             <route>/__next.<a>.<b>.__PAGE__.txt
 // so every Link prefetch 404s. Copy each file to the flat name the client asks for.
@@ -17,10 +17,14 @@ function filesUnder(dir) {
 }
 
 let copied = 0;
+let flatFound = 0;
 function walk(dir) {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);
-    if (!statSync(p).isDirectory()) continue;
+    if (!statSync(p).isDirectory()) {
+      if (name.startsWith("__next.") && name.endsWith(".txt")) flatFound++;
+      continue;
+    }
     if (name.startsWith("__next.")) {
       for (const file of filesUnder(p)) {
         const flat = join(dir, relative(dir, file).split(sep).join("."));
@@ -39,10 +43,10 @@ if (!existsSync(OUT)) {
   process.exit(1);
 }
 walk(OUT);
-if (copied === 0) {
-  // Fail loudly: either Next.js changed its layout or fixed the bug. Check prefetch requests in the
-  // browser (no 404s for __next.*.txt) and delete this script and the postbuild entry if fixed.
-  console.error("fix-export-prefetch: no nested __next.* prefetch files needed copying. Is this workaround obsolete?");
+if (copied === 0 && flatFound === 0) {
+  // Neither layout found: Next.js changed how it writes prefetch files. Check prefetch requests in
+  // the browser (no 404s for __next.*.txt) and update or delete this script.
+  console.error("fix-export-prefetch: no __next.* prefetch files found in either layout. Did Next.js change?");
   process.exit(1);
 }
-console.log(`fix-export-prefetch: wrote ${copied} flat prefetch file(s)`);
+console.log(`fix-export-prefetch: wrote ${copied} flat prefetch file(s); ${flatFound} already present`);
