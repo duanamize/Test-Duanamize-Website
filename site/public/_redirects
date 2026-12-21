@@ -1,0 +1,18 @@
+# Cloudflare Workers static-assets redirects. Copied to out/ by `next build`.
+# Retired pages from the December 2026 restructure. Query-string URLs from the old site
+# (/services?service=..., /case-study-details?caseStudy=...) are handled in deploy/worker.js,
+# because _redirects cannot match query strings.
+/services/lean-six-sigma/ /services/process-excellence/ 301
+/services/lean-six-sigma /services/process-excellence/ 301
+/services/industry-4-0/ /services/process-excellence/ 301
+/services/industry-4-0 /services/process-excellence/ 301
+/services/ai-machine-learning/ /services/ai-products-transformation/ 301
+/services/ai-machine-learning /services/ai-products-transformation/ 301
+/services/data-engineering/ /services/ai-products-transformation/ 301
+/services/data-engineering /services/ai-products-transformation/ 301
+/services/technology-consulting/ /services/ai-ops-sre/ 301
+/services/technology-consulting /services/ai-ops-sre/ 301
+/case-studies/healthcare-ai-transformation/ /case-studies/hospital-excellence-programme/ 301
+/case-studies/healthcare-ai-transformation /case-studies/hospital-excellence-programme/ 301
+/success-stories/ /case-studies/ 301
+/success-stories /case-studies/ 301

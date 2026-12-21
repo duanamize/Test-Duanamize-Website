@@ -5,9 +5,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "test-duanamize-website",
   "compatibility_date": "2026-12-01",
+  // Only the old query-string URLs run the Worker; everything else is served as static assets.
+  "main": "deploy/worker.js",
   "assets": {
     "directory": "./out",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/services", "/services/", "/case-study-details", "/case-study-details/"]
   }
 }
