@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { badgeIcon } from "@/components/badgeIcon";
+import { badgeIcon } from "@/components/ui/badgeIcon";
 import { content, OG } from "@/lib/content";
 import { ArrowLink, ButtonLink, SectionHeader } from "@/components/ui";
-import HeroVisual from "@/components/HeroVisual";
-import WhyDuanamize from "@/components/WhyDuanamize";
-import ProcessStepper from "@/components/ProcessStepper";
-import { CtaBand, StatBand } from "@/components/blocks";
-import { CaseCard, ServiceCard } from "@/components/cards";
-import Carousel from "@/components/Carousel";
-import SparkField from "@/components/SparkField";
+import HeroVisual from "@/components/sections/HeroVisual";
+import WhyDuanamize from "@/components/sections/WhyDuanamize";
+import ProcessStepper from "@/components/sections/ProcessStepper";
+import { CtaBand, StatBand } from "@/components/sections/blocks";
+import { CaseCard, ServiceCard } from "@/components/sections/cards";
+import Carousel from "@/components/ui/Carousel";
+import SparkField from "@/components/sections/SparkField";
 
 const { home, services, approach, caseStudies } = content;
 const featured = home.featuredCases

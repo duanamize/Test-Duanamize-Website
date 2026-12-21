@@ -1,6 +1,6 @@
 "use client";
 
-import { openConsentSettings } from "@/lib/consent";
+import { openConsentSettings } from "@/features/consent/consent";
 
 export default function CookieSettingsLink() {
   return (

@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { content, isGap } from "@/lib/content";
-import { ContentNeeded } from "./ui";
-import CookieSettingsLink from "./CookieSettingsLink";
+import { ContentNeeded } from "@/components/ui";
+import CookieSettingsLink from "@/features/consent/CookieSettingsLink";
 
 export default function Footer() {
   const { site, services } = content;

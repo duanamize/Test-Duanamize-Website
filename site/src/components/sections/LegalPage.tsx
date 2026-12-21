@@ -1,4 +1,4 @@
-import { Breadcrumbs } from "./blocks";
+import { Breadcrumbs } from "@/components/sections/blocks";
 
 type Section = { heading: string | null; level: number; blocks: { type: string; text: string }[] };
 

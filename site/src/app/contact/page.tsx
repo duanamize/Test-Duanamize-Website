@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { MapPin } from "lucide-react";
 import { content, OG } from "@/lib/content";
-import { PageHero } from "@/components/blocks";
-import ContactForm from "@/components/ContactForm";
-import ContactRoutes from "@/components/ContactRoutes";
+import { PageHero } from "@/components/sections/blocks";
+import ContactForm from "@/features/contact/ContactForm";
+import ContactRoutes from "@/features/contact/ContactRoutes";
 import { ContentNeeded } from "@/components/ui";
 
 const { contact, site } = content;

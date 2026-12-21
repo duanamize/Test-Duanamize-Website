@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { CaseStudy } from "@/lib/content";
-import { CaseCard } from "./cards";
+import { CaseCard } from "@/components/sections/cards";
 
 export default function CaseFilter({
   items,

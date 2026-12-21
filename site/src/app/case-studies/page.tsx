@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { content, OG } from "@/lib/content";
-import { CtaBand, PageHero, StatBand } from "@/components/blocks";
-import CaseFilter from "@/components/CaseFilter";
+import { CtaBand, PageHero, StatBand } from "@/components/sections/blocks";
+import CaseFilter from "@/features/case-studies/CaseFilter";
 
 const { caseStudies } = content;
 

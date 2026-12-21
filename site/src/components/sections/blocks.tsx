@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { ButtonLink, JsonLd, Picture } from "./ui";
+import { ButtonLink, JsonLd, Picture } from "@/components/ui";
 import { SITE_URL } from "@/lib/content";
 
 export function Breadcrumbs({ items }: { items: { label: string; href?: string }[] }) {

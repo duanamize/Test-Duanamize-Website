@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { content, getCaseStudy, OG } from "@/lib/content";
-import { CtaBand, PageHero } from "@/components/blocks";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
 import { ArrowLink } from "@/components/ui";
 
 const { industries, caseStudies } = content;

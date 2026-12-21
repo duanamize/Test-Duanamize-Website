@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { content, OG } from "@/lib/content";
-import { CtaBand, PageHero } from "@/components/blocks";
-import { ServiceCard } from "@/components/cards";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
+import { ServiceCard } from "@/components/sections/cards";
 import { SectionHeader } from "@/components/ui";
 
 const { services, servicesHub: hub, caseStudies } = content;

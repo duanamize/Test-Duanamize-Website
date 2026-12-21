@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ChevronRight, FileText } from "lucide-react";
 import { content, OG } from "@/lib/content";
-import { CtaBand, PageHero } from "@/components/blocks";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
 import { ButtonLink, IconList, SectionHeader } from "@/components/ui";
 
 const { approach, caseStudies } = content;

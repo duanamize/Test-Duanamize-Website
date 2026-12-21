@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import ConsentManager from "@/components/ConsentManager";
-import Motion from "@/components/Motion";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import ConsentManager from "@/features/consent/ConsentManager";
+import Motion from "@/components/layout/Motion";
 import { ViewTransition } from "react";
-import ScrollButtons from "@/components/ScrollButtons";
+import ScrollButtons from "@/components/layout/ScrollButtons";
 import { JsonLd } from "@/components/ui";
 import { content, SITE_URL } from "@/lib/content";
 

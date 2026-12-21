@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, TrendingUp, Workflow } from "lucide-react";
 import { hasValue, type CaseStudy, type Service } from "@/lib/content";
-import { serviceIcon } from "./icons";
-import { Tags } from "./ui";
+import { serviceIcon } from "@/components/ui/icons";
+import { Tags } from "@/components/ui";
 
 export function ServiceCard({ s, headingLevel = "h3" }: { s: Service; headingLevel?: "h2" | "h3" }) {
   const Icon = serviceIcon[s.slug];

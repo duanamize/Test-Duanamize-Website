@@ -2,7 +2,7 @@
 
 import { useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { track } from "@/lib/consent";
+import { track } from "@/features/consent/consent";
 
 const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "";
 const CRM_WEBHOOK = process.env.NEXT_PUBLIC_CRM_WEBHOOK_URL || "";

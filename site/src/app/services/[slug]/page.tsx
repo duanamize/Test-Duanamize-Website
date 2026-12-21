@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AlertTriangle, Handshake, Lightbulb, Target, TrendingUp } from "lucide-react";
 import { content, getService, SITE_URL } from "@/lib/content";
-import { CtaBand, PageHero } from "@/components/blocks";
-import { CaseCard } from "@/components/cards";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
+import { CaseCard } from "@/components/sections/cards";
 import { ArrowLink, ButtonLink, IconList, JsonLd, SectionHeader } from "@/components/ui";
-import Tabs from "@/components/Tabs";
+import Tabs from "@/components/ui/Tabs";
 
 function clip(t: string, n = 158) {
   return t.length <= n ? t : t.slice(0, t.lastIndexOf(" ", n - 1)).replace(/[,;:.]$/, "") + "...";

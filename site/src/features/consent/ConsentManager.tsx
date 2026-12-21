@@ -10,7 +10,7 @@ import {
   subscribeConsent,
   track,
   writeConsent,
-} from "@/lib/consent";
+} from "@/features/consent/consent";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA4_ID || "";
 

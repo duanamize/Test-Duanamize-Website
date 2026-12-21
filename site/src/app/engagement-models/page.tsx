@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CirclePlus, Handshake } from "lucide-react";
 import { content, OG } from "@/lib/content";
-import { CtaBand, PageHero } from "@/components/blocks";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
 import { ButtonLink, IconList, Tags } from "@/components/ui";
 
 const { engagement, caseStudies } = content;

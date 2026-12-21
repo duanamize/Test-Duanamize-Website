@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Award, Globe2, GraduationCap, Layers, Lightbulb, TrendingUp } from "lucide-react";
 import { content, SITE_URL, OG } from "@/lib/content";
-import { CtaBand, PageHero } from "@/components/blocks";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
 import { ContentNeeded, IconList, JsonLd, Tags } from "@/components/ui";
 
 const { about, home } = content;

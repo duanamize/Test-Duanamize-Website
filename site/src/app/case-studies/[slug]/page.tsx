@@ -23,10 +23,10 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { content, getCaseStudy, getService, hasValue, OG, serviceLineName, SITE_URL } from "@/lib/content";
-import { ResultBlocks } from "@/components/cards";
-import { CtaBand, PageHero } from "@/components/blocks";
+import { ResultBlocks } from "@/components/sections/cards";
+import { CtaBand, PageHero } from "@/components/sections/blocks";
 import { ButtonLink, IconList, JsonLd, Tags, toneText, type Tone } from "@/components/ui";
-import Tabs from "@/components/Tabs";
+import Tabs from "@/components/ui/Tabs";
 
 function clip(t: string, n = 158) {
   return t.length <= n ? t : t.slice(0, t.lastIndexOf(" ", n - 1)).replace(/[,;:.]$/, "") + "...";
