@@ -5,7 +5,6 @@ import Link from "next/link";
 import { track } from "@/features/consent/consent";
 
 const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "";
-const CRM_WEBHOOK = process.env.NEXT_PUBLIC_CRM_WEBHOOK_URL || "";
 
 type Errors = Partial<Record<"fullName" | "email" | "serviceLine" | "description" | "consent", string>>;
 
@@ -85,15 +84,6 @@ export default function ContactForm({
       const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success === false) throw new Error(data.message || `Web3Forms HTTP ${res.status}`);
-      if (CRM_WEBHOOK) {
-        // Optional CRM hook (Zoho Flow / HubSpot workflow webhook). Failures never block the user.
-        fetch(CRM_WEBHOOK, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ source: "duanamize.org", ...payload }),
-          keepalive: true,
-        }).catch(() => {});
-      }
       track("generate_lead", { form: "project_enquiry", service_line: payload.serviceLine });
       setStatus("sent");
       form.reset();
