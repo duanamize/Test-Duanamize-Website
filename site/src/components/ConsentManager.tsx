@@ -33,14 +33,14 @@ function apply(c: Consent | null) {
 export default function ConsentManager() {
   const [open, setOpen] = useState(false);
   const [custom, setCustom] = useState(false);
-  const [analytics, setAnalytics] = useState(true);
+  const [analytics, setAnalytics] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const c = readConsent();
     if (c) { apply(c); setAnalytics(c.analytics); } else setOpen(true);
     const off = onConsentChange(apply);
-    const reopen = () => { const cur = readConsent(); setAnalytics(cur?.analytics ?? true); setCustom(true); setOpen(true); };
+    const reopen = () => { const cur = readConsent(); setAnalytics(cur?.analytics ?? false); setCustom(true); setOpen(true); };
     window.addEventListener("dgs-consent-open", reopen);
     // Delegated conversion tracking for any element with data-track
     const onClick = (e: MouseEvent) => {
