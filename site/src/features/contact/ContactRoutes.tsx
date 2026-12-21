@@ -66,7 +66,7 @@ export default function ContactRoutes({
             target="_blank"
             rel="noopener noreferrer"
             data-track="whatsapp_click"
-            className="mt-3 inline-flex min-h-11 w-fit items-center rounded-full bg-[#1e7b34] px-5 font-semibold text-white hover:bg-[#166329]"
+            className="mt-3 inline-flex min-h-11 w-fit items-center rounded-full bg-success px-5 font-semibold text-white hover:bg-success-strong"
           >
             Open WhatsApp<span className="sr-only"> (opens in a new tab)</span>
           </a>

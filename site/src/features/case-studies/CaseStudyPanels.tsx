@@ -26,10 +26,10 @@ import { IconList, Tags, toneText, type Tone } from "@/components/ui";
 /* Tab panels of a case-study page (app/case-studies/[slug]/page.tsx). */
 
 const CHALLENGE_STYLE: Record<string, { tone: Tone; icon: LucideIcon; bar: string; tint: string }> = {
-  "Business Impact": { tone: "red", icon: TrendingDown, bar: "border-t-[#d92d20]", tint: "bg-[#fef3f2]" },
-  "Technical Challenges": { tone: "orange", icon: Cpu, bar: "border-t-[#f97316]", tint: "bg-[#fff6ed]" },
-  "Organizational Challenges": { tone: "blue", icon: Users, bar: "border-t-[#1d6fb8]", tint: "bg-[#eff6ff]" },
-  "Market Pressures": { tone: "purple", icon: Globe2, bar: "border-t-[#8b5cf6]", tint: "bg-[#f5f3ff]" },
+  "Business Impact": { tone: "red", icon: TrendingDown, bar: "border-t-tone-red-solid", tint: "bg-tone-red-tint" },
+  "Technical Challenges": { tone: "orange", icon: Cpu, bar: "border-t-tone-orange-solid", tint: "bg-tone-orange-tint" },
+  "Organizational Challenges": { tone: "blue", icon: Users, bar: "border-t-tone-blue", tint: "bg-blue-tint" },
+  "Market Pressures": { tone: "purple", icon: Globe2, bar: "border-t-tone-purple-solid", tint: "bg-tone-purple-tint" },
 };
 const SOLUTION_STYLE: Record<string, { tone: Tone; icon: LucideIcon }> = {
   "Key Innovations": { tone: "amber", icon: Lightbulb },
@@ -37,10 +37,10 @@ const SOLUTION_STYLE: Record<string, { tone: Tone; icon: LucideIcon }> = {
   "Competitive Differentiators": { tone: "purple", icon: Trophy },
 };
 const FRAMEWORK = [
-  { bg: "bg-[#eaf3fa]", ring: "ring-[#b9d7ef]", tone: "blue" as Tone, icon: Users },
-  { bg: "bg-[#eef7ec]", ring: "ring-[#c6e5bf]", tone: "green" as Tone, icon: Workflow },
-  { bg: "bg-[#fff6e6]", ring: "ring-[#f6d9a8]", tone: "amber" as Tone, icon: Rocket },
-  { bg: "bg-[#f4effd]", ring: "ring-[#d9c9f6]", tone: "purple" as Tone, icon: Network },
+  { bg: "bg-blue-tint", ring: "ring-tone-blue-ring", tone: "blue" as Tone, icon: Users },
+  { bg: "bg-green-tint", ring: "ring-tone-green-ring", tone: "green" as Tone, icon: Workflow },
+  { bg: "bg-tone-amber-tint", ring: "ring-tone-amber-ring", tone: "amber" as Tone, icon: Rocket },
+  { bg: "bg-tone-purple-tint", ring: "ring-tone-purple-ring", tone: "purple" as Tone, icon: Network },
 ];
 const ENGAGEMENT_STYLE: Record<string, { tone: Tone; icon: LucideIcon }> = {
   "Research Methods": { tone: "teal", icon: Search },
@@ -237,7 +237,7 @@ export function ProcessPanel({ c }: { c: CaseStudy }) {
             className="grid gap-3 rounded-[var(--radius-card)] border border-line bg-white p-5 md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-5"
           >
             <p className="flex gap-3">
-              <TriangleAlert aria-hidden className="mt-0.5 h-5 w-5 flex-none text-[#c0262d]" />
+              <TriangleAlert aria-hidden className="mt-0.5 h-5 w-5 flex-none text-tone-red" />
               <span>
                 <span className="sr-only">Challenge: </span>
                 {p.challenge}
@@ -245,7 +245,7 @@ export function ProcessPanel({ c }: { c: CaseStudy }) {
             </p>
             <ArrowRight aria-hidden className="hidden h-5 w-5 text-muted md:block" />
             <p className="flex gap-3">
-              <Lightbulb aria-hidden className="mt-0.5 h-5 w-5 flex-none text-[#1e7b34]" />
+              <Lightbulb aria-hidden className="mt-0.5 h-5 w-5 flex-none text-success" />
               <span>
                 <span className="sr-only">How we solved it: </span>
                 {p.solution}
@@ -271,7 +271,7 @@ export function ResultsPanel({ c }: { c: CaseStudy }) {
       {(c.qualitative || c.longTerm) && (
         <div className="mt-10 grid gap-8 md:grid-cols-2">
           {c.qualitative && (
-            <div className="rounded-[var(--radius-card)] bg-[#f4effd] p-6">
+            <div className="rounded-[var(--radius-card)] bg-tone-purple-tint p-6">
               <GroupTitle icon={Sparkles} tone="purple">
                 Qualitative impact
               </GroupTitle>
@@ -279,7 +279,7 @@ export function ResultsPanel({ c }: { c: CaseStudy }) {
             </div>
           )}
           {c.longTerm && (
-            <div className="rounded-[var(--radius-card)] bg-[#e8f6f6] p-6">
+            <div className="rounded-[var(--radius-card)] bg-tone-teal-tint p-6">
               <GroupTitle icon={Gem} tone="teal">
                 Long-term business value
               </GroupTitle>
@@ -301,19 +301,19 @@ export function InsightsPanel({ c }: { c: CaseStudy }) {
         <h3 className="text-h3 mt-2">What we learned from this engagement</h3>
       </div>
       <div className="mt-8 grid gap-5 lg:grid-cols-3">
-        <div className="rounded-[var(--radius-card)] border-t-4 border-t-[#1e7b34] bg-[#eef7ec] p-6">
+        <div className="rounded-[var(--radius-card)] border-t-4 border-t-success bg-green-tint p-6">
           <GroupTitle icon={ThumbsUp} tone="green">
             What worked well
           </GroupTitle>
           <IconList items={c.insights.worked} icon={ThumbsUp} tone="green" className="text-[0.95rem]" />
         </div>
-        <div className="rounded-[var(--radius-card)] border-t-4 border-t-[#d97706] bg-[#fff6e6] p-6">
+        <div className="rounded-[var(--radius-card)] border-t-4 border-t-tone-amber-solid bg-tone-amber-tint p-6">
           <GroupTitle icon={TriangleAlert} tone="amber">
             Key challenges
           </GroupTitle>
           <IconList items={c.insights.challenges} icon={TriangleAlert} tone="amber" className="text-[0.95rem]" />
         </div>
-        <div className="rounded-[var(--radius-card)] border-t-4 border-t-[#1d6fb8] bg-[#eaf3fa] p-6">
+        <div className="rounded-[var(--radius-card)] border-t-4 border-t-tone-blue bg-blue-tint p-6">
           <GroupTitle icon={Lightbulb} tone="blue">
             Recommendations
           </GroupTitle>

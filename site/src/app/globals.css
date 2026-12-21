@@ -16,6 +16,34 @@
   --color-line-strong: #b6bfca;
   --color-error: #b42318;
   --color-success: #1e7b34;
+  --color-success-strong: #166329;
+
+  /* Tone palette for icons, list markers and tinted panels. text = accessible ink, solid = dots and bars */
+  --color-tone-blue: #1d6fb8;
+  --color-tone-blue-ring: #b9d7ef;
+  --color-tone-green-ring: #c6e5bf;
+  --color-tone-amber: #b45309;
+  --color-tone-amber-solid: #d97706;
+  --color-tone-amber-tint: #fff6e6;
+  --color-tone-amber-ring: #f6d9a8;
+  --color-tone-red: #c0262d;
+  --color-tone-red-solid: #d92d20;
+  --color-tone-red-tint: #fef3f2;
+  --color-tone-orange: #d9560b;
+  --color-tone-orange-solid: #f97316;
+  --color-tone-orange-tint: #fff6ed;
+  --color-tone-purple: #7a3fc8;
+  --color-tone-purple-solid: #8b5cf6;
+  --color-tone-purple-tint: #f4effd;
+  --color-tone-purple-ring: #d9c9f6;
+  --color-tone-teal: #0f7b7b;
+  --color-tone-teal-solid: #0f9b9b;
+  --color-tone-teal-tint: #e8f6f6;
+
+  /* Preview-only "content needed" notes */
+  --color-warning: #b54708;
+  --color-warning-tint: #fffaeb;
+  --color-warning-ink: #7a2e0e;
 
   --font-display: var(--font-montserrat), system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;

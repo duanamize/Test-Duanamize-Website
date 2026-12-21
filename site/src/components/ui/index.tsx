@@ -133,7 +133,7 @@ export function ContentNeeded({ text }: { text: string }) {
   return (
     <p
       role="note"
-      className="my-4 rounded-lg border-2 border-dashed border-[#b54708] bg-[#fffaeb] p-4 text-sm font-medium text-[#7a2e0e]"
+      className="my-4 rounded-lg border-2 border-dashed border-warning bg-warning-tint p-4 text-sm font-medium text-warning-ink"
     >
       {text}
     </p>
@@ -156,24 +156,24 @@ export type Tone = "navy" | "blue" | "green" | "amber" | "red" | "orange" | "pur
 
 export const toneText: Record<Tone, string> = {
   navy: "text-navy",
-  blue: "text-[#1d6fb8]",
-  green: "text-[#1e7b34]",
-  amber: "text-[#b45309]",
-  red: "text-[#c0262d]",
-  orange: "text-[#d9560b]",
-  purple: "text-[#7a3fc8]",
-  teal: "text-[#0f7b7b]",
+  blue: "text-tone-blue",
+  green: "text-success",
+  amber: "text-tone-amber",
+  red: "text-tone-red",
+  orange: "text-tone-orange",
+  purple: "text-tone-purple",
+  teal: "text-tone-teal",
   onDark: "text-green",
 };
 export const toneDot: Record<Tone, string> = {
   navy: "bg-navy",
-  blue: "bg-[#1d6fb8]",
-  green: "bg-[#1e7b34]",
-  amber: "bg-[#d97706]",
-  red: "bg-[#d92d20]",
-  orange: "bg-[#f97316]",
-  purple: "bg-[#8b5cf6]",
-  teal: "bg-[#0f9b9b]",
+  blue: "bg-tone-blue",
+  green: "bg-success",
+  amber: "bg-tone-amber-solid",
+  red: "bg-tone-red-solid",
+  orange: "bg-tone-orange-solid",
+  purple: "bg-tone-purple-solid",
+  teal: "bg-tone-teal-solid",
   onDark: "bg-green",
 };
 

@@ -170,7 +170,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <ul className="mt-6 space-y-5">
               {s.bestPractices.map((b) => (
                 <li key={b.title} className="flex gap-4">
-                  <Lightbulb aria-hidden className="mt-0.5 h-6 w-6 flex-none text-[#b45309]" />
+                  <Lightbulb aria-hidden className="mt-0.5 h-6 w-6 flex-none text-tone-amber" />
                   <div>
                     <h3 className="font-semibold text-ink">{b.title}</h3>
                     <p className="mt-1">{b.body}</p>
@@ -185,7 +185,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <ul className="mt-6 space-y-5">
               {s.pitfalls.map((p) => (
                 <li key={p} className="flex gap-4">
-                  <AlertTriangle aria-hidden className="mt-0.5 h-6 w-6 flex-none text-[#b54708]" />
+                  <AlertTriangle aria-hidden className="mt-0.5 h-6 w-6 flex-none text-warning" />
                   <p>{p}</p>
                 </li>
               ))}

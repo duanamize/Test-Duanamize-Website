@@ -124,7 +124,7 @@ export default function ConsentManager() {
                 type="checkbox"
                 checked={analytics}
                 onChange={(e) => setAnalytics(e.target.checked)}
-                className="h-5 w-5 accent-[#1a6fa8]"
+                className="h-5 w-5 accent-action"
               />{" "}
               Analytics (Google Analytics 4)
             </label>

@@ -154,7 +154,7 @@ export default function ProcessStepper({ phases }: { phases: Phase[] }) {
             <ul className="grid gap-2 sm:grid-cols-2">
               {p.deliverables.map((d, i) => (
                 <li key={d} className="ps-item flex gap-2.5" style={{ ["--i" as string]: i }}>
-                  <FileText aria-hidden className="mt-0.5 h-4 w-4 flex-none text-[#1d6fb8]" />
+                  <FileText aria-hidden className="mt-0.5 h-4 w-4 flex-none text-tone-blue" />
                   {d}
                 </li>
               ))}

@@ -208,13 +208,7 @@ export default function ContactForm({
               key={t}
               className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border border-line px-3 py-2 hover:border-action has-[:checked]:border-action has-[:checked]:bg-blue-tint"
             >
-              <input
-                type="radio"
-                name="serviceLine"
-                value={t}
-                required
-                className="h-5 w-5 flex-none accent-[#1a6fa8]"
-              />
+              <input type="radio" name="serviceLine" value={t} required className="h-5 w-5 flex-none accent-action" />
               <span className="text-sm text-ink">{t}</span>
             </label>
           ))}
@@ -254,7 +248,7 @@ export default function ContactForm({
             type="checkbox"
             name="consent"
             value="yes"
-            className="mt-0.5 h-5 w-5 flex-none accent-[#1a6fa8]"
+            className="mt-0.5 h-5 w-5 flex-none accent-action"
             {...a11y("consent")}
           />
           <span>
@@ -284,7 +278,7 @@ export default function ContactForm({
           ref={statusRef}
           tabIndex={-1}
           role="alert"
-          className="anim-fade-up rounded-lg border-2 border-error bg-[#fef3f2] p-4 text-sm font-medium text-error outline-none"
+          className="anim-fade-up rounded-lg border-2 border-error bg-tone-red-tint p-4 text-sm font-medium text-error outline-none"
         >
           {errorText}
         </div>
