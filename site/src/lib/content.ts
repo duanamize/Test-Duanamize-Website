@@ -50,10 +50,10 @@ export type CaseStudy = {
   insights?: { worked: string[]; challenges: string[]; recommendations: string[]; leadership: string[] };
 };
 
-const allCases = data.caseStudies.items as unknown as CaseStudy[];
+const allCases: CaseStudy[] = data.caseStudies.items;
 /** Published stories only. Drafts (published: false) are never built or listed. */
 const cases = allCases.filter((c) => c.published);
-const services = data.services as Service[];
+const services: Service[] = data.services;
 
 export const content = { ...data, services, caseStudies: { ...data.caseStudies, items: cases } };
 
