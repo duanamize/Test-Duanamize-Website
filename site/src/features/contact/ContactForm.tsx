@@ -51,10 +51,11 @@ export default function ContactForm({
       (form.querySelector(`[name="${first}"]`) as HTMLElement | null)?.focus();
       return;
     }
+    // Honeypot: silently drop bots
     if (fd.get("botcheck")) {
       setStatus("sent");
       return;
-    } // honeypot: silently drop bots
+    }
     setStatus("sending");
     const payload = {
       fullName: String(fd.get("fullName")).trim(),
@@ -67,7 +68,7 @@ export default function ContactForm({
     };
     try {
       if (!WEB3FORMS_KEY)
-        throw new Error("NEXT_PUBLIC_WEB3FORMS_KEY is not set: add it to .env.production and rebuild");
+        throw new Error("NEXT_PUBLIC_WEB3FORMS_KEY is not set: set it in .env.local or .env.production and rebuild");
       // Plain multipart form post (no custom headers) = a CORS "simple request", no preflight needed
       const body = new FormData();
       body.append("access_key", WEB3FORMS_KEY);
@@ -81,9 +82,16 @@ export default function ContactForm({
       body.append("Service line", payload.serviceLine);
       body.append("Timeline", payload.timeline || "-");
       body.append("Page", payload.page);
-      const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === false) throw new Error(data.message || `Web3Forms HTTP ${res.status}`);
+      // A stalled connection must end in the fallback message, not a button stuck on "Sending"
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body,
+        signal: AbortSignal.timeout(20000),
+      });
+      const data = await res.json().catch(() => null);
+      // Count it as sent only on Web3Forms' explicit confirmation, so a proxy page never fakes success
+      if (!res.ok || data?.success !== true)
+        throw new Error(data?.message || `Web3Forms HTTP ${res.status}: unexpected response`);
       track("generate_lead", { form: "project_enquiry", service_line: payload.serviceLine });
       setStatus("sent");
       form.reset();

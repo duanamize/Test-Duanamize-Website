@@ -60,6 +60,27 @@ test.describe("contact form", () => {
     await expect(page.getByRole("alert").filter({ hasText: "Something went wrong" })).toBeVisible();
   });
 
+  for (const [name, reply] of [
+    ["Web3Forms rejects it", { status: 200, json: { success: false, message: "Invalid access key" } }],
+    ["a proxy returns a page instead of JSON", { status: 200, body: "<html>login</html>", contentType: "text/html" }],
+  ] as const) {
+    test(`shows the fallback when ${name}`, async ({ quietPage: page }) => {
+      await page.route(WEB3FORMS, (r) => r.fulfill(reply));
+      await page.goto("/contact/");
+      await fillValid(page);
+      await page.getByRole("button", { name: "Send" }).click();
+      await expect(page.getByRole("alert").filter({ hasText: "Something went wrong" })).toBeVisible();
+    });
+  }
+
+  test("shows the fallback when the network fails", async ({ quietPage: page }) => {
+    await page.route(WEB3FORMS, (r) => r.abort("internetdisconnected"));
+    await page.goto("/contact/");
+    await fillValid(page);
+    await page.getByRole("button", { name: "Send" }).click();
+    await expect(page.getByRole("alert").filter({ hasText: "Something went wrong" })).toBeVisible();
+  });
+
   test("silently drops a bot that fills the honeypot", async ({ quietPage: page }) => {
     let posts = 0;
     await page.route(WEB3FORMS, (r) => {
