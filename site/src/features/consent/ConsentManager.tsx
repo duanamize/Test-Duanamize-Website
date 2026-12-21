@@ -39,6 +39,8 @@ function startAnalytics() {
 
 function apply(c: Consent | null) {
   if (!c) return;
+  // GA's documented opt-out flag: a withdrawal takes effect at once, without a reload
+  if (GA_ID) (window as unknown as Record<string, boolean>)[`ga-disable-${GA_ID}`] = !c.analytics;
   if (c.analytics) startAnalytics();
 }
 
