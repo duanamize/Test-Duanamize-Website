@@ -63,8 +63,8 @@
   "badges": [
    "Dual PhD",
    "ISI-certified Master Black Belt",
-   "Contributed to four IBM patents",
-   "Led about 300 data scientists at IBM"
+   "Contributed to four patents at a global tech giant",
+   "Led about 300 data scientists at a $67B+ tech giant"
   ],
   "stats": [
    {
@@ -152,7 +152,7 @@
    "ai-chat-applicant-experience",
    "clinical-guideline-reconciliation-platform",
    "ai-ops-discovery-data-centre",
-   "delivery-insights-platform-ibm-watson",
+   "delivery-insights-platform-global-tech-giant",
    "sre-ai-ops-programmes"
   ]
  },
@@ -616,7 +616,7 @@
  "engagement": {
   "title": "Engagement models",
   "lead": "Six ways to work with us, from a short discovery sprint to an embedded business excellence head.",
-  "partnerNote": "For larger programmes we deliver jointly with our partner Tira Consulting.",
+  "partnerNote": "For larger programmes we deliver jointly with our consulting partner.",
   "models": [
    {
     "name": "Discovery sprint",
@@ -1886,24 +1886,24 @@
     ]
    },
    {
-    "slug": "delivery-insights-platform-ibm-watson",
+    "slug": "delivery-insights-platform-global-tech-giant",
     "published": true,
-    "title": "Delivery insights platform on IBM Watson",
-    "detailTitle": "Delivery insights platform on IBM Watson (founder experience)",
+    "title": "Delivery insights platform, global tech giant",
+    "detailTitle": "Delivery insights platform for a global tech giant (founder experience)",
     "serviceLine": "ai-ops-sre",
     "industry": "Data centres and IT services",
     "region": "Europe and North America",
     "deliveredVia": "Founder experience",
     "status": "Founder experience",
     "duration": "2012 to 2019",
-    "engagement": "Founder's previous role at IBM",
+    "engagement": "Founder's previous role at a global tech giant",
     "team": "Founder-led, in a previous role",
     "result": "Founder experience",
     "roi": null,
     "summaryChallenge": "Delivery teams serving many clients needed insight from operational data at scale",
-    "executiveSummary": "In a previous role at IBM, our founder built a delivery insights platform on IBM Watson with about 300 data scientists, serving about 135 enterprise customers in Europe and North America, and contributed to four IBM patents.",
+    "executiveSummary": "In a previous role at a global tech giant ($67B+ revenue, 264k+ employees), our founder built a delivery insights platform on an enterprise AI platform with about 300 data scientists, serving about 135 enterprise customers in Europe and North America, and contributed to four patents.",
     "technologies": [
-     "IBM Watson",
+     "Enterprise AI platform",
      "Data Science",
      "AIOps"
     ],
@@ -1918,7 +1918,7 @@
     },
     "solution": {
      "title": "What was built",
-     "body": "A delivery insights platform on IBM Watson, built with about 300 data scientists."
+     "body": "A delivery insights platform on an enterprise AI platform, built with about 300 data scientists."
     },
     "processResults": [
      {
@@ -2228,15 +2228,15 @@
     "serviceLine": "process-excellence",
     "industry": "Logistics",
     "region": "[CONTENT NEEDED: region]",
-    "deliveredVia": "Tira Consulting",
+    "deliveredVia": "Our consulting partner",
     "status": "Delivered",
     "duration": "9 months",
     "engagement": "Improvement programme",
-    "team": "Principal working with the Tira Consulting team",
+    "team": "Principal working with our consulting partner's team",
     "result": "Delivered",
     "roi": null,
     "summaryChallenge": "Shared service processes supporting global operations varied in cycle time and quality between teams",
-    "executiveSummary": "Shared service process improvement for a global container shipping line, delivered with Tira Consulting.",
+    "executiveSummary": "Shared service process improvement for a global container shipping line, delivered with our consulting partner.",
     "technologies": [
      "Lean Six Sigma",
      "Shared Services"
@@ -2288,11 +2288,11 @@
     "serviceLine": "process-excellence",
     "industry": "Banking and fintech",
     "region": "Europe and India",
-    "deliveredVia": "Tira Consulting",
+    "deliveredVia": "Our consulting partner",
     "status": "Delivered",
     "duration": "12 months",
     "engagement": "Transformation programme",
-    "team": "Principal working with the Tira Consulting team",
+    "team": "Principal working with our consulting partner's team",
     "result": "Delivered",
     "roi": null,
     "summaryChallenge": "Front, middle and back office had grown through manual workarounds and hand-offs, slowing cycle times",
@@ -2344,11 +2344,11 @@
     "serviceLine": "process-excellence",
     "industry": "Manufacturing",
     "region": "Western India",
-    "deliveredVia": "Tira Consulting",
+    "deliveredVia": "Our consulting partner",
     "status": "Delivered",
     "duration": "6 months",
     "engagement": "Consulting assignment",
-    "team": "Principal working with the Tira Consulting team",
+    "team": "Principal working with our consulting partner's team",
     "result": "Delivered",
     "roi": null,
     "summaryChallenge": "High inventory, slow changeovers and working capital tied up",
@@ -3392,7 +3392,7 @@
     "caseStudies": [
      "ai-ops-discovery-data-centre",
      "sre-ai-ops-programmes",
-     "delivery-insights-platform-ibm-watson",
+     "delivery-insights-platform-global-tech-giant",
      "cio-ehs-carbon-credit-platforms"
     ]
    },
