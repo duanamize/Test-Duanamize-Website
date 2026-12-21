@@ -69,6 +69,14 @@ export function serviceLineName(slug: string) {
   return services.find((s) => s.slug === slug)?.navTitle ?? slug;
 }
 
+/** URL fragment for a heading or card, e.g. "Discovery sprint" -> "discovery-sprint". */
+export function slugify(s: string) {
+  return s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
+
 /** True when a value is an unfilled content gap. */
 export function isGap(v: unknown): v is string {
   return typeof v === "string" && v.startsWith("[CONTENT NEEDED");

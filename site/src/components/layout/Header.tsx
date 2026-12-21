@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
+import SearchDialog from "@/features/search/SearchDialog";
 
 type NavService = { slug: string; title: string; short: string };
 
@@ -165,10 +166,13 @@ export default function Header({
           </ul>
         </nav>
 
+        <div className="ml-auto flex-none xl:ml-0">
+          <SearchDialog />
+        </div>
         <Link
           href={cta.href}
           data-track="cta_header"
-          className="btn-motion ml-auto inline-flex min-h-11 flex-none items-center whitespace-nowrap rounded-full bg-action px-4 text-sm font-semibold text-white hover:bg-navy sm:px-5 sm:text-base xl:ml-2"
+          className="btn-motion ml-1 inline-flex min-h-11 flex-none items-center whitespace-nowrap rounded-full bg-action px-4 text-sm font-semibold text-white hover:bg-navy sm:px-5 sm:text-base xl:ml-2"
         >
           <span className="sm:hidden">Book a call</span>
           <span className="hidden sm:inline">{cta.label}</span>

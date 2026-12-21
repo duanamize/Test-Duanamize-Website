@@ -1,15 +1,10 @@
 import type { Metadata } from "next";
 import { CirclePlus, Handshake } from "lucide-react";
-import { content, OG } from "@/lib/content";
+import { content, OG, slugify } from "@/lib/content";
 import { CtaBand, PageHero } from "@/components/sections/blocks";
 import { ButtonLink, IconList, Tags } from "@/components/ui";
 
 const { engagement, caseStudies } = content;
-const slugify = (s: string) =>
-  s
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
 
 export const metadata: Metadata = {
   title: "Engagement Models",
