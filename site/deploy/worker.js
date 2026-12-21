@@ -20,7 +20,7 @@ function redirect(url, path) {
   return Response.redirect(new URL(path, url).toString(), 301);
 }
 
-export default {
+const worker = {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/$/, "");
@@ -31,3 +31,5 @@ export default {
     return env.ASSETS.fetch(request);
   },
 };
+
+export default worker;

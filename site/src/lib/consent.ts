@@ -19,6 +19,18 @@ export function writeConsent(c: Omit<Consent, "ts">) {
   window.dispatchEvent(new CustomEvent(EVT, { detail: value }));
 }
 
+/** useSyncExternalStore subscription: fires on saves in this tab and in other tabs. */
+export function subscribeConsent(cb: () => void) {
+  window.addEventListener(EVT, cb);
+  window.addEventListener("storage", cb);
+  return () => { window.removeEventListener(EVT, cb); window.removeEventListener("storage", cb); };
+}
+
+/** useSyncExternalStore snapshot: the stored consent string, or null when none is saved. */
+export function consentSnapshot(): string | null {
+  try { return window.localStorage.getItem(KEY); } catch { return null; }
+}
+
 export function onConsentChange(cb: (c: Consent) => void) {
   const h = (e: Event) => cb((e as CustomEvent<Consent>).detail);
   window.addEventListener(EVT, h);

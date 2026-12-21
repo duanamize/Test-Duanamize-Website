@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Building2, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { content, isGap } from "@/lib/content";
 import { ContentNeeded } from "./ui";
 import CookieSettingsLink from "./CookieSettingsLink";

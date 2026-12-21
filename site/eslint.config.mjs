@@ -12,7 +12,13 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    ".wrangler/**",
   ]),
+  {
+    // Static export with `images.unoptimized`: next/image adds no optimisation here.
+    // Responsive images come from <Picture> (WebP srcset + JPEG fallback) in components/ui.tsx.
+    rules: { "@next/next/no-img-element": "off" },
+  },
 ]);
 
 export default eslintConfig;

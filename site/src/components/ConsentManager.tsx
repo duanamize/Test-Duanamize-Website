@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { Consent, onConsentChange, readConsent, track, writeConsent } from "@/lib/consent";
+import { Consent, consentSnapshot, onConsentChange, readConsent, subscribeConsent, track, writeConsent } from "@/lib/consent";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA4_ID || "";
 
@@ -31,16 +31,20 @@ function apply(c: Consent | null) {
 }
 
 export default function ConsentManager() {
-  const [open, setOpen] = useState(false);
+  // undefined while prerendering, null when the visitor has not chosen yet
+  const stored = useSyncExternalStore(subscribeConsent, consentSnapshot, () => undefined);
+  const [reopened, setReopened] = useState(false);
+  // Hides the banner for this page view even when storage is blocked and nothing was saved
+  const [dismissed, setDismissed] = useState(false);
   const [custom, setCustom] = useState(false);
   const [analytics, setAnalytics] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
+  const open = reopened || (stored === null && !dismissed);
 
   useEffect(() => {
-    const c = readConsent();
-    if (c) { apply(c); setAnalytics(c.analytics); } else setOpen(true);
+    apply(readConsent());
     const off = onConsentChange(apply);
-    const reopen = () => { const cur = readConsent(); setAnalytics(cur?.analytics ?? false); setCustom(true); setOpen(true); };
+    const reopen = () => { const cur = readConsent(); setAnalytics(cur?.analytics ?? false); setCustom(true); setReopened(true); };
     window.addEventListener("dgs-consent-open", reopen);
     // Delegated conversion tracking for any element with data-track
     const onClick = (e: MouseEvent) => {
@@ -54,7 +58,7 @@ export default function ConsentManager() {
   useEffect(() => { if (open) dialogRef.current?.focus(); }, [open]);
 
   if (!open) return null;
-  const save = (a: boolean) => { writeConsent({ analytics: a }); setOpen(false); setCustom(false); };
+  const save = (a: boolean) => { writeConsent({ analytics: a }); setDismissed(true); setReopened(false); setCustom(false); };
 
   return (
     <div

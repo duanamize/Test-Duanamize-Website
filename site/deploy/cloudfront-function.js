@@ -38,6 +38,7 @@ function redirect(location) {
   return { statusCode: 301, statusDescription: "Moved Permanently", headers: { location: { value: location }, "cache-control": { value: "max-age=86400" } } };
 }
 
+// eslint-disable-next-line @typescript-eslint/no-unused-vars -- CloudFront calls handler() by name
 function handler(event) {
   var req = event.request;
   var uri = req.uri;

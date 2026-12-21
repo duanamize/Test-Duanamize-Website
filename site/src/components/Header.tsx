@@ -31,6 +31,13 @@ export default function Header({ services, logo, cta }: { services: NavService[]
   const svcRef = useRef<HTMLLIElement>(null);
   const strip = useRef<HTMLUListElement>(null);
 
+  // Close the services menu when the route changes (state adjusted during render, not in an effect)
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (pathname !== prevPath) {
+    setPrevPath(pathname);
+    setSvcOpen(false);
+  }
+
   // Engagement models sits under Approach, so it highlights Approach
   const isActive = (href: string) => (href === "/" ? pathname === "/" : !!pathname?.startsWith(href) || (href === "/approach/" && !!pathname?.startsWith("/engagement-models")));
 
@@ -42,7 +49,6 @@ export default function Header({ services, logo, cta }: { services: NavService[]
   }, []);
 
   useEffect(() => {
-    setSvcOpen(false);
     // keep the current page's link visible in the scrolling bar
     const active = strip.current?.querySelector<HTMLElement>('[aria-current="page"]');
     if (active && strip.current) {
