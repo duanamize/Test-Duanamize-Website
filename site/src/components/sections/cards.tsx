@@ -22,7 +22,8 @@ export function ServiceCard({ s, headingLevel = "h3" }: { s: Service; headingLev
   );
 }
 
-/** Process results and business results, always in two labelled blocks: side by side when wide, stacked when narrow.
+/** Process and business results in separate labelled blocks (a block is left out when it has no rows):
+ *  side by side when wide, stacked when narrow. `limit` caps process results only.
  *  headingLevel must sit one below the enclosing heading, so the outline never skips a level. */
 export function ResultBlocks({
   c,

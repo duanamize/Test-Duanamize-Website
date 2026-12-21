@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Design tokens: docs/design_tokens_final.json */
+/* Base design tokens from docs/design_tokens_final.json; the tone-* and warning-* tokens were added here */
 @theme {
   --color-navy: #135488;
   --color-brand-blue: #248ecb;
@@ -18,7 +18,8 @@
   --color-success: #1e7b34;
   --color-success-strong: #166329;
 
-  /* Tone palette for icons, list markers and tinted panels. text = accessible ink, solid = dots and bars */
+  /* Tone palette for icons, list markers and tinted panels.
+     text = accessible ink, solid = dots and bars, tint = panel background, ring = outline */
   --color-tone-blue: #1d6fb8;
   --color-tone-blue-ring: #b9d7ef;
   --color-tone-green-ring: #c6e5bf;
@@ -239,7 +240,7 @@
     animation: settle-in 900ms var(--ease-out) 120ms both;
   }
 
-  /* Scroll reveal (classes added by components/Motion.tsx, below the fold only) */
+  /* Scroll reveal (classes added by components/layout/Motion.tsx, below the fold only) */
   html.motion .rv {
     opacity: 0;
     transform: translateY(22px);
