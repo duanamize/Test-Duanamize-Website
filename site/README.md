@@ -1,11 +1,11 @@
 # duanamize.org website
 
-Static marketing site for Duanamize Global Services Private Limited. Next.js 16 (App Router) with static export, Tailwind CSS 4, TypeScript. All page text lives in `content/content.json`.
+Static marketing site for Duanamize Global Services Private Limited. Next.js 16 (App Router) with static export, Tailwind CSS 4 and TypeScript, served by Cloudflare Workers static assets. All page text lives in `content/content.json`.
 
 ## Requirements
 
-- Node.js 20.9 or newer, npm 10 or newer
-- For deployment: an AWS account with S3 and CloudFront, and the AWS CLI configured
+- Node.js 22.18 or newer (24 LTS recommended; the unit tests use Node's built-in TypeScript support), npm 10 or newer
+- For deployment: a Cloudflare account with the `duanamize.org` zone (wrangler is run with `npx`)
 
 ## Set up and run locally
 
@@ -53,7 +53,7 @@ Where things live:
 
 Common edits:
 
-- Booking link: set `site.booking.url` to your Zoho Bookings, Calendly or Microsoft Bookings URL. The "Book Meeting" card then opens it.
+- Booking link: set `site.booking.url` to your booking page URL (for example Cal.com or Calendly). The "Book Meeting" card then opens it.
 - WhatsApp: set `site.whatsapp.enabled` to `true` once +91 99447 19972 is confirmed as a WhatsApp Business number.
 - Registered office and CIN: replace `site.registeredOffice`.
 - Social links: add entries to `site.social`.
@@ -63,51 +63,84 @@ Common edits:
 
 Responsive WebP versions (480 to 1920 px) and a JPEG fallback are generated for every photo. The list is in `content/images.json`. To add a photo, create `public/images/<name>-<width>.webp` for each width and `public/images/<name>.jpg`, then add an entry to `content/images.json`.
 
-## Build
+## Scripts
 
-```bash
-npm run build      # writes the static site to ./out
-npx serve out      # preview the production build locally
+Run these from `site/`.
+
+| Command             | What it does                                                                                                                            |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`       | Development server on http://localhost:3000                                                                                             |
+| `npm run build`     | Static site in `out/`. Also runs `postbuild` (`scripts/fix-export-prefetch.mjs`), so always build through npm.                          |
+| `npm run lint`      | ESLint (must report no errors and no warnings)                                                                                          |
+| `npm run typecheck` | TypeScript, including a type check of `content/content.json` against the content types                                                  |
+| `npm run test:unit` | `node --test`: search matcher, Cloudflare Worker redirects, `_redirects` rules                                                          |
+| `npm run test:e2e`  | Playwright against `out/` served on port 4173. Run `npm run build` first; install browsers once with `npx playwright install chromium`. |
+| `npm run format`    | Prettier (`format:check` only reports)                                                                                                  |
+| `npx serve out`     | Preview the production build                                                                                                            |
+
+GitHub Actions (`.github/workflows/ci.yml`) runs format check, lint, typecheck, unit tests, build and e2e tests on every push and pull request. Keep them all green.
+
+## Deploy to Cloudflare Workers (production)
+
+`wrangler.jsonc` deploys `out/` as Workers static assets. `public/_headers` (security headers, CSP, caching) and `public/_redirects` (retired pages) are copied into `out/` by the build. A small Worker, `deploy/worker.js`, runs only for the old query-string URLs (`/services?service=...`, `/case-study-details?caseStudy=...`), which `_redirects` cannot match.
+
+Every release, from `site/`:
+
+```powershell
+npm ci
+npm run build
+npx wrangler deploy
 ```
 
-## Deploy to AWS (S3 + CloudFront)
+If you deploy with Cloudflare Workers Builds instead, set the build command to `npm run build` (not `next build`, which skips the postbuild step), the root directory to `site`, and the deploy command to `npx wrangler deploy`. Add the environment settings above as build variables.
 
-One-time setup:
+Rules that keep the deploy safe:
 
-1. Create a private S3 bucket (for example `duanamize-org-site`), with Block Public Access on.
-2. Create a CloudFront distribution:
-   - Origin: the S3 bucket with Origin Access Control (OAC). Apply the bucket policy CloudFront offers.
-   - Viewer protocol policy: Redirect HTTP to HTTPS. Compression: on.
-   - Alternate domain names: `duanamize.org` and `www.duanamize.org`, with an ACM certificate in us-east-1.
-   - Default root object: `index.html`.
-3. Create a CloudFront Function (runtime cloudfront-js-2.0) from `deploy/cloudfront-function.js` and attach it to the default behaviour as a viewer-request function. It serves clean URLs and 301-redirects every old URL (`/success-stories`, `/services?service=...`, `/case-study-details?caseStudy=...`) to the new pages.
-4. Create the response headers policy:
-   `aws cloudfront create-response-headers-policy --cli-input-json file://deploy/response-headers-policy.json`
-   and attach it to the default behaviour. It sets HSTS, a Content Security Policy, X-Frame-Options, nosniff, Referrer-Policy and Permissions-Policy.
-5. Custom error responses: map 403 and 404 to `/404.html` with response code 404.
-6. Point DNS (Route 53 or your registrar) for `duanamize.org` and `www` to the distribution.
-7. In Web3Forms, allow the domain `duanamize.org` for the access key.
-
-Every release:
-
-```bash
-BUCKET=duanamize-org-site DISTRIBUTION_ID=E123ABC ./deploy/deploy.sh
-```
-
-The script builds, uploads with long caching for hashed assets and short caching for HTML, and invalidates CloudFront.
-
-AWS Amplify Hosting also works: connect the repository, set the build command to `npm run build`, the output directory to `out`, add the environment settings, and recreate the redirects from `deploy/cloudfront-function.js` as Amplify rewrites and redirects.
+- Never add a real page to `run_worker_first` in `wrangler.jsonc`. `_headers` does not apply to Worker responses, so that page would lose its CSP and HSTS. A unit test enforces this.
+- After changing `_headers`, check a page with `curl -sI https://duanamize.org/about/`.
+- The CSP keeps `'unsafe-inline'` in `script-src`, because the static export inlines its page data scripts.
+- HSTS is sent with `includeSubDomains; preload`. Every subdomain of `duanamize.org` must serve HTTPS before you submit the domain to the preload list.
+- In Web3Forms, allow the domain `duanamize.org` for the access key.
 
 After going live, submit `https://duanamize.org/sitemap.xml` in Google Search Console.
+
+## Alternative: AWS S3 + CloudFront
+
+`deploy/` also holds a CloudFront setup. Keep it in step with the Cloudflare files if you might switch: `deploy/cloudfront-function.js` mirrors `_redirects` and `worker.js` (a unit test checks this), and `deploy/response-headers-policy.json` mirrors `_headers`.
+
+1. Create a private S3 bucket with Block Public Access on, and a CloudFront distribution with Origin Access Control, HTTPS redirect, compression, the `duanamize.org` and `www` aliases (ACM certificate in us-east-1) and default root object `index.html`.
+2. Attach `deploy/cloudfront-function.js` (runtime cloudfront-js-2.0) as a viewer-request function. It serves clean URLs and the redirects.
+3. Create and attach the headers policy: `aws cloudfront create-response-headers-policy --cli-input-json file://deploy/response-headers-policy.json`.
+4. Map 403 and 404 errors to `/404.html` with response code 404, and point DNS at the distribution.
+5. Release with `BUCKET=duanamize-org-site DISTRIBUTION_ID=E123ABC ./deploy/deploy.sh`.
 
 ## Project layout
 
 ```
-content/content.json     all page text
-content/images.json      responsive image list
-src/app/                 one folder per page (Next.js App Router)
-src/components/          shared components (header, footer, tabs, carousel, form, consent)
-src/lib/                 content loader, consent and analytics helpers
-public/images/           logo, photos, share image
-deploy/                  CloudFront function, security headers, deploy script
+content/content.json            all page text (type-checked by npm run typecheck)
+content/images.json             responsive image list
+src/app/                        one folder per page (Next.js App Router), plus sitemap, robots and search-index.json
+src/components/layout/          header, footer, scroll buttons, scroll-reveal motion
+src/components/ui/              buttons, tags, tabs, carousel, icons, <Picture>
+src/components/sections/        page sections and cards shared between pages
+src/features/consent/           cookie banner, consent storage, analytics loader
+src/features/contact/           enquiry form (Web3Forms) and contact routes
+src/features/case-studies/      case-study filter and story tab panels
+src/features/search/            site search: index builder, matcher, dialog
+src/lib/content.ts              typed access to content.json
+public/_headers, _redirects     Cloudflare security headers and redirects
+public/images/                  logo, photos, hero video, share image
+deploy/worker.js                Cloudflare Worker for old query-string URLs
+deploy/ (other files)           CloudFront alternative
+scripts/                        build helpers (prefetch fix, image generation)
+tests/e2e/                      Playwright tests
+wrangler.jsonc                  Cloudflare Workers config
 ```
+
+## Conventions
+
+- Text belongs in `content/content.json`, not in components.
+- Colours come from the design tokens in `src/app/globals.css` (`@theme`). Do not add hex values in class names.
+- Feature code lives in `src/features/<feature>/`; shared building blocks in `src/components/`. Import with the `@/` alias.
+- Every interactive element must work with the keyboard and expose its state with ARIA. Add or update a Playwright test when behaviour changes.
+- This Next.js version differs from older ones: read `node_modules/next/dist/docs/` before using a Next.js API (see `AGENTS.md`).
