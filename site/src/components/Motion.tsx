@@ -10,7 +10,8 @@ import { useEffect } from "react";
  * Without JavaScript, or with reduced motion, everything is shown as is.
  */
 const BLOCKS = "main section .container-site > *, main article.container-site > *";
-const ITEMS = "main ul.grid > li, main ol.grid > li, main dl.grid > div, main ol.space-y-6 > li, main ol.space-y-10 > li";
+const ITEMS =
+  "main ul.grid > li, main ol.grid > li, main dl.grid > div, main ol.space-y-6 > li, main ol.space-y-10 > li";
 
 export default function Motion() {
   const pathname = usePathname();
@@ -26,13 +27,16 @@ export default function Motion() {
     }
     root.classList.add("motion");
     // Illustrated scenes play their animation once, when they first come into view
-    const sceneIo = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (!e.isIntersecting) continue;
-        e.target.setAttribute("data-inview", "");
-        sceneIo.unobserve(e.target);
-      }
-    }, { threshold: 0.3 });
+    const sceneIo = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          e.target.setAttribute("data-inview", "");
+          sceneIo.unobserve(e.target);
+        }
+      },
+      { threshold: 0.3 },
+    );
     scenes.forEach((el) => sceneIo.observe(el));
 
     // What is on screen already has its entrance (CSS hero animation on load, page transition on navigation),
@@ -43,18 +47,21 @@ export default function Motion() {
       el.classList.remove("rv", "rv-in");
       el.style.removeProperty("--rv-delay");
     };
-    const io = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (!e.isIntersecting) continue;
-        const el = e.target as HTMLElement;
-        io.unobserve(el);
-        el.classList.add("rv-in");
-        // Hand control back to the element's own transitions (card hover etc.) once revealed
-        el.addEventListener("transitionend", () => done(el), { once: true });
-        setTimeout(() => done(el), 1400);
-        if (el.dataset.countup !== undefined) countUp(el);
-      }
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const el = e.target as HTMLElement;
+          io.unobserve(el);
+          el.classList.add("rv-in");
+          // Hand control back to the element's own transitions (card hover etc.) once revealed
+          el.addEventListener("transitionend", () => done(el), { once: true });
+          setTimeout(() => done(el), 1400);
+          if (el.dataset.countup !== undefined) countUp(el);
+        }
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+    );
 
     const seen = new Set<Element>();
     document.querySelectorAll<HTMLElement>(BLOCKS).forEach((el) => {
@@ -75,7 +82,10 @@ export default function Motion() {
       if (!seen.has(el)) io.observe(el);
     });
 
-    return () => { io.disconnect(); sceneIo.disconnect(); };
+    return () => {
+      io.disconnect();
+      sceneIo.disconnect();
+    };
   }, [pathname]);
 
   return null;
@@ -92,7 +102,10 @@ function countUp(el: HTMLElement) {
   const decimals = raw.includes(".") ? raw.split(".")[1].length : 0;
   const pre = final.slice(0, m.index);
   const post = final.slice(m.index + raw.length);
-  const fmt = (n: number) => (raw.includes(",") ? n.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) : n.toFixed(decimals));
+  const fmt = (n: number) =>
+    raw.includes(",")
+      ? n.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })
+      : n.toFixed(decimals);
   el.setAttribute("aria-label", final);
   const start = performance.now();
   const dur = 1300;
@@ -101,7 +114,10 @@ function countUp(el: HTMLElement) {
     const eased = 1 - Math.pow(1 - p, 3);
     el.textContent = pre + fmt(target * eased) + post;
     if (p < 1) requestAnimationFrame(tick);
-    else { el.textContent = final; el.removeAttribute("aria-label"); }
+    else {
+      el.textContent = final;
+      el.removeAttribute("aria-label");
+    }
   };
   requestAnimationFrame(tick);
 }

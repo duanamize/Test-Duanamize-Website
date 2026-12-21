@@ -15,7 +15,11 @@ export function readConsent(): Consent | null {
 
 export function writeConsent(c: Omit<Consent, "ts">) {
   const value: Consent = { ...c, ts: Date.now() };
-  try { window.localStorage.setItem(KEY, JSON.stringify(value)); } catch { /* storage blocked: consent lasts this page view */ }
+  try {
+    window.localStorage.setItem(KEY, JSON.stringify(value));
+  } catch {
+    /* storage blocked: consent lasts this page view */
+  }
   window.dispatchEvent(new CustomEvent(EVT, { detail: value }));
 }
 
@@ -23,12 +27,19 @@ export function writeConsent(c: Omit<Consent, "ts">) {
 export function subscribeConsent(cb: () => void) {
   window.addEventListener(EVT, cb);
   window.addEventListener("storage", cb);
-  return () => { window.removeEventListener(EVT, cb); window.removeEventListener("storage", cb); };
+  return () => {
+    window.removeEventListener(EVT, cb);
+    window.removeEventListener("storage", cb);
+  };
 }
 
 /** useSyncExternalStore snapshot: the stored consent string, or null when none is saved. */
 export function consentSnapshot(): string | null {
-  try { return window.localStorage.getItem(KEY); } catch { return null; }
+  try {
+    return window.localStorage.getItem(KEY);
+  } catch {
+    return null;
+  }
 }
 
 export function onConsentChange(cb: (c: Consent) => void) {

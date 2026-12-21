@@ -7,15 +7,24 @@ async function fillValid(page: Page) {
   await page.getByRole("textbox", { name: "Full name" }).fill("Test Person");
   await page.getByRole("textbox", { name: "Work email" }).fill("test@example.com");
   await page.getByRole("textbox", { name: "Company" }).fill("QA Co");
-  await page.getByRole("group", { name: /Service line/ }).getByRole("radio").first().check();
-  await page.getByRole("textbox", { name: "Message" }).fill("Automated test enquiry, please ignore. Long enough description.");
+  await page
+    .getByRole("group", { name: /Service line/ })
+    .getByRole("radio")
+    .first()
+    .check();
+  await page
+    .getByRole("textbox", { name: "Message" })
+    .fill("Automated test enquiry, please ignore. Long enough description.");
   await page.getByRole("checkbox", { name: /I agree that Duanamize may contact me/ }).check();
 }
 
 test.describe("contact form", () => {
   test("shows inline errors, focuses the first field and sends nothing", async ({ quietPage: page }) => {
     let posts = 0;
-    await page.route(WEB3FORMS, (r) => { posts++; return r.fulfill({ json: { success: true } }); });
+    await page.route(WEB3FORMS, (r) => {
+      posts++;
+      return r.fulfill({ json: { success: true } });
+    });
     await page.goto("/contact/");
     await page.getByRole("button", { name: "Send" }).click();
 
@@ -28,7 +37,10 @@ test.describe("contact form", () => {
 
   test("posts a valid enquiry and confirms it @mobile", async ({ quietPage: page }) => {
     let body = "";
-    await page.route(WEB3FORMS, (r) => { body = r.request().postData() ?? ""; return r.fulfill({ json: { success: true } }); });
+    await page.route(WEB3FORMS, (r) => {
+      body = r.request().postData() ?? "";
+      return r.fulfill({ json: { success: true } });
+    });
     await page.goto("/contact/");
     await fillValid(page);
     await page.getByRole("button", { name: "Send" }).click();
@@ -50,10 +62,15 @@ test.describe("contact form", () => {
 
   test("silently drops a bot that fills the honeypot", async ({ quietPage: page }) => {
     let posts = 0;
-    await page.route(WEB3FORMS, (r) => { posts++; return r.fulfill({ json: { success: true } }); });
+    await page.route(WEB3FORMS, (r) => {
+      posts++;
+      return r.fulfill({ json: { success: true } });
+    });
     await page.goto("/contact/");
     await fillValid(page);
-    await page.locator('input[name="botcheck"]').evaluate((el: HTMLInputElement) => { el.checked = true; });
+    await page.locator('input[name="botcheck"]').evaluate((el: HTMLInputElement) => {
+      el.checked = true;
+    });
     await page.getByRole("button", { name: "Send" }).click();
     await expect(page.getByRole("status")).toBeVisible();
     expect(posts).toBe(0);

@@ -23,12 +23,12 @@ Open http://localhost:3000. Do not enter the README headings or requirement desc
 
 ## Environment settings (`.env.local`)
 
-| Setting | Required | What it does |
-|---|---|---|
-| `NEXT_PUBLIC_WEB3FORMS_KEY` | Yes | Web3Forms access key. Enquiries from the contact form are emailed to the mailbox registered with this key. It is a public client key by design. |
-| `NEXT_PUBLIC_GA4_ID` | No | Google Analytics 4 measurement ID (`G-...`). Loads only after the visitor accepts analytics cookies. Sends `generate_lead`, `email_click`, `phone_click`, `booking_click`, `whatsapp_click` and CTA click events. |
-| `NEXT_PUBLIC_CRM_WEBHOOK_URL` | No | Webhook (for example Zoho Flow or a HubSpot workflow) that also receives every enquiry as JSON. Failures never block the visitor. |
-| `NEXT_PUBLIC_SHOW_GAPS` | No | `true` shows `[CONTENT NEEDED]` markers. Use for preview builds only. |
+| Setting                       | Required | What it does                                                                                                                                                                                                      |
+| ----------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `NEXT_PUBLIC_WEB3FORMS_KEY`   | Yes      | Web3Forms access key. Enquiries from the contact form are emailed to the mailbox registered with this key. It is a public client key by design.                                                                   |
+| `NEXT_PUBLIC_GA4_ID`          | No       | Google Analytics 4 measurement ID (`G-...`). Loads only after the visitor accepts analytics cookies. Sends `generate_lead`, `email_click`, `phone_click`, `booking_click`, `whatsapp_click` and CTA click events. |
+| `NEXT_PUBLIC_CRM_WEBHOOK_URL` | No       | Webhook (for example Zoho Flow or a HubSpot workflow) that also receives every enquiry as JSON. Failures never block the visitor.                                                                                 |
+| `NEXT_PUBLIC_SHOW_GAPS`       | No       | `true` shows `[CONTENT NEEDED]` markers. Use for preview builds only.                                                                                                                                             |
 
 ## Editing content
 
@@ -38,19 +38,19 @@ Open http://localhost:3000. Do not enter the README headings or requirement desc
 
 Where things live:
 
-| Section of the site | Key in content.json |
-|---|---|
-| Company details, phone, email, booking link, WhatsApp switch | `site` |
-| Home page | `home` |
-| The three service pages | `services` (one entry per service; `slug` is the URL) |
-| Services hub heading and programmes table | `servicesHub` |
-| Approach page | `approach` |
-| Engagement models and pricing | `engagement` |
-| Success stories and case-study pages | `caseStudies` (`published: false` keeps a draft off the site; `roi` stays `null` until approved) |
-| Industries page | `industries` |
-| About page and leadership | `about` |
-| Contact page and form wording | `contact` |
-| Privacy policy and terms | `legal` |
+| Section of the site                                          | Key in content.json                                                                              |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| Company details, phone, email, booking link, WhatsApp switch | `site`                                                                                           |
+| Home page                                                    | `home`                                                                                           |
+| The three service pages                                      | `services` (one entry per service; `slug` is the URL)                                            |
+| Services hub heading and programmes table                    | `servicesHub`                                                                                    |
+| Approach page                                                | `approach`                                                                                       |
+| Engagement models and pricing                                | `engagement`                                                                                     |
+| Success stories and case-study pages                         | `caseStudies` (`published: false` keeps a draft off the site; `roi` stays `null` until approved) |
+| Industries page                                              | `industries`                                                                                     |
+| About page and leadership                                    | `about`                                                                                          |
+| Contact page and form wording                                | `contact`                                                                                        |
+| Privacy policy and terms                                     | `legal`                                                                                          |
 
 Common edits:
 

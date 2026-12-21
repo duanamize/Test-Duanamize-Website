@@ -16,18 +16,29 @@ export const metadata: Metadata = {
 export default function ApproachPage() {
   return (
     <>
-      <PageHero eyebrow="Our process" title={approach.title} lead={approach.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Approach" }]}>
-        <ButtonLink href={approach.backbone.cta.href} variant="secondary">{approach.backbone.cta.label}</ButtonLink>
+      <PageHero
+        eyebrow="Our process"
+        title={approach.title}
+        lead={approach.lead}
+        crumbs={[{ label: "Home", href: "/" }, { label: "Approach" }]}
+      >
+        <ButtonLink href={approach.backbone.cta.href} variant="secondary">
+          {approach.backbone.cta.label}
+        </ButtonLink>
       </PageHero>
 
       <section aria-labelledby="phases-title" className="section-y">
         <div className="container-site">
-          <h2 id="phases-title" className="sr-only">The four phases</h2>
+          <h2 id="phases-title" className="sr-only">
+            The four phases
+          </h2>
           <ol className="relative space-y-10 lg:space-y-0">
             {approach.phases.map((p, i) => (
               <li key={p.step} className="grid gap-6 lg:grid-cols-[14rem_1fr] lg:gap-10 lg:pb-14">
                 <div className="flex items-start gap-4 lg:block">
-                  <span className="flex h-14 w-14 flex-none items-center justify-center rounded-full bg-navy font-display text-xl font-bold text-white">{p.step}</span>
+                  <span className="flex h-14 w-14 flex-none items-center justify-center rounded-full bg-navy font-display text-xl font-bold text-white">
+                    {p.step}
+                  </span>
                   <div className="lg:mt-4">
                     <p className="eyebrow">Step {p.step}</p>
                     <p className="font-semibold text-ink">{p.duration}</p>
@@ -70,15 +81,24 @@ export default function ApproachPage() {
 
       <section aria-labelledby="backbone-title" className="section-y">
         <div className="container-site grid items-center gap-8 lg:grid-cols-[1fr_1.4fr]">
-          <h2 id="backbone-title" className="text-h2">{approach.backbone.title}</h2>
+          <h2 id="backbone-title" className="text-h2">
+            {approach.backbone.title}
+          </h2>
           <div>
             <p className="text-lead">{approach.backbone.body}</p>
-            <ButtonLink href={approach.backbone.cta.href} className="mt-6">{approach.backbone.cta.label}</ButtonLink>
+            <ButtonLink href={approach.backbone.cta.href} className="mt-6">
+              {approach.backbone.cta.label}
+            </ButtonLink>
           </div>
         </div>
       </section>
 
-      <CtaBand title={caseStudies.closing.title} body={caseStudies.closing.body} primary={{ label: "Book a discovery conversation", href: "/contact/" }} secondary={{ label: "See engagement models", href: "/engagement-models/" }} />
+      <CtaBand
+        title={caseStudies.closing.title}
+        body={caseStudies.closing.body}
+        primary={{ label: "Book a discovery conversation", href: "/contact/" }}
+        secondary={{ label: "See engagement models", href: "/engagement-models/" }}
+      />
     </>
   );
 }

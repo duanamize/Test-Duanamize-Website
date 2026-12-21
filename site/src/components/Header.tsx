@@ -16,13 +16,17 @@ const LINKS = [
 ];
 
 /** Links in the horizontal scrolling bar used below desktop width (no hamburger menu). */
-const STRIP = [
-  { label: "Home", href: "/" },
-  { label: "Services", href: "/services/" },
-  ...LINKS,
-];
+const STRIP = [{ label: "Home", href: "/" }, { label: "Services", href: "/services/" }, ...LINKS];
 
-export default function Header({ services, logo, cta }: { services: NavService[]; logo: { src: string; alt: string }; cta: { label: string; href: string } }) {
+export default function Header({
+  services,
+  logo,
+  cta,
+}: {
+  services: NavService[];
+  logo: { src: string; alt: string };
+  cta: { label: string; href: string };
+}) {
   const [svcOpen, setSvcOpen] = useState(false);
   const [edges, setEdges] = useState({ left: false, right: false });
   const [scrolled, setScrolled] = useState(false);
@@ -39,7 +43,10 @@ export default function Header({ services, logo, cta }: { services: NavService[]
   }
 
   // Engagement models sits under Approach, so it highlights Approach
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : !!pathname?.startsWith(href) || (href === "/approach/" && !!pathname?.startsWith("/engagement-models")));
+  const isActive = (href: string) =>
+    href === "/"
+      ? pathname === "/"
+      : !!pathname?.startsWith(href) || (href === "/approach/" && !!pathname?.startsWith("/engagement-models"));
 
   // Show the left/right scroll hints only when there is more to scroll
   const updateEdges = useCallback(() => {
@@ -59,8 +66,12 @@ export default function Header({ services, logo, cta }: { services: NavService[]
   }, [pathname, updateEdges]);
 
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setSvcOpen(false); };
-    const onClick = (e: MouseEvent) => { if (svcRef.current && !svcRef.current.contains(e.target as Node)) setSvcOpen(false); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSvcOpen(false);
+    };
+    const onClick = (e: MouseEvent) => {
+      if (svcRef.current && !svcRef.current.contains(e.target as Node)) setSvcOpen(false);
+    };
     document.addEventListener("keydown", onKey);
     document.addEventListener("click", onClick);
     window.addEventListener("resize", updateEdges);
@@ -68,14 +79,25 @@ export default function Header({ services, logo, cta }: { services: NavService[]
     const onScroll = () => setScrolled(window.scrollY > 8);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => { document.removeEventListener("keydown", onKey); document.removeEventListener("click", onClick); window.removeEventListener("resize", updateEdges); window.removeEventListener("scroll", onScroll); };
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("click", onClick);
+      window.removeEventListener("resize", updateEdges);
+      window.removeEventListener("scroll", onScroll);
+    };
   }, [updateEdges]);
 
-  const nudge = (dir: 1 | -1) => strip.current?.scrollBy({ left: dir * strip.current.clientWidth * 0.6, behavior: "smooth" });
+  const nudge = (dir: 1 | -1) =>
+    strip.current?.scrollBy({ left: dir * strip.current.clientWidth * 0.6, behavior: "smooth" });
 
   return (
-    <header className={`sticky top-0 z-50 border-b bg-white/95 backdrop-blur transition-[box-shadow,border-color] duration-300 supports-[backdrop-filter]:bg-white/85 ${scrolled ? "border-transparent shadow-[0_6px_24px_rgb(15_42_68/0.10)]" : "border-line"}`}>
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
+    <header
+      className={`sticky top-0 z-50 border-b bg-white/95 backdrop-blur transition-[box-shadow,border-color] duration-300 supports-[backdrop-filter]:bg-white/85 ${scrolled ? "border-transparent shadow-[0_6px_24px_rgb(15_42_68/0.10)]" : "border-line"}`}
+    >
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
+      >
         Skip to content
       </a>
       <div className="container-site flex h-16 items-center gap-4 xl:h-[4.5rem] xl:gap-6">
@@ -97,7 +119,8 @@ export default function Header({ services, logo, cta }: { services: NavService[]
                 onClick={() => setSvcOpen((v) => !v)}
                 className={`flex min-h-11 items-center gap-1 rounded-full px-2.5 text-[0.95rem] font-medium transition-colors duration-150 hover:bg-blue-tint 2xl:px-3 2xl:text-base ${isActive("/services") ? "text-action" : "text-ink"}`}
               >
-                Services <ChevronDown aria-hidden className={`h-4 w-4 transition-transform ${svcOpen ? "rotate-180" : ""}`} />
+                Services{" "}
+                <ChevronDown aria-hidden className={`h-4 w-4 transition-transform ${svcOpen ? "rotate-180" : ""}`} />
               </button>
               <div
                 id={panelId}
@@ -108,14 +131,20 @@ export default function Header({ services, logo, cta }: { services: NavService[]
                 <ul className="grid gap-1">
                   {services.map((s) => (
                     <li key={s.slug}>
-                      <Link href={`/services/${s.slug}/`} className="block rounded-xl p-3 transition-colors duration-150 hover:bg-blue-tint">
+                      <Link
+                        href={`/services/${s.slug}/`}
+                        className="block rounded-xl p-3 transition-colors duration-150 hover:bg-blue-tint"
+                      >
                         <span className="block font-semibold text-ink">{s.title}</span>
                         <span className="mt-0.5 block text-sm text-muted">{s.short}</span>
                       </Link>
                     </li>
                   ))}
                   <li className="mt-2 border-t border-line pt-3">
-                    <Link href="/services/" className="inline-flex min-h-11 items-center gap-1 px-3 font-semibold text-action hover:underline">
+                    <Link
+                      href="/services/"
+                      className="inline-flex min-h-11 items-center gap-1 px-3 font-semibold text-action hover:underline"
+                    >
                       All services <ChevronRight aria-hidden className="h-4 w-4" />
                     </Link>
                   </li>
@@ -136,7 +165,11 @@ export default function Header({ services, logo, cta }: { services: NavService[]
           </ul>
         </nav>
 
-        <Link href={cta.href} data-track="cta_header" className="btn-motion ml-auto inline-flex min-h-11 flex-none items-center whitespace-nowrap rounded-full bg-action px-4 text-sm font-semibold text-white hover:bg-navy sm:px-5 sm:text-base xl:ml-2">
+        <Link
+          href={cta.href}
+          data-track="cta_header"
+          className="btn-motion ml-auto inline-flex min-h-11 flex-none items-center whitespace-nowrap rounded-full bg-action px-4 text-sm font-semibold text-white hover:bg-navy sm:px-5 sm:text-base xl:ml-2"
+        >
           <span className="sm:hidden">Book a call</span>
           <span className="hidden sm:inline">{cta.label}</span>
         </Link>
@@ -167,15 +200,33 @@ export default function Header({ services, logo, cta }: { services: NavService[]
           </ul>
         </nav>
         {/* scroll hints: fade plus a small arrow at each edge that still has links */}
-        <div aria-hidden className={`pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-white to-transparent transition-opacity ${edges.left ? "opacity-100" : "opacity-0"}`} />
-        <div aria-hidden className={`pointer-events-none absolute inset-y-0 right-0 w-14 bg-gradient-to-l from-white via-white/80 to-transparent transition-opacity ${edges.right ? "opacity-100" : "opacity-0"}`} />
+        <div
+          aria-hidden
+          className={`pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-white to-transparent transition-opacity ${edges.left ? "opacity-100" : "opacity-0"}`}
+        />
+        <div
+          aria-hidden
+          className={`pointer-events-none absolute inset-y-0 right-0 w-14 bg-gradient-to-l from-white via-white/80 to-transparent transition-opacity ${edges.right ? "opacity-100" : "opacity-0"}`}
+        />
         {edges.left && (
-          <button type="button" tabIndex={-1} aria-hidden onClick={() => nudge(-1)} className="absolute left-1 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-ink shadow-sm ring-1 ring-line">
+          <button
+            type="button"
+            tabIndex={-1}
+            aria-hidden
+            onClick={() => nudge(-1)}
+            className="absolute left-1 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-ink shadow-sm ring-1 ring-line"
+          >
             <ChevronLeft className="h-4 w-4" />
           </button>
         )}
         {edges.right && (
-          <button type="button" tabIndex={-1} aria-hidden onClick={() => nudge(1)} className="absolute right-1 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-ink shadow-sm ring-1 ring-line">
+          <button
+            type="button"
+            tabIndex={-1}
+            aria-hidden
+            onClick={() => nudge(1)}
+            className="absolute right-1 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-ink shadow-sm ring-1 ring-line"
+          >
             <ChevronRight className="h-4 w-4" />
           </button>
         )}

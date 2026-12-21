@@ -14,9 +14,12 @@ export default function Carousel({ slides, label }: { slides: { id: string; node
     setIndex(n);
     // ignore scroll events from this programmatic scroll so the live counter does not flicker
     if (busy.current) clearTimeout(busy.current);
-    busy.current = setTimeout(() => { busy.current = null; }, 700);
+    busy.current = setTimeout(() => {
+      busy.current = null;
+    }, 700);
     const el = track.current?.children[n] as HTMLElement | undefined;
-    if (el && track.current) track.current.scrollTo({ left: el.offsetLeft - track.current.offsetLeft, behavior: "smooth" });
+    if (el && track.current)
+      track.current.scrollTo({ left: el.offsetLeft - track.current.offsetLeft, behavior: "smooth" });
   };
 
   const onScroll = () => {
@@ -47,13 +50,25 @@ export default function Carousel({ slides, label }: { slides: { id: string; node
         ))}
       </div>
       <div className="mt-4 flex items-center gap-3">
-        <button type="button" onClick={() => go(index - 1)} aria-label="Previous slide" className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-ink text-ink hover:bg-ink hover:text-white">
+        <button
+          type="button"
+          onClick={() => go(index - 1)}
+          aria-label="Previous slide"
+          className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-ink text-ink hover:bg-ink hover:text-white"
+        >
           <ChevronLeft aria-hidden className="h-5 w-5" />
         </button>
-        <button type="button" onClick={() => go(index + 1)} aria-label="Next slide" className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-ink text-ink hover:bg-ink hover:text-white">
+        <button
+          type="button"
+          onClick={() => go(index + 1)}
+          aria-label="Next slide"
+          className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-ink text-ink hover:bg-ink hover:text-white"
+        >
           <ChevronRight aria-hidden className="h-5 w-5" />
         </button>
-        <p className="ml-2 text-sm text-muted" aria-live="polite">{index + 1} / {slides.length}</p>
+        <p className="ml-2 text-sm text-muted" aria-live="polite">
+          {index + 1} / {slides.length}
+        </p>
       </div>
     </section>
   );

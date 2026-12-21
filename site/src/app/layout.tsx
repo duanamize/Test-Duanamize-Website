@@ -11,7 +11,12 @@ import { JsonLd } from "@/components/ui";
 import { content, SITE_URL } from "@/lib/content";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", display: "swap", weight: ["600", "700"] });
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  variable: "--font-montserrat",
+  display: "swap",
+  weight: ["600", "700"],
+});
 
 const { site } = content;
 
@@ -47,8 +52,24 @@ const orgLd = {
   logo: `${SITE_URL}/images/logo.png`,
   email: site.contact.email,
   telephone: site.contact.phone.replace(/\s/g, ""),
-  address: { "@type": "PostalAddress", addressLocality: "Chennai", postalCode: "600073", addressRegion: "Tamil Nadu", addressCountry: "IN", streetAddress: "Sembakkam" },
-  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: site.contact.email, telephone: site.contact.phone.replace(/\s/g, ""), areaServed: "Worldwide", availableLanguage: ["English"] }],
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Chennai",
+    postalCode: "600073",
+    addressRegion: "Tamil Nadu",
+    addressCountry: "IN",
+    streetAddress: "Sembakkam",
+  },
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: site.contact.email,
+      telephone: site.contact.phone.replace(/\s/g, ""),
+      areaServed: "Worldwide",
+      availableLanguage: ["English"],
+    },
+  ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -57,7 +78,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en-IN" suppressHydrationWarning className={`${inter.variable} ${montserrat.variable}`}>
       <head>
         {/* Before first paint: mark that scripted motion is available, so scenes can wait for scroll without a flash */}
-        <script dangerouslySetInnerHTML={{ __html: `try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion")}catch(e){}` }} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion")}catch(e){}`,
+          }}
+        />
       </head>
       <body className="flex min-h-dvh flex-col antialiased">
         <JsonLd data={orgLd} />

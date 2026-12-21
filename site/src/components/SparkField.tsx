@@ -20,7 +20,11 @@ export default function SparkField({ gap = 44, radius = 130 }: { gap?: number; r
     // Hover effect needs a mouse: skip entirely on touch-only devices (keeps phones fast)
     if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
 
-    let w = 0, h = 0, cols = 0, rows = 0, dpr = 1;
+    let w = 0,
+      h = 0,
+      cols = 0,
+      rows = 0,
+      dpr = 1;
     let glow = new Float32Array(0);
     let raf = 0;
     let pointer: { x: number; y: number } | null = null;
@@ -73,11 +77,15 @@ export default function SparkField({ gap = 44, radius = 130 }: { gap?: number; r
     const resize = () => {
       const rect = host.getBoundingClientRect();
       dpr = Math.min(window.devicePixelRatio || 1, 2);
-      w = rect.width; h = rect.height;
-      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-      canvas.style.width = `${w}px`; canvas.style.height = `${h}px`;
+      w = rect.width;
+      h = rect.height;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      canvas.style.width = `${w}px`;
+      canvas.style.height = `${h}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      cols = Math.ceil(w / gap) + 1; rows = Math.ceil(h / gap) + 1;
+      cols = Math.ceil(w / gap) + 1;
+      rows = Math.ceil(h / gap) + 1;
       glow = new Float32Array(cols * rows);
       if (!raf) draw();
     };
@@ -87,7 +95,10 @@ export default function SparkField({ gap = 44, radius = 130 }: { gap?: number; r
       pointer = { x: e.clientX - rect.left, y: e.clientY - rect.top };
       if (!raf) raf = requestAnimationFrame(draw);
     };
-    const onLeave = () => { pointer = null; if (!raf) raf = requestAnimationFrame(draw); };
+    const onLeave = () => {
+      pointer = null;
+      if (!raf) raf = requestAnimationFrame(draw);
+    };
 
     let ro: ResizeObserver | null = null;
     const start = () => {
@@ -100,11 +111,13 @@ export default function SparkField({ gap = 44, radius = 130 }: { gap?: number; r
       }
     };
     // Start after the page is idle so the effect never delays the first paint or input
-    const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback;
+    const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number })
+      .requestIdleCallback;
     const idle = ric ? ric(start, { timeout: 1500 }) : window.setTimeout(start, 600);
     return () => {
       const cic = (window as unknown as { cancelIdleCallback?: (id: number) => void }).cancelIdleCallback;
-      if (ric && cic) cic(idle); else clearTimeout(idle);
+      if (ric && cic) cic(idle);
+      else clearTimeout(idle);
       ro?.disconnect();
       host.removeEventListener("pointermove", onMove);
       host.removeEventListener("pointerleave", onLeave);

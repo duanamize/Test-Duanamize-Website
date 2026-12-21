@@ -9,7 +9,8 @@ const pillarIcons = [Globe2, Layers, Lightbulb, TrendingUp];
 
 export const metadata: Metadata = {
   title: "About Us and Leadership",
-  description: "Duanamize Global Services combines technology with management excellence. Meet our leadership team, Dr. Selvan C and Kalpanadevi Sridharan.",
+  description:
+    "Duanamize Global Services combines technology with management excellence. Meet our leadership team, Dr. Selvan C and Kalpanadevi Sridharan.",
   alternates: { canonical: "/about/" },
   openGraph: { images: OG, url: "/about/" },
 };
@@ -19,17 +20,30 @@ export default function AboutPage() {
     "@context": "https://schema.org",
     "@type": "AboutPage",
     url: `${SITE_URL}/about/`,
-    mainEntity: about.leaders.map((l) => ({ "@type": "Person", name: l.name, jobTitle: l.role, worksFor: { "@type": "Organization", name: content.site.name } })),
+    mainEntity: about.leaders.map((l) => ({
+      "@type": "Person",
+      name: l.name,
+      jobTitle: l.role,
+      worksFor: { "@type": "Organization", name: content.site.name },
+    })),
   };
   return (
     <>
       <JsonLd data={ld} />
-      <PageHero title={about.title} lead={about.lead} image={about.image} imageAlt="Bright open-plan office with city views" crumbs={[{ label: "Home", href: "/" }, { label: "About" }]} />
+      <PageHero
+        title={about.title}
+        lead={about.lead}
+        image={about.image}
+        imageAlt="Bright open-plan office with city views"
+        crumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
+      />
 
       <section aria-labelledby="story-title" className="section-y">
         <div className="container-site">
           <div className="max-w-3xl">
-            <h2 id="story-title" className="text-h2">{about.storyTitle}</h2>
+            <h2 id="story-title" className="text-h2">
+              {about.storyTitle}
+            </h2>
             <p className="text-lead mt-4">{about.story}</p>
           </div>
           <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -52,8 +66,14 @@ export default function AboutPage() {
         <div className="container-site grid gap-12 md:grid-cols-[1fr_1.2fr]">
           <div>
             <p className="eyebrow mb-3">{about.differentTitle}</p>
-            <h2 id="diff-title" className="text-h2">{about.differentSubtitle}</h2>
-            {about.different.map((p) => <p key={p.slice(0, 30)} className="mt-4">{p}</p>)}
+            <h2 id="diff-title" className="text-h2">
+              {about.differentSubtitle}
+            </h2>
+            {about.different.map((p) => (
+              <p key={p.slice(0, 30)} className="mt-4">
+                {p}
+              </p>
+            ))}
           </div>
           <div>
             <h3 className="text-h3">{about.advantageTitle}</h3>
@@ -72,7 +92,9 @@ export default function AboutPage() {
       <section aria-labelledby="team-title" className="section-y">
         <div className="container-site">
           <div className="max-w-3xl">
-            <h2 id="team-title" className="text-h2">{about.teamTitle}</h2>
+            <h2 id="team-title" className="text-h2">
+              {about.teamTitle}
+            </h2>
             <p className="text-lead mt-4">{about.teamIntro}</p>
           </div>
           <ul className="mt-10 grid gap-8 md:grid-cols-2">
@@ -80,10 +102,24 @@ export default function AboutPage() {
               <li key={l.name} className="card flex flex-col p-6 md:p-8">
                 <div className="flex items-center gap-5">
                   {l.photo ? (
-                    <img src={l.photo} alt={`Portrait of ${l.name}`} width={108} height={134} loading="lazy" className="h-24 w-24 flex-none rounded-full object-cover object-top ring-4 ring-blue-tint" />
+                    <img
+                      src={l.photo}
+                      alt={`Portrait of ${l.name}`}
+                      width={108}
+                      height={134}
+                      loading="lazy"
+                      className="h-24 w-24 flex-none rounded-full object-cover object-top ring-4 ring-blue-tint"
+                    />
                   ) : (
-                    <span aria-hidden className="flex h-24 w-24 flex-none items-center justify-center rounded-full bg-navy font-display text-2xl font-bold text-white ring-4 ring-blue-tint">
-                      {l.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
+                    <span
+                      aria-hidden
+                      className="flex h-24 w-24 flex-none items-center justify-center rounded-full bg-navy font-display text-2xl font-bold text-white ring-4 ring-blue-tint"
+                    >
+                      {l.name
+                        .split(" ")
+                        .map((w) => w[0])
+                        .slice(0, 2)
+                        .join("")}
                     </span>
                   )}
                   <div>
@@ -105,14 +141,24 @@ export default function AboutPage() {
                   })}
                 </dl>
                 <h4 className="eyebrow mb-3 mt-6 !text-ink">{l.listTitle}</h4>
-                <IconList items={l.list} icon={/accomplish/i.test(l.listTitle) ? Award : GraduationCap} tone={/accomplish/i.test(l.listTitle) ? "amber" : "blue"} className="text-[0.95rem]" />
+                <IconList
+                  items={l.list}
+                  icon={/accomplish/i.test(l.listTitle) ? Award : GraduationCap}
+                  tone={/accomplish/i.test(l.listTitle) ? "amber" : "blue"}
+                  className="text-[0.95rem]"
+                />
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <CtaBand title={home.closing.title} body={home.closing.body} primary={home.closing.primaryCta} secondary={{ label: "See our approach", href: "/approach/" }} />
+      <CtaBand
+        title={home.closing.title}
+        body={home.closing.body}
+        primary={home.closing.primaryCta}
+        secondary={{ label: "See our approach", href: "/approach/" }}
+      />
     </>
   );
 }

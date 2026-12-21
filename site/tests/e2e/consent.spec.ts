@@ -31,7 +31,9 @@ test.describe("cookie consent", () => {
 
   test("makes no third-party requests before consent", async ({ page, baseURL }) => {
     const external: string[] = [];
-    page.on("request", (r) => { if (!r.url().startsWith(baseURL!) && !r.url().startsWith("data:")) external.push(r.url()); });
+    page.on("request", (r) => {
+      if (!r.url().startsWith(baseURL!) && !r.url().startsWith("data:")) external.push(r.url());
+    });
     await page.goto("/", { waitUntil: "networkidle" });
     expect(external).toEqual([]);
   });

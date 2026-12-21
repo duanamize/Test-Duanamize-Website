@@ -99,4 +99,11 @@ export function imageSet(src: string) {
 export const SITE_URL = data.site.url;
 
 /** Default social share image, added to every page's openGraph block. */
-export const OG = [{ url: "/images/og-image.png", width: 1200, height: 630, alt: "Duanamize Global Services: process-first AI consulting" }];
+export const OG = [
+  {
+    url: "/images/og-image.png",
+    width: 1200,
+    height: 630,
+    alt: "Duanamize Global Services: process-first AI consulting",
+  },
+];

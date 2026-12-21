@@ -7,7 +7,7 @@ var SERVICE_MAP = {
   "industry-40": "/services/process-excellence/",
   "lean-six-sigma": "/services/process-excellence/",
   "technology-consulting": "/services/ai-ops-sre/",
-  "blockchain-web3": "/services/"
+  "blockchain-web3": "/services/",
 };
 var CASE_MAP = {
   "healthcare-ai-transformation": "/case-studies/hospital-excellence-programme/",
@@ -15,7 +15,7 @@ var CASE_MAP = {
   "supply-chain-intelligence-platform": "/case-studies/supply-chain-intelligence-platform/",
   "edtech-learning-transformation": "/case-studies/",
   "gaming-platform-optimization": "/case-studies/",
-  "fintech-blockchain-scale": "/case-studies/"
+  "fintech-blockchain-scale": "/case-studies/",
 };
 // Retired pages (December 2026 restructure): five services became three service lines.
 var RETIRED = {
@@ -25,7 +25,7 @@ var RETIRED = {
   "/services/data-engineering/": "/services/ai-products-transformation/",
   "/services/technology-consulting/": "/services/ai-ops-sre/",
   "/case-studies/healthcare-ai-transformation/": "/case-studies/hospital-excellence-programme/",
-  "/success-stories/": "/case-studies/"
+  "/success-stories/": "/case-studies/",
 };
 var PATH_MAP = {};
 for (var k in RETIRED) {
@@ -35,7 +35,11 @@ for (var k in RETIRED) {
 }
 
 function redirect(location) {
-  return { statusCode: 301, statusDescription: "Moved Permanently", headers: { location: { value: location }, "cache-control": { value: "max-age=86400" } } };
+  return {
+    statusCode: 301,
+    statusDescription: "Moved Permanently",
+    headers: { location: { value: location }, "cache-control": { value: "max-age=86400" } },
+  };
 }
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars -- CloudFront calls handler() by name

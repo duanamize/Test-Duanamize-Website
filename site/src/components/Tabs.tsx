@@ -3,14 +3,35 @@
 import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 
 /** Accessible pill tabs (WAI-ARIA tabs pattern, automatic activation). */
-export default function Tabs({ items, label, variant = "pill" }: { items: { id: string; label: string; panel: ReactNode }[]; label: string; variant?: "pill" | "underline" }) {
+export default function Tabs({
+  items,
+  label,
+  variant = "pill",
+}: {
+  items: { id: string; label: string; panel: ReactNode }[];
+  label: string;
+  variant?: "pill" | "underline";
+}) {
   const [active, setActive] = useState(0);
   const base = useId();
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const onKey = (e: KeyboardEvent, i: number) => {
     const last = items.length - 1;
-    const next = e.key === "ArrowRight" ? (i === last ? 0 : i + 1) : e.key === "ArrowLeft" ? (i === 0 ? last : i - 1) : e.key === "Home" ? 0 : e.key === "End" ? last : -1;
+    const next =
+      e.key === "ArrowRight"
+        ? i === last
+          ? 0
+          : i + 1
+        : e.key === "ArrowLeft"
+          ? i === 0
+            ? last
+            : i - 1
+          : e.key === "Home"
+            ? 0
+            : e.key === "End"
+              ? last
+              : -1;
     if (next < 0) return;
     e.preventDefault();
     setActive(next);
@@ -25,11 +46,17 @@ export default function Tabs({ items, label, variant = "pill" }: { items: { id: 
 
   return (
     <div>
-      <div role="tablist" aria-label={label} className={`-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 [scrollbar-width:thin] sm:flex-wrap sm:overflow-visible ${variant === "underline" ? "border-b border-line" : ""}`}>
+      <div
+        role="tablist"
+        aria-label={label}
+        className={`-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 [scrollbar-width:thin] sm:flex-wrap sm:overflow-visible ${variant === "underline" ? "border-b border-line" : ""}`}
+      >
         {items.map((t, i) => (
           <button
             key={t.id}
-            ref={(el) => { refs.current[i] = el; }}
+            ref={(el) => {
+              refs.current[i] = el;
+            }}
             role="tab"
             type="button"
             id={`${base}-tab-${i}`}
@@ -45,7 +72,15 @@ export default function Tabs({ items, label, variant = "pill" }: { items: { id: 
         ))}
       </div>
       {items.map((t, i) => (
-        <div key={t.id} role="tabpanel" id={`${base}-panel-${i}`} aria-labelledby={`${base}-tab-${i}`} hidden={i !== active} tabIndex={0} className="tab-panel mt-6 focus-visible:outline-offset-4">
+        <div
+          key={t.id}
+          role="tabpanel"
+          id={`${base}-panel-${i}`}
+          aria-labelledby={`${base}-tab-${i}`}
+          hidden={i !== active}
+          tabIndex={0}
+          className="tab-panel mt-6 focus-visible:outline-offset-4"
+        >
           {t.panel}
         </div>
       ))}

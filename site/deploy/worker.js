@@ -26,8 +26,10 @@ const worker = {
     const path = url.pathname.replace(/\/$/, "");
     const service = url.searchParams.get("service");
     // Only redirect /services/ when it carries an old query, or it would loop onto itself
-    if (path === "/services" && (service || url.pathname === "/services")) return redirect(url, SERVICE_MAP[service] ?? "/services/");
-    if (path === "/case-study-details") return redirect(url, CASE_MAP[url.searchParams.get("caseStudy")] ?? "/case-studies/");
+    if (path === "/services" && (service || url.pathname === "/services"))
+      return redirect(url, SERVICE_MAP[service] ?? "/services/");
+    if (path === "/case-study-details")
+      return redirect(url, CASE_MAP[url.searchParams.get("caseStudy")] ?? "/case-studies/");
     return env.ASSETS.fetch(request);
   },
 };

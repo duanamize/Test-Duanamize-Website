@@ -18,7 +18,10 @@ test.describe("navigation and page features", () => {
     await button.click();
     await expect(button).toHaveAttribute("aria-expanded", "true");
 
-    await nav.getByRole("link", { name: /Process Excellence/ }).first().click();
+    await nav
+      .getByRole("link", { name: /Process Excellence/ })
+      .first()
+      .click();
     await page.waitForURL("**/services/process-excellence/");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(button).toHaveAttribute("aria-expanded", "false");
@@ -75,7 +78,9 @@ test.describe("navigation and page features", () => {
 
   test("pages load without console errors @mobile", async ({ quietPage: page }) => {
     const errors: string[] = [];
-    page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+    page.on("console", (m) => {
+      if (m.type() === "error") errors.push(m.text());
+    });
     for (const path of ["/", "/services/", "/case-studies/", "/contact/"]) {
       await page.goto(path, { waitUntil: "networkidle" });
     }

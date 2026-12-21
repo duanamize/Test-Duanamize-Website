@@ -18,7 +18,12 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Get in touch" title={contact.title} lead={contact.lead} crumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]} />
+      <PageHero
+        eyebrow="Get in touch"
+        title={contact.title}
+        lead={contact.lead}
+        crumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
+      />
       <section className="section-y">
         <div className="container-site grid gap-12 lg:grid-cols-[1.25fr_1fr] xl:gap-16">
           <div id="enquiry" className="scroll-mt-28">
@@ -40,7 +45,9 @@ export default function ContactPage() {
               <ol className="mt-5 space-y-4">
                 {contact.nextSteps.map((step, i) => (
                   <li key={step} className="flex gap-4">
-                    <span className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-navy font-display font-bold text-white">{i + 1}</span>
+                    <span className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-navy font-display font-bold text-white">
+                      {i + 1}
+                    </span>
                     <p className="pt-1.5 font-medium text-ink">{step}</p>
                   </li>
                 ))}
@@ -49,7 +56,13 @@ export default function ContactPage() {
             <div>
               <h2 className="text-h3">Other ways to reach us</h2>
               <div className="mt-5">
-                <ContactRoutes routes={contact.routes} email={site.contact.email} phoneHref={site.contact.phoneHref} bookingUrl={site.booking.url} whatsapp={site.whatsapp} />
+                <ContactRoutes
+                  routes={contact.routes}
+                  email={site.contact.email}
+                  phoneHref={site.contact.phoneHref}
+                  bookingUrl={site.booking.url}
+                  whatsapp={site.whatsapp}
+                />
               </div>
               <ContentNeeded text={site.booking.note} />
             </div>
@@ -61,8 +74,20 @@ export default function ContactPage() {
                   <h3 className="font-semibold text-ink">{site.contact.office.country}</h3>
                   <p>{site.contact.office.address}</p>
                   <p className="text-sm text-muted">{site.contact.office.timezone}</p>
-                  <a href={`mailto:${site.contact.email}`} data-track="email_click" className="mt-1 block break-all font-semibold text-action hover:underline">{site.contact.email}</a>
-                  <a href={site.contact.phoneHref} data-track="phone_click" className="inline-flex min-h-10 items-center font-semibold text-action hover:underline">{site.contact.phone}</a>
+                  <a
+                    href={`mailto:${site.contact.email}`}
+                    data-track="email_click"
+                    className="mt-1 block break-all font-semibold text-action hover:underline"
+                  >
+                    {site.contact.email}
+                  </a>
+                  <a
+                    href={site.contact.phoneHref}
+                    data-track="phone_click"
+                    className="inline-flex min-h-10 items-center font-semibold text-action hover:underline"
+                  >
+                    {site.contact.phone}
+                  </a>
                 </div>
               </div>
             </div>

@@ -3,7 +3,12 @@
     "Name": "duanamize-security-headers",
     "Comment": "Security headers for duanamize.org static site",
     "SecurityHeadersConfig": {
-      "StrictTransportSecurity": { "Override": true, "AccessControlMaxAgeSec": 63072000, "IncludeSubdomains": true, "Preload": true },
+      "StrictTransportSecurity": {
+        "Override": true,
+        "AccessControlMaxAgeSec": 63072000,
+        "IncludeSubdomains": true,
+        "Preload": true
+      },
       "ContentTypeOptions": { "Override": true },
       "FrameOptions": { "Override": true, "FrameOption": "DENY" },
       "ReferrerPolicy": { "Override": true, "ReferrerPolicy": "strict-origin-when-cross-origin" },
@@ -15,7 +20,11 @@
     "CustomHeadersConfig": {
       "Quantity": 2,
       "Items": [
-        { "Header": "Permissions-Policy", "Value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()", "Override": true },
+        {
+          "Header": "Permissions-Policy",
+          "Value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "Override": true
+        },
         { "Header": "Cross-Origin-Opener-Policy", "Value": "same-origin", "Override": true }
       ]
     }
