@@ -1,17 +1,19 @@
 {
   // Cloudflare Workers static-assets deploy of the Next.js static export (next build -> out/).
   // An explicit config stops `wrangler deploy` from auto-configuring OpenNext, which does not
-  // support `output: "export"`. "name" must match the Worker name in the Cloudflare dashboard.
+  // support `output: "export"`. "name" must match the Worker name in the Cloudflare dashboard
+  // (this is the production Worker, despite the "test-" prefix).
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "test-duanamize-website",
   "compatibility_date": "2026-12-01",
-  // Only the old query-string URLs run the Worker; everything else is served as static assets.
+  // Only /services and /case-study-details (old query-string URLs) run the Worker; everything else,
+  // including the real /services/ page, is served as static assets with public/_headers applied.
   "main": "deploy/worker.js",
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/services", "/services/", "/case-study-details", "/case-study-details/"]
+    "run_worker_first": ["/services", "/case-study-details", "/case-study-details/"]
   }
 }

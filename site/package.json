@@ -12,7 +12,7 @@
     "test:e2e": "playwright test",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test:unit": "node --test \"src/**/*.test.ts\""
+    "test:unit": "node --test \"src/**/*.test.ts\" \"deploy/*.test.mjs\""
   },
   "dependencies": {
     "lucide-react": "^1.85.0",

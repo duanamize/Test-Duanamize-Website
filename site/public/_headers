@@ -1,5 +1,6 @@
 # Cloudflare Workers static-assets headers. Copied to out/ by `next build`.
-# Mirrors deploy/response-headers-policy.json (the CloudFront alternative): keep the two in step.
+# Security headers mirror deploy/response-headers-policy.json and cache rules mirror deploy/deploy.sh
+# (the CloudFront alternative): keep them in step.
 # 'unsafe-inline' in script-src is required: the Next.js static export inlines its RSC payload scripts.
 /*
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload

@@ -42,6 +42,11 @@ function redirect(location) {
   };
 }
 
+// Own keys only: "constructor" or "__proto__" must not resolve to Object.prototype members
+function own(map, key) {
+  return Object.prototype.hasOwnProperty.call(map, key) ? map[key] : undefined;
+}
+
 // eslint-disable-next-line @typescript-eslint/no-unused-vars -- CloudFront calls handler() by name
 function handler(event) {
   var req = event.request;
@@ -49,10 +54,10 @@ function handler(event) {
   var qs = req.querystring || {};
 
   if (uri === "/services" || uri === "/services/") {
-    if (qs.service && qs.service.value) return redirect(SERVICE_MAP[qs.service.value] || "/services/");
+    if (qs.service && qs.service.value) return redirect(own(SERVICE_MAP, qs.service.value) || "/services/");
   }
   if (uri === "/case-study-details" || uri === "/case-study-details/") {
-    return redirect((qs.caseStudy && CASE_MAP[qs.caseStudy.value]) || "/case-studies/");
+    return redirect((qs.caseStudy && own(CASE_MAP, qs.caseStudy.value)) || "/case-studies/");
   }
   if (PATH_MAP[uri]) return redirect(PATH_MAP[uri]);
 
