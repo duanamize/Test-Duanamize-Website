@@ -51,6 +51,40 @@ test.describe("site search", () => {
     await expect(dialog.getByRole("link", { name: "ask us directly" })).toBeVisible();
   });
 
+  test("explains a failed index load, then recovers when reopened", async ({ quietPage: page }) => {
+    await page.route("**/search-index.json", (r) => r.fulfill({ status: 500 }));
+    await page.goto("/");
+    const button = page.getByRole("button", { name: "Search" });
+    await button.click();
+    const dialog = page.getByRole("dialog", { name: "Search the site" });
+    await expect(dialog.getByRole("status")).toContainText("Search is unavailable");
+    await expect(dialog.getByRole("link", { name: "contact us" })).toBeVisible();
+
+    await page.unroute("**/search-index.json");
+    await page.keyboard.press("Escape");
+    await button.click();
+    await dialog.getByRole("combobox").fill("lean");
+    await expect(dialog.getByRole("option").first()).toBeVisible();
+  });
+
+  test("every index entry is unique and points at a real page or section", async ({ quietPage: page, request }) => {
+    const entries: { title: string; url: string; section: string }[] = await (
+      await request.get("/search-index.json")
+    ).json();
+    const urls = entries.map((e) => e.url);
+    expect(new Set(urls).size).toBe(urls.length);
+    expect(urls.some((u) => /privacy|terms/.test(u))).toBe(false);
+    for (const e of entries) expect(e.title && e.section, e.url).toBeTruthy();
+
+    const byPage = Map.groupBy(urls, (u) => u.split("#")[0]);
+    for (const [path, list] of byPage) {
+      const res = await page.goto(path);
+      expect(res?.status(), path).toBe(200);
+      for (const hash of list.filter((u) => u.includes("#")).map((u) => u.split("#")[1]))
+        await expect(page.locator(`[id="${hash}"]`), `${path}#${hash}`).toHaveCount(1);
+    }
+  });
+
   test("links to an industry section on the Industries page", async ({ quietPage: page }) => {
     await page.goto("/");
     await page.getByRole("button", { name: "Search" }).click();

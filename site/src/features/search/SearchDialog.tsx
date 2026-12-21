@@ -10,7 +10,7 @@ type IndexState = { status: "idle" | "loading" | "failed" } | { status: "ready";
 
 /**
  * Header search: a button (and Ctrl/Cmd+K) that opens a modal dialog with instant results.
- * The native <dialog> traps focus, closes on Escape and returns focus to the button.
+ * The native <dialog> traps focus, closes on Escape and returns focus to where it was before opening.
  * The input follows the ARIA combobox pattern: arrows move through results, Enter opens one.
  */
 export default function SearchDialog() {
@@ -31,8 +31,14 @@ export default function SearchDialog() {
       setData({ status: "loading" });
       fetch("/search-index.json")
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
-        .then((entries: SearchEntry[]) => setData({ status: "ready", index: prepare(entries) }))
-        .catch(() => setData({ status: "failed" }));
+        .then((entries: SearchEntry[]) => {
+          if (!Array.isArray(entries)) throw new Error("search index is not a list");
+          setData({ status: "ready", index: prepare(entries) });
+        })
+        .catch((err) => {
+          console.error("Search index failed to load:", err);
+          setData({ status: "failed" }); // reopening the dialog tries again
+        });
     }
   };
   const close = () => dialog.current?.close();
@@ -70,7 +76,7 @@ export default function SearchDialog() {
   const hasQuery = query.trim().length > 0;
   let status = "";
   if (data.status === "loading") status = "Loading search…";
-  else if (data.status === "failed") status = "Search is unavailable right now. Browse the menu or contact us.";
+  else if (data.status === "failed") status = "Search is unavailable right now. Close and try again, or";
   else if (hasQuery)
     status = results.length ? `${results.length} result${results.length === 1 ? "" : "s"}` : "No results";
 
@@ -150,6 +156,15 @@ export default function SearchDialog() {
 
         <p role="status" className={`px-6 pb-5 text-sm text-muted ${status && !results.length ? "" : "sr-only"}`}>
           {status}
+          {data.status === "failed" && (
+            <>
+              {" "}
+              <Link href="/contact/" onClick={close} className="font-semibold text-action underline">
+                contact us
+              </Link>
+              .
+            </>
+          )}
           {hasQuery && data.status === "ready" && !results.length && (
             <>
               {" "}

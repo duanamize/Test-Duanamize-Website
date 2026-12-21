@@ -8,9 +8,9 @@ export type SearchEntry = {
   section: string;
   /** One-line description shown under the title. */
   summary: string;
-  /** Short, high-signal words: industry, service line, technologies. */
+  /** Short, high-signal words (e.g. industry, service line, technologies); searched with `section` at tag weight. */
   tags: string;
-  /** Longer text that should still be findable. */
+  /** Longer text that should still be findable; searched with `summary` at body weight. */
   body: string;
 };
 

@@ -38,6 +38,29 @@ test("title and tag matches outrank body matches", () => {
   assert.deepEqual(titles("lean"), ["Process Excellence", "Hospital excellence programme"]);
 });
 
+test("a higher score beats an earlier position in the index", () => {
+  const idx = prepare([entry("Ops", "", "lean"), entry("Lean ops")]);
+  assert.deepEqual(
+    search(idx, "lean").map((e) => e.title),
+    ["Lean ops", "Ops"],
+  );
+});
+
+test("scores add up across query words", () => {
+  // "Beta": title + tag (3 + 2) outranks "Alpha": tag + tag (2 + 2), despite coming later
+  const idx = prepare([entry("Alpha", "beta gamma"), entry("Beta", "gamma")]);
+  assert.deepEqual(
+    search(idx, "beta gamma").map((e) => e.title),
+    ["Beta", "Alpha"],
+  );
+});
+
+test("splits hyphens and dots into words", () => {
+  const idx = prepare([entry("AI-Ops programme", "Industry 4.0")]);
+  assert.equal(search(idx, "ops").length, 1);
+  assert.equal(search(idx, "4 0").length, 1);
+});
+
 test("equal scores keep index order", () => {
   assert.deepEqual(
     search(prepare([entry("Beta tool"), entry("Alpha tool")]), "tool").map((e) => e.title),

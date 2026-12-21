@@ -8,11 +8,11 @@ const join = (...parts: (string | null | undefined | string[])[]) =>
     .join(" ");
 
 /**
- * Every searchable page and page section, built from content.json at build time. Legal pages are left out.
+ * Every page and page section, built from content.json at build time. Legal pages are left out.
  * Order matters: equal-scoring results keep it, so pages and services come before individual stories.
  */
 export function buildSearchIndex(): SearchEntry[] {
-  const { home, about, approach, industries, engagement, contact, services, caseStudies } = content;
+  const { home, about, approach, industries, engagement, contact, services, servicesHub, caseStudies } = content;
   // Pages are listed under their menu name, which is what visitors type and recognise;
   // the page's own headline stays searchable as body text.
   const page = (label: string, headline: string, url: string, summary: string, body = ""): SearchEntry => ({
@@ -43,6 +43,8 @@ export function buildSearchIndex(): SearchEntry[] {
       approach.lead,
       join(approach.phases.map((p) => `${p.title} ${p.description}`)),
     ),
+    page("Services", servicesHub.title, "/services/", servicesHub.lead),
+    page("Success stories", caseStudies.title, "/case-studies/", caseStudies.lead),
     page("Industries", industries.title, "/industries/", industries.lead),
     page("Engagement models", engagement.title, "/engagement-models/", engagement.lead),
     page("Contact", contact.title, "/contact/", contact.lead, "enquiry email phone booking"),
