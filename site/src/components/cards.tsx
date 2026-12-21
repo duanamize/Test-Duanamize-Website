@@ -20,16 +20,18 @@ export function ServiceCard({ s, headingLevel = "h3" }: { s: Service; headingLev
   );
 }
 
-/** Process results and business results, always in two labelled blocks: side by side when wide, stacked when narrow. */
-export function ResultBlocks({ c, limit, size = "sm" }: { c: CaseStudy; limit?: number; size?: "sm" | "lg" }) {
+/** Process results and business results, always in two labelled blocks: side by side when wide, stacked when narrow.
+ *  headingLevel must sit one below the enclosing heading, so the outline never skips a level. */
+export function ResultBlocks({ c, limit, size = "sm", headingLevel = "h4" }: { c: CaseStudy; limit?: number; size?: "sm" | "lg"; headingLevel?: "h3" | "h4" }) {
+  const H = headingLevel;
   const proc = c.processResults.filter((r) => hasValue(r.label) && hasValue(r.value)).slice(0, limit);
   const biz = c.businessResults.filter((r) => hasValue(r.value));
   const isTarget = biz.some((r) => r.target);
   const block = (title: string, rows: CaseStudy["processResults"], Icon: typeof TrendingUp, tone: string) => (
     <div className={`rounded-xl ${tone} ${size === "lg" ? "p-6" : "p-4"}`}>
-      <h4 className={`flex items-center gap-2 font-display font-semibold text-ink ${size === "lg" ? "text-base" : "text-sm"}`}>
+      <H className={`flex items-center gap-2 font-display font-semibold text-ink ${size === "lg" ? "text-base" : "text-sm"}`}>
         <Icon aria-hidden className="h-4 w-4 flex-none text-navy" />{title}
-      </h4>
+      </H>
       <dl className={`mt-3 ${size === "lg" ? "space-y-4" : "space-y-2.5"}`}>
         {rows.map((r) => (
           <div key={r.label}>
@@ -69,7 +71,7 @@ export function CaseCard({ c, headingLevel = "h3" }: { c: CaseStudy; headingLeve
         </dl>
       )}
       {hasValue(c.summaryChallenge) && <p className="mt-4 text-sm"><span className="font-semibold text-ink">Challenge: </span>{c.summaryChallenge}</p>}
-      <div className="mt-4 flex-1"><ResultBlocks c={c} limit={2} /></div>
+      <div className="mt-4 flex-1"><ResultBlocks c={c} limit={2} headingLevel={H === "h2" ? "h3" : "h4"} /></div>
       <Tags items={c.technologies} className="mt-5" />
       <span className="relative mt-5 inline-flex items-center gap-1.5 font-semibold text-action" aria-hidden>
         Read the story <ArrowRight className="h-4 w-4" />
