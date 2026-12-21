@@ -5,9 +5,16 @@ import { Pause, Play } from "lucide-react";
 
 const ALT = "Fix the process. Then make it intelligent.";
 
+// Autoplay refusals (NotAllowedError) and interrupted plays (AbortError) are expected; the poster
+// stays visible. Anything else, such as an undecodable file, is a real fault worth logging.
+const play = (v: HTMLVideoElement) =>
+  v.play().catch((e: DOMException) => {
+    if (e.name !== "NotAllowedError" && e.name !== "AbortError") console.warn("Hero video cannot play:", e);
+  });
+
 /**
  * Hero story: a short looping video (public/images/hero-story.webm/.mp4, 640x360) that acts out
- * the headline. Replaces a 3.8 MB GIF. The poster is the final frame, which shows the headline,
+ * the headline. The poster is the final frame, which shows the headline,
  * so visitors who prefer reduced motion see the message without the animation.
  */
 export default function HeroVisual() {
@@ -16,13 +23,13 @@ export default function HeroVisual() {
 
   // Start only when the visitor has not asked for reduced motion
   useEffect(() => {
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) video.current?.play().catch(() => {});
+    if (video.current && !matchMedia("(prefers-reduced-motion: reduce)").matches) play(video.current);
   }, []);
 
   const toggle = () => {
     const v = video.current;
     if (!v) return;
-    if (v.paused) v.play().catch(() => {});
+    if (v.paused) play(v);
     else v.pause();
   };
 

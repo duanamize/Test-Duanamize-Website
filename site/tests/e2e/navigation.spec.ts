@@ -62,12 +62,28 @@ test.describe("navigation and page features", () => {
     await expect(page.getByRole("button", { name: "Play animation" })).toBeVisible();
   });
 
-  test("hero animation stays still for reduced motion", async ({ browser }) => {
-    const ctx = await browser.newContext({ reducedMotion: "reduce" });
-    const page = await ctx.newPage();
+  test("hero animation stays still for reduced motion", async ({ quietPage: page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.addInitScript(() => {
+      const w = window as unknown as { plays: number };
+      w.plays = 0;
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function () {
+        w.plays++;
+        return play.call(this);
+      };
+    });
     await page.goto("/");
+    // Wait for hydration (the effect that would start the video has run once search responds)
+    const dialog = page.getByRole("dialog", { name: "Search the site" });
+    await expect(async () => {
+      await page.getByRole("button", { name: "Search" }).click();
+      await expect(dialog).toBeVisible({ timeout: 500 });
+    }).toPass();
+    await page.keyboard.press("Escape");
+    expect(await page.evaluate(() => (window as unknown as { plays: number }).plays)).toBe(0);
+    expect(await page.locator("video").evaluate((v: HTMLVideoElement) => v.paused)).toBe(true);
     await expect(page.getByRole("button", { name: "Play animation" })).toBeVisible();
-    await ctx.close();
   });
 
   test("unknown pages show the 404 page with recovery links", async ({ quietPage: page }) => {
