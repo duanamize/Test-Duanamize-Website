@@ -44,3 +44,7 @@ next-env.d.ts
 
 # wrangler dev cache
 /.wrangler/
+
+# Playwright
+/test-results/
+/playwright-report/
